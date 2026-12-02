@@ -1,0 +1,45 @@
+name: Update predictions
+
+on:
+  schedule:
+    # Times are UTC. NBA games tip off ~11am-2:30pm AEDT, so update through the Australian morning.
+    - cron: "0 13 * * *"   # ~midnight AEDT: grade last slate, first look at the next one
+    - cron: "0 19 * * *"   # ~6am AEDT
+    - cron: "0 22 * * *"   # ~9am AEDT
+    - cron: "30 23 * * *"  # ~10:30am AEDT, after the latest injury report
+  workflow_dispatch: {}     # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-predictions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run daily pipeline
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python pipeline/predict.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "prediction-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data web/data
+          git diff --cached --quiet || git commit -m "Update predictions $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
+          git push
