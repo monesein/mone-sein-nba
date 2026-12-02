@@ -1,4 +1,4 @@
-import { meta } from "@/lib/data";
+import { bookName, meta } from "@/lib/data";
 
 export const metadata = { title: "How it works · Court Edge" };
 
@@ -33,18 +33,18 @@ export default function How() {
           </p>
         </div>
         <div className="panel">
-          <h3>4. Comparing with Australian bookmakers</h3>
+          <h3>4. Comparing with {bookName(meta)}</h3>
           <p className="small muted">
-            Odds from Sportsbet, TAB, Ladbrokes, Neds, PointsBet, Unibet, Betr and others come from The Odds API. The app shows the middle line
-            across books and the best available price. A game is flagged when the model and the market disagree by at least{" "}
-            {meta.thresholds.spread} pts (line), {meta.thresholds.total} pts (total) or {Math.round(meta.thresholds.ml * 100)}% (win chance).
+            {bookName(meta)} odds for the winner, line and total come from The Odds API. A bet is marked ✓ when the model and the odds disagree
+            by at least {meta.thresholds.spread} pts (line), {meta.thresholds.total} pts (total) or {Math.round(meta.thresholds.ml * 100)}% (win
+            chance), and ★ when the gap is about half as big again. Testing found these gaps did not win often enough to beat the bookmaker&apos;s margin.
           </p>
         </div>
         <div className="panel">
           <h3>Data sources (all free)</h3>
           <ul className="small muted" style={{ paddingLeft: 18, margin: 0 }}>
             <li>ESPN public feeds: schedule, scores, box scores, injury report, team news, US closing lines for testing</li>
-            <li>The Odds API free tier: Australian bookmaker odds (500 credits a month, about 3 per update)</li>
+            <li>The Odds API free tier: {bookName(meta)} odds (500 credits a month, about 3 per update)</li>
             <li>Refreshed automatically several times each morning (Australian time) before games tip off</li>
           </ul>
         </div>

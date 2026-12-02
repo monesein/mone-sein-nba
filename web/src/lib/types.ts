@@ -103,9 +103,11 @@ export type Meta = {
   generated_at: string;
   season: string;
   odds_source: "au" | "espn";
+  odds_book?: string | null;
   odds_meta: { status: string; remaining?: string; used?: string; message?: string };
   params: Record<string, number>;
   thresholds: { spread: number; total: number; ml: number };
+  thresholds_strong?: { spread: number; total: number; ml: number };
   fixed_effects: Record<string, number>;
 };
 

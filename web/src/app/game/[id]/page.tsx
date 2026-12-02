@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import LocalTime from "@/components/LocalTime";
 import { marketSpreadText, spreadText } from "@/components/GameCard";
-import { games, getGame, line, meta, pct, price, signed } from "@/lib/data";
+import { bookName, games, getGame, line, meta, pct, price, signed } from "@/lib/data";
 import type { Edge, Game, Injury, News, TeamSide } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -28,7 +28,7 @@ function EdgeBox({ title, e, text }: { title: string; e?: Edge; text: string }) 
         {e.market_prob != null ? ` vs market ${pct(e.market_prob)}` : ""}
         {e.edge_pts != null ? ` · gap ${e.edge_pts} pts` : ""}
       </div>
-      {e.price ? <div className="tile-sub">Best price {e.price.toFixed(2)} at {e.book}{e.ev != null ? ` · EV ${signed(e.ev * 100, 1)}%` : ""}</div> : null}
+      {e.price ? <div className="tile-sub">{e.book} price {e.price.toFixed(2)}{e.ev != null ? ` · EV ${signed(e.ev * 100, 1)}%` : ""}</div> : null}
     </div>
   );
 }
@@ -74,7 +74,7 @@ function NewsList({ team, items }: { team: TeamSide; items: News[] }) {
 
 function Books({ g }: { g: Game }) {
   const m = g.market;
-  if (!m) return <div className="panel muted">No bookmaker market posted yet. Lines usually appear the day before.</div>;
+  if (!m) return <div className="panel muted">{meta.odds_book ? `${meta.odds_book} hasn't` : "No bookmaker has"} posted odds for this game yet. Lines usually appear the day before.</div>;
   if (!m.books.length)
     return <div className="warn">Showing the US market ({m.provider}): line {marketSpreadText(g)}, total {m.total}. Add a free Odds API key to see Australian bookmakers.</div>;
   return (
@@ -162,7 +162,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
         </div>
       </div>
 
-      <h2>Bookmaker odds</h2>
+      <h2>{bookName(meta)} odds</h2>
       <Books g={g} />
 
       <h2>Injuries</h2>

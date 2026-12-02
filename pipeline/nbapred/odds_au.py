@@ -1,7 +1,8 @@
 """Australian bookmaker odds via The Odds API (free tier: 500 credits/month).
 
-One call = h2h + line + total for every NBA game across AU books (Sportsbet, TAB, Ladbrokes, Neds,
-PointsBet, Unibet, Betr, BetRight, PlayUp, Betfair...) and costs 3 credits.
+One call = h2h + line + total for every NBA game and costs 3 credits.
+Only the bookmakers in BOOKMAKERS are used (keys from The Odds API's AU list: sportsbet, tab, tabtouch,
+ladbrokes_au, neds, pointsbetau, unibet, betr_au, betright, playup, betfair_ex_au, ...).
 Set ODDS_API_KEY in the environment (or in a .env file at the project root).
 """
 from __future__ import annotations
@@ -16,6 +17,8 @@ import requests
 from .config import DATA_DIR, ROOT
 
 URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
+BOOKMAKERS = ["sportsbet"]
+BOOK_LABEL = "Sportsbet"  # shown on the site, e.g. "Sportsbet odds"
 
 
 def api_key() -> str | None:
@@ -32,8 +35,8 @@ def fetch() -> tuple[list[dict], dict]:
     key = api_key()
     if not key:
         return [], {"status": "no_key"}
-    r = requests.get(URL, params={"apiKey": key, "regions": "au", "markets": "h2h,spreads,totals",
-                                  "oddsFormat": "decimal"}, timeout=30)
+    r = requests.get(URL, params={"apiKey": key, "bookmakers": ",".join(BOOKMAKERS),
+                                  "markets": "h2h,spreads,totals", "oddsFormat": "decimal"}, timeout=30)
     meta = {"status": "ok" if r.ok else f"error {r.status_code}",
             "remaining": r.headers.get("x-requests-remaining"), "used": r.headers.get("x-requests-used"),
             "fetched_at": datetime.now(timezone.utc).isoformat()}
@@ -62,7 +65,10 @@ def summarize(event: dict, home: dict) -> dict:
     """Per-book prices plus market consensus and best available price for each bet."""
     books = []
     for b in event.get("bookmakers", []):
-        row = {"key": b["key"], "title": b["title"], "updated": b.get("last_update")}
+        if b["key"] not in BOOKMAKERS:
+            continue
+        title = BOOK_LABEL if len(BOOKMAKERS) == 1 else b["title"]
+        row = {"key": b["key"], "title": title, "updated": b.get("last_update")}
         for m in b.get("markets", []):
             for o in m.get("outcomes", []):
                 is_home = _matches(o["name"], home)

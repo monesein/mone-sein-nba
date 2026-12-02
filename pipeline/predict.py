@@ -180,7 +180,8 @@ def main() -> None:
         if au_events:
             ev = odds_au.match_event(au_events, home, away, r.date.to_pydatetime())
             au = odds_au.summarize(ev, home) if ev else None
-        mkt = market_view(au, espn_up.get(r.event_id))
+        # With an odds key, show only the chosen AU bookmaker (no US fallback if it hasn't posted a game yet).
+        mkt = market_view(au, None if au_events else espn_up.get(r.event_id))
         e = edges(margin, total, p_home, mkt, params, home, away)
         f = ratings.fixed()
         game = {
@@ -249,8 +250,10 @@ def main() -> None:
 
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
     meta = {"generated_at": now.isoformat(), "season": f"{CURRENT_SEASON-1}-{str(CURRENT_SEASON)[2:]}",
-            "odds_source": "au" if au_events else "espn", "odds_meta": au_meta, "params": params,
+            "odds_source": "au" if au_events else "espn", "odds_book": odds_au.BOOK_LABEL if au_events else None,
+            "odds_meta": au_meta, "params": params,
             "thresholds": {"spread": EDGE_SPREAD_PTS, "total": EDGE_TOTAL_PTS, "ml": EDGE_ML_PROB},
+            "thresholds_strong": {"spread": 1.5 * EDGE_SPREAD_PTS, "total": 1.5 * EDGE_TOTAL_PTS, "ml": 1.6 * EDGE_ML_PROB},
             "fixed_effects": {k: r1(v) for k, v in ratings.fixed().items()}}
     for name, obj in (("predictions", {"meta": meta, "games": out_games}), ("ratings", {"meta": meta, "teams": table}),
                       ("results", {"meta": meta, **results})):
