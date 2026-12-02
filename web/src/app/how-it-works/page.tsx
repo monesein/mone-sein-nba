@@ -46,6 +46,7 @@ export default function How() {
             <li>ESPN public feeds: schedule, scores, box scores, injury report, team news, US closing lines for testing</li>
             <li>The Odds API free tier: {bookName(meta)} odds (500 credits a month, about 3 per update)</li>
             <li>Refreshed automatically several times each morning (Australian time) before games tip off</li>
+            <li>Every Monday the model re-tunes its settings on the last 12 months of games, so it keeps up as the league changes</li>
           </ul>
         </div>
         <div className="panel">

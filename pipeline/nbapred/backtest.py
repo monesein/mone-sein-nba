@@ -21,8 +21,18 @@ def prepare(games: pd.DataFrame, miss: pd.DataFrame, k: float) -> pd.DataFrame:
     return g
 
 
-def walk_forward(g: pd.DataFrame, params: dict, seasons: list[int], team_ids: list[int], step_days: int = 1) -> pd.DataFrame:
-    target = g[g["final"] & g["season"].isin(seasons)].copy()
+def walk_forward(g: pd.DataFrame, params: dict, seasons: list[int] | None, team_ids: list[int], step_days: int = 1,
+                 start: pd.Timestamp | None = None, end: pd.Timestamp | None = None) -> pd.DataFrame:
+    """Predict every final game in `seasons` (or all seasons if None) whose tip-off is in [start, end),
+    refitting ratings every `step_days` using only games played before each day."""
+    target = g[g["final"]]
+    if seasons is not None:
+        target = target[target["season"].isin(seasons)]
+    if start is not None:
+        target = target[target["date"] >= start]
+    if end is not None:
+        target = target[target["date"] < end]
+    target = target.copy()
     days = sorted(target["game_day"].unique())
     out = []
     ratings = None

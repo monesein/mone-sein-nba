@@ -170,6 +170,10 @@ export type Backtest = {
   params: Record<string, number>;
   tuned_on: string;
   tested_on: string;
+  monthly_settings?: {
+    month: string; games: number; half_life_days: number; ridge: number; prior_season_weight: number;
+    injury_repl: number; injury_k: number; drift_half_life_days: number;
+  }[];
   seasons: Record<string, SeasonReport>;
   all: SeasonReport;
   calibration: { bucket: string; games: number; predicted: number; actual: number }[];

@@ -82,6 +82,10 @@ export default function Performance() {
       ) : null}
 
       <h2>Backtest ({bt.tested_on}, {a.games} games)</h2>
+      <p className="subhead">
+        Each month was predicted with settings tuned only on the 12 months of games before it, the same way the live model re-tunes
+        itself every Monday. No game was predicted by settings that had already seen it.
+      </p>
       <div className="tiles">
         <div className="tile"><div className="tile-label">Winner accuracy</div><div className="tile-value num">{pct(a.model_winner_acc, 1)}</div><div className="tile-sub">Market favourite: {pct(a.market_winner_acc, 1)}</div></div>
         <div className="tile"><div className="tile-label">Avg margin error</div><div className="tile-value num">{a.model_margin_mae} pts</div><div className="tile-sub">Closing line: {a.market_margin_mae} pts</div></div>
@@ -129,7 +133,26 @@ export default function Performance() {
           </tbody>
         </table>
       </div>
-      <p className="small muted" style={{ marginTop: 10 }}>Backtest generated <LocalTime iso={bt.generated_at} />. Settings were tuned on {bt.tuned_on} only.</p>
+      {bt.monthly_settings?.length ? (
+        <>
+          <h2>How the settings changed</h2>
+          <p className="subhead">What the monthly re-tune picked. Memory = after how many days an old game counts half. Injury weight = how much a missing player&apos;s value is trusted.</p>
+          <div className="table-wrap">
+            <table>
+              <thead><tr><th>Month</th><th className="r">Games</th><th className="r">Memory (days)</th><th className="r">Last season counts</th><th className="r">Injury weight</th></tr></thead>
+              <tbody>
+                {bt.monthly_settings.map((m) => (
+                  <tr key={m.month}>
+                    <td>{m.month}</td><td className="r num">{m.games}</td><td className="r num">{m.half_life_days}</td>
+                    <td className="r num">{pct(m.prior_season_weight)}</td><td className="r num">{m.injury_k}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      ) : null}
+      <p className="small muted" style={{ marginTop: 10 }}>Backtest generated <LocalTime iso={bt.generated_at} />. Settings tuned on {bt.tuned_on}.</p>
     </>
   );
 }
