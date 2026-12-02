@@ -1,5 +1,5 @@
 import LocalTime from "@/components/LocalTime";
-import { bt, pct, record, signed } from "@/lib/data";
+import { bt, line, pct, record, signed } from "@/lib/data";
 import type { EdgeRow, Record3 } from "@/lib/types";
 
 export const metadata = { title: "Performance · Court Edge" };
@@ -72,7 +72,7 @@ export default function Performance() {
                   <td className="r num">{x.result.away_score}-{x.result.home_score}</td>
                   <td className="r num">{signed(x.model.margin)}</td>
                   <td className={x.result.winner_correct ? "pos" : "neg"}>{x.result.winner_correct ? "✓" : "✗"}</td>
-                  <td className={x.result.spread === "win" ? "pos" : x.result.spread === "loss" ? "neg" : "muted"}>{x.edges.spread ? `${x.edges.spread.side} ${signed(x.edges.spread.line)} ${x.edges.spread.pick ? "★" : ""} · ${x.result.spread}` : "–"}</td>
+                  <td className={x.result.spread === "win" ? "pos" : x.result.spread === "loss" ? "neg" : "muted"}>{x.edges.spread ? `${x.edges.spread.side} ${line(x.edges.spread.line)} ${x.edges.spread.pick ? "★" : ""} · ${x.result.spread}` : "–"}</td>
                   <td className={x.result.total === "win" ? "pos" : x.result.total === "loss" ? "neg" : "muted"}>{x.edges.total ? `${x.edges.total.side} ${x.edges.total.line} ${x.edges.total.pick ? "★" : ""} · ${x.result.total}` : "–"}</td>
                 </tr>
               ))}

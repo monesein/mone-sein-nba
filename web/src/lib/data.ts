@@ -13,6 +13,12 @@ export const bt = backtest as unknown as Backtest;
 export const getGame = (id: string) => games.find((g) => String(g.id) === id);
 
 export const pct = (x: number | null | undefined, d = 0) => (x == null ? "–" : `${(x * 100).toFixed(d)}%`);
-export const signed = (x: number | null | undefined, d = 1) =>
-  x == null ? "–" : x === 0 ? "PK" : `${x > 0 ? "+" : ""}${x.toFixed(d)}`;
+export const signed = (x: number | null | undefined, d = 1) => {
+  if (x == null) return "–";
+  const s = Math.abs(x).toFixed(d);
+  return Number(s) === 0 ? s : `${x > 0 ? "+" : "-"}${s}`;
+};
+/** Betting line: a zero line is a pick'em. */
+export const line = (x: number | null | undefined, d = 1) =>
+  x != null && Number(Math.abs(x).toFixed(d)) === 0 ? "PK" : signed(x, d);
 export const price = (x: number | null | undefined) => (x == null ? "" : `@ ${x.toFixed(2)}`);

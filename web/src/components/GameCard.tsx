@@ -1,7 +1,7 @@
 import Link from "next/link";
 import LocalTime from "./LocalTime";
 import type { Edge, Game } from "@/lib/types";
-import { pct, price, signed } from "@/lib/data";
+import { line, pct, price, signed } from "@/lib/data";
 
 function BetCell({ label, model, market, edge, pickText }: { label: string; model: string; market: string; edge?: Edge; pickText?: string }) {
   const cls = edge?.strong && edge.pick ? "bet strong" : edge?.pick ? "bet pick" : "bet";
@@ -17,13 +17,13 @@ function BetCell({ label, model, market, edge, pickText }: { label: string; mode
 
 export function spreadText(g: Game) {
   const fav = g.model.margin >= 0 ? g.home : g.away;
-  return `${fav.abbr} ${signed(-Math.abs(g.model.margin))}`;
+  return `${fav.abbr} ${line(-Math.abs(g.model.margin))}`;
 }
 
 export function marketSpreadText(g: Game) {
   const L = g.market?.spread_home;
   if (L == null) return "no line yet";
-  return L <= 0 ? `${g.home.abbr} ${signed(L)}` : `${g.away.abbr} ${signed(-L)}`;
+  return L <= 0 ? `${g.home.abbr} ${line(L)}` : `${g.away.abbr} ${line(-L)}`;
 }
 
 export default function GameCard({ g }: { g: Game }) {
@@ -35,7 +35,7 @@ export default function GameCard({ g }: { g: Game }) {
     .sort((a, b) => b.impact - a.impact)
     .slice(0, 4);
   const mlPick = e.ml?.pick ? `${e.ml.side} ${price(e.ml.price)}` : undefined;
-  const spPick = e.spread?.pick ? `${e.spread.side} ${signed(e.spread.line)} ${price(e.spread.price)}` : undefined;
+  const spPick = e.spread?.pick ? `${e.spread.side} ${line(e.spread.line)} ${price(e.spread.price)}` : undefined;
   const totPick = e.total?.pick ? `${e.total.side} ${e.total.line} ${price(e.total.price)}` : undefined;
   const mktWin = g.market?.ml_home_prob;
 

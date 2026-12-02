@@ -36,7 +36,7 @@ export default function Ratings() {
                 <td className="r num">{t.last10}</td>
                 <td className="r num">{t.ppg ?? "–"}</td>
                 <td className="r num">{t.oppg ?? "–"}</td>
-                <td className="small muted" style={{ whiteSpace: "normal", minWidth: 180 }}>{t.injured_out.join(", ")}</td>
+                <td className="small muted" style={{ whiteSpace: "normal", minWidth: 280 }}>{t.injured_out.join(", ")}</td>
               </tr>
             ))}
           </tbody>

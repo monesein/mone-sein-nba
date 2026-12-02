@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import LocalTime from "@/components/LocalTime";
 import { marketSpreadText, spreadText } from "@/components/GameCard";
-import { games, getGame, meta, pct, price, signed } from "@/lib/data";
+import { games, getGame, line, meta, pct, price, signed } from "@/lib/data";
 import type { Edge, Game, Injury, News, TeamSide } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -93,7 +93,7 @@ function Books({ g }: { g: Game }) {
               <td>{b.title}</td>
               <td className="r num">{b.ml_away?.toFixed(2) ?? "–"}</td>
               <td className="r num">{b.ml_home?.toFixed(2) ?? "–"}</td>
-              <td className="r num">{b.spread_home != null ? `${signed(b.spread_home)} ${price(b.spread_home_price)}` : "–"}</td>
+              <td className="r num">{b.spread_home != null ? `${line(b.spread_home)} ${price(b.spread_home_price)}` : "–"}</td>
               <td className="r num">{b.total != null ? `${b.total} ${price(b.over_price)}` : "–"}</td>
               <td className="r num">{b.under_price ? `${price(b.under_price)}` : "–"}</td>
             </tr>
@@ -135,12 +135,12 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
       <h2>Model vs market</h2>
       <div className="tiles">
         <EdgeBox title="Winner" e={e.ml} text={e.ml ? `${e.ml.side} ${e.ml.price ? `@ ${e.ml.price.toFixed(2)}` : ""}` : ""} />
-        <EdgeBox title={`Line · model ${spreadText(g)}`} e={e.spread} text={e.spread ? `${e.spread.side} ${signed(e.spread.line)}` : ""} />
+        <EdgeBox title={`Line · model ${spreadText(g)}`} e={e.spread} text={e.spread ? `${e.spread.side} ${line(e.spread.line)}` : ""} />
         <EdgeBox title={`Total · model ${m.total.toFixed(1)}`} e={e.total} text={e.total ? `${e.total.side} ${e.total.line}` : ""} />
       </div>
 
       <h2>How the projection is built</h2>
-      <div className="grid grid-2">
+      <div className="grid grid-split">
         <div className="table-wrap">
           <table className="breakdown">
             <tbody>
