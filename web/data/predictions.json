@@ -1,13 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T13:05:13.322699+00:00",
+  "generated_at": "2026-12-02T13:22:09.237187+00:00",
   "season": "2026-27",
   "odds_source": "au",
+  "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "494",
-   "used": "6",
-   "fetched_at": "2026-12-02T13:05:13.453723+00:00"
+   "remaining": "491",
+   "used": "9",
+   "fetched_at": "2026-12-02T13:22:10.755719+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -23,6 +24,11 @@
    "spread": 3.0,
    "total": 4.0,
    "ml": 0.05
+  },
+  "thresholds_strong": {
+   "spread": 4.5,
+   "total": 6.0,
+   "ml": 0.08000000000000002
   },
   "fixed_effects": {
    "mu": 110.5,
@@ -83,16 +89,9 @@
     "source": "au",
     "books": [
      {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 1.36,
-      "ml_away": 3.15
-     },
-     {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 1.39,
       "ml_away": 3.11,
       "spread_home": -7.5,
@@ -103,153 +102,40 @@
       "over_price": 1.9,
       "under_total": 216.5,
       "under_price": 1.9
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 1.36,
-      "ml_away": 3.2,
-      "spread_home": -7.5,
-      "spread_home_price": 1.85,
-      "spread_away": 7.5,
-      "spread_away_price": 1.95,
-      "total": 216.5,
-      "over_price": 1.87,
-      "under_total": 216.5,
-      "under_price": 1.95
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 1.35,
-      "ml_away": 3.0
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 1.33,
-      "ml_away": 3.25,
-      "spread_home": -7.5,
-      "spread_home_price": 1.9,
-      "spread_away": 7.5,
-      "spread_away_price": 1.87,
-      "total": 216.5,
-      "over_price": 1.87,
-      "under_total": 216.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.35,
-      "ml_away": 3.2
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.38,
-      "ml_away": 3.05
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 1.37,
-      "ml_away": 3.2
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 1.36,
-      "ml_away": 3.15,
-      "spread_home": -7.5,
-      "spread_home_price": 1.92,
-      "spread_away": 7.5,
-      "spread_away_price": 1.85,
-      "total": 216.5,
-      "over_price": 1.88,
-      "under_total": 216.5,
-      "under_price": 1.89
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 1.36,
-      "ml_away": 3.2,
-      "spread_home": -7.5,
-      "spread_home_price": 1.93,
-      "spread_away": 7.5,
-      "spread_away_price": 1.87
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 1.37,
-      "ml_away": 3.2,
-      "spread_home": -7.5,
-      "spread_home_price": 1.9,
-      "spread_away": 7.5,
-      "spread_away_price": 1.9,
-      "total": 216.5,
-      "over_price": 1.85,
-      "under_total": 216.5,
-      "under_price": 1.95
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.36,
-      "ml_away": 3.15
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.43,
-      "ml_away": 3.25
      }
     ],
     "spread_home": -7.5,
     "total": 216.5,
-    "ml_home_prob": 0.6984,
+    "ml_home_prob": 0.6911,
     "best": {
      "ml_home": {
-      "price": 1.43,
-      "book": "Betfair",
+      "price": 1.39,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 3.25,
-      "book": "PlayUp",
+      "price": 3.11,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.93,
-      "book": "Unibet",
+      "price": 1.92,
+      "book": "Sportsbet",
       "point": -7.5
      },
      "spread_away": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.88,
+      "book": "Sportsbet",
       "point": 7.5
      },
      "over": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 216.5
      },
      "under": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 216.5
      }
     }
@@ -261,8 +147,8 @@
      "line": 7.5,
      "edge_pts": 3.0,
      "prob": 0.584,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "price": 1.88,
+     "book": "Sportsbet",
      "pick": true,
      "strong": false
     },
@@ -272,7 +158,7 @@
      "edge_pts": 2.3,
      "prob": 0.549,
      "price": 1.9,
-     "book": "SportsBet",
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -280,11 +166,11 @@
      "side": "MEM",
      "side_is_home": false,
      "prob": 0.379,
-     "market_prob": 0.302,
-     "edge": 0.077,
-     "price": 3.25,
-     "book": "PlayUp",
-     "ev": 0.23,
+     "market_prob": 0.309,
+     "edge": 0.07,
+     "price": 3.11,
+     "book": "Sportsbet",
+     "ev": 0.177,
      "pick": true,
      "strong": false
     }
@@ -492,7 +378,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -530,7 +416,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -615,8 +501,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_away": 1.4,
       "ml_home": 3.07,
       "spread_away": -6.5,
@@ -627,161 +513,41 @@
       "over_price": 1.85,
       "under_total": 226.5,
       "under_price": 1.96
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_away": 1.4,
-      "ml_home": 2.8
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_away": 1.42,
-      "ml_home": 2.9,
-      "spread_away": -6.5,
-      "spread_away_price": 1.9,
-      "spread_home": 6.5,
-      "spread_home_price": 1.9,
-      "total": 227.5,
-      "over_price": 1.9,
-      "under_total": 227.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_away": 1.42,
-      "ml_home": 2.95
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_away": 1.4,
-      "ml_home": 2.95
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_away": 1.42,
-      "ml_home": 2.88
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_away": 1.44,
-      "ml_home": 2.85,
-      "spread_away": -6.5,
-      "spread_away_price": 1.88,
-      "spread_home": 6.5,
-      "spread_home_price": 1.9,
-      "total": 227.5,
-      "over_price": 1.9,
-      "under_total": 227.5,
-      "under_price": 1.88
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_away": 1.44,
-      "ml_home": 2.9,
-      "spread_away": -6.5,
-      "spread_away_price": 1.9,
-      "spread_home": 6.5,
-      "spread_home_price": 1.9,
-      "total": 227.5,
-      "over_price": 1.85,
-      "under_total": 227.5,
-      "under_price": 1.95
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_away": 1.46,
-      "ml_home": 2.75
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_away": 1.46,
-      "ml_home": 2.75
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_away": 1.35,
-      "ml_home": 3.2,
-      "spread_away": -6.5,
-      "spread_away_price": 1.85,
-      "spread_home": 6.5,
-      "spread_home_price": 1.93,
-      "total": 227.5,
-      "over_price": 1.88,
-      "under_total": 227.5,
-      "under_price": 1.88
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_away": 1.35,
-      "ml_home": 3.25,
-      "spread_away": -6.5,
-      "spread_away_price": 1.86,
-      "spread_home": 6.5,
-      "spread_home_price": 1.95
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_away": 1.45,
-      "ml_home": 3.1
      }
     ],
     "spread_home": 6.5,
-    "total": 227.5,
-    "ml_home_prob": 0.3287,
+    "total": 226.5,
+    "ml_home_prob": 0.3132,
     "best": {
      "ml_home": {
-      "price": 3.25,
-      "book": "Unibet",
+      "price": 3.07,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.46,
-      "book": "Neds",
+      "price": 1.4,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.95,
-      "book": "Unibet",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 6.5
      },
      "spread_away": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": -6.5
      },
      "over": {
-      "price": 1.9,
-      "book": "PointsBet (AU)",
-      "point": 227.5
+      "price": 1.85,
+      "book": "Sportsbet",
+      "point": 226.5
      },
      "under": {
-      "price": 1.95,
-      "book": "TAB",
-      "point": 227.5
+      "price": 1.96,
+      "book": "Sportsbet",
+      "point": 226.5
      }
     }
    },
@@ -792,18 +558,18 @@
      "line": 6.5,
      "edge_pts": 5.0,
      "prob": 0.636,
-     "price": 1.95,
-     "book": "Unibet",
+     "price": 1.9,
+     "book": "Sportsbet",
      "pick": true,
      "strong": true
     },
     "total": {
      "side": "Over",
-     "line": 227.5,
-     "edge_pts": 0.4,
-     "prob": 0.509,
-     "price": 1.9,
-     "book": "PointsBet (AU)",
+     "line": 226.5,
+     "edge_pts": 1.4,
+     "prob": 0.53,
+     "price": 1.85,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -811,11 +577,11 @@
      "side": "PHI",
      "side_is_home": true,
      "prob": 0.459,
-     "market_prob": 0.329,
-     "edge": 0.13,
-     "price": 3.25,
-     "book": "Unibet",
-     "ev": 0.491,
+     "market_prob": 0.313,
+     "edge": 0.146,
+     "price": 3.07,
+     "book": "Sportsbet",
+     "ev": 0.409,
      "pick": true,
      "strong": true
     }
@@ -911,7 +677,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T13:04:44Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -1034,8 +800,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 1.17,
       "ml_away": 5.4,
       "spread_home": -12.5,
@@ -1046,160 +812,40 @@
       "over_price": 1.9,
       "under_total": 206.5,
       "under_price": 1.9
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 1.16,
-      "ml_away": 5.5
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.17,
-      "ml_away": 5.0
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.16,
-      "ml_away": 5.25
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 1.17,
-      "ml_away": 5.25,
-      "spread_home": -12.5,
-      "spread_home_price": 1.95,
-      "spread_away": 12.5,
-      "spread_away_price": 1.87,
-      "total": 206.5,
-      "over_price": 1.87,
-      "under_total": 206.5,
-      "under_price": 1.95
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 1.15,
-      "ml_away": 5.25,
-      "spread_home": -12.5,
-      "spread_home_price": 1.91,
-      "spread_away": 12.5,
-      "spread_away_price": 1.9,
-      "total": 206.5,
-      "over_price": 1.9,
-      "under_total": 206.5,
-      "under_price": 1.88
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 1.15,
-      "ml_away": 5.0
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 1.16,
-      "ml_away": 5.5,
-      "spread_home": -12.0,
-      "spread_home_price": 1.9,
-      "spread_away": 12.0,
-      "spread_away_price": 1.9,
-      "total": 206.5,
-      "over_price": 1.9,
-      "under_total": 206.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 1.14,
-      "ml_away": 5.6,
-      "spread_home": -12.5,
-      "spread_home_price": 1.88,
-      "spread_away": 12.5,
-      "spread_away_price": 1.91,
-      "total": 206.5,
-      "over_price": 1.85,
-      "under_total": 206.5,
-      "under_price": 1.93
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 1.15,
-      "ml_away": 5.6,
-      "spread_home": -12.5,
-      "spread_home_price": 1.89,
-      "spread_away": 12.5,
-      "spread_away_price": 1.92
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.16,
-      "ml_away": 5.4
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 1.16,
-      "ml_away": 5.4
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.2,
-      "ml_away": 5.8
      }
     ],
     "spread_home": -12.5,
     "total": 206.5,
-    "ml_home_prob": 0.8232,
+    "ml_home_prob": 0.8219,
     "best": {
      "ml_home": {
-      "price": 1.2,
-      "book": "Betfair",
+      "price": 1.17,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 5.8,
-      "book": "Betfair",
+      "price": 5.4,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.94,
+      "book": "Sportsbet",
       "point": -12.5
      },
      "spread_away": {
-      "price": 1.92,
-      "book": "Unibet",
+      "price": 1.86,
+      "book": "Sportsbet",
       "point": 12.5
      },
      "over": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 206.5
      },
      "under": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 206.5
      }
     }
@@ -1211,8 +857,8 @@
      "line": -12.5,
      "edge_pts": 0.1,
      "prob": 0.504,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "price": 1.94,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -1221,8 +867,8 @@
      "line": 206.5,
      "edge_pts": 3.0,
      "prob": 0.563,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "price": 1.9,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -1230,11 +876,11 @@
      "side": "CHA",
      "side_is_home": false,
      "prob": 0.19,
-     "market_prob": 0.177,
-     "edge": 0.013,
-     "price": 5.8,
-     "book": "Betfair",
-     "ev": 0.101,
+     "market_prob": 0.178,
+     "edge": 0.012,
+     "price": 5.4,
+     "book": "Sportsbet",
+     "ev": 0.025,
      "pick": false,
      "strong": false
     }
@@ -1281,7 +927,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:57:02Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -1319,7 +965,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -1404,8 +1050,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_away": 1.24,
       "ml_home": 4.25,
       "spread_away": -9.5,
@@ -1416,160 +1062,40 @@
       "over_price": 1.9,
       "under_total": 229.5,
       "under_price": 1.9
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_away": 1.24,
-      "ml_home": 3.75
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_away": 1.26,
-      "ml_home": 3.85
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_away": 1.25,
-      "ml_home": 4.15
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_away": 1.25,
-      "ml_home": 4.1,
-      "spread_away": -8.5,
-      "spread_away_price": 1.83,
-      "spread_home": 8.5,
-      "spread_home_price": 2.0,
-      "total": 229.5,
-      "over_price": 1.9,
-      "under_total": 229.5,
-      "under_price": 1.77
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_away": 1.25,
-      "ml_home": 4.0
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_away": 1.26,
-      "ml_home": 4.0,
-      "spread_away": -9.5,
-      "spread_away_price": 1.91,
-      "spread_home": 9.5,
-      "spread_home_price": 1.87,
-      "total": 229.5,
-      "over_price": 1.88,
-      "under_total": 229.5,
-      "under_price": 1.91
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_away": 1.27,
-      "ml_home": 3.9,
-      "spread_away": -8.5,
-      "spread_away_price": 1.86,
-      "spread_home": 8.5,
-      "spread_home_price": 1.95
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_away": 1.26,
-      "ml_home": 3.85,
-      "spread_away": -8.5,
-      "spread_away_price": 1.85,
-      "spread_home": 8.5,
-      "spread_home_price": 1.93,
-      "total": 229.5,
-      "over_price": 1.89,
-      "under_total": 229.5,
-      "under_price": 1.88
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_away": 1.28,
-      "ml_home": 3.8,
-      "spread_away": -9.0,
-      "spread_away_price": 1.9,
-      "spread_home": 9.0,
-      "spread_home_price": 1.9,
-      "total": 229.5,
-      "over_price": 1.95,
-      "under_total": 229.5,
-      "under_price": 1.85
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_away": 1.26,
-      "ml_home": 3.9
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_away": 1.26,
-      "ml_home": 3.9
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_away": 1.29,
-      "ml_home": 4.1
      }
     ],
-    "spread_home": 8.75,
+    "spread_home": 9.5,
     "total": 229.5,
-    "ml_home_prob": 0.2442,
+    "ml_home_prob": 0.2259,
     "best": {
      "ml_home": {
       "price": 4.25,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.29,
-      "book": "Betfair",
+      "price": 1.24,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 2.0,
-      "book": "PointsBet (AU)",
-      "point": 8.5
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 9.5
      },
      "spread_away": {
-      "price": 1.91,
-      "book": "PlayUp",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": -9.5
      },
      "over": {
-      "price": 1.95,
-      "book": "TAB",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 229.5
      },
      "under": {
-      "price": 1.91,
-      "book": "PlayUp",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 229.5
      }
     }
@@ -1578,11 +1104,11 @@
     "spread": {
      "side": "NO",
      "side_is_home": true,
-     "line": 8.75,
-     "edge_pts": 0.8,
-     "prob": 0.522,
-     "price": 2.0,
-     "book": "PointsBet (AU)",
+     "line": 9.5,
+     "edge_pts": 1.6,
+     "prob": 0.543,
+     "price": 1.9,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -1591,8 +1117,8 @@
      "line": 229.5,
      "edge_pts": 0.0,
      "prob": 0.5,
-     "price": 1.95,
-     "book": "TAB",
+     "price": 1.9,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -1600,12 +1126,12 @@
      "side": "NO",
      "side_is_home": true,
      "prob": 0.291,
-     "market_prob": 0.244,
-     "edge": 0.046,
+     "market_prob": 0.226,
+     "edge": 0.065,
      "price": 4.25,
-     "book": "SportsBet",
+     "book": "Sportsbet",
      "ev": 0.235,
-     "pick": false,
+     "pick": true,
      "strong": false
     }
    },
@@ -1732,7 +1258,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:57:02Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -1770,7 +1296,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -1855,173 +1381,53 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
-      "ml_home": 1.42,
-      "ml_away": 2.95,
-      "spread_home": -6.5,
-      "spread_home_price": 1.9,
-      "spread_away": 6.5,
-      "spread_away_price": 1.9,
-      "total": 228.5,
-      "over_price": 1.93,
-      "under_total": 228.5,
-      "under_price": 1.87
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 1.4,
-      "ml_away": 2.8
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.4,
-      "ml_away": 2.95
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 1.42,
-      "ml_away": 2.9,
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
+      "ml_home": 1.45,
+      "ml_away": 2.85,
       "spread_home": -6.5,
       "spread_home_price": 1.9,
       "spread_away": 6.5,
       "spread_away_price": 1.9,
       "total": 227.5,
-      "over_price": 1.9,
+      "over_price": 1.87,
       "under_total": 227.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.43,
-      "ml_away": 2.85
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 1.42,
-      "ml_away": 2.95
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 1.42,
-      "ml_away": 2.8,
-      "spread_home": -6.5,
-      "spread_home_price": 1.9,
-      "spread_away": 6.5,
-      "spread_away_price": 1.9,
-      "total": 228.5,
-      "over_price": 1.9,
-      "under_total": 228.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 1.44,
-      "ml_away": 2.9,
-      "spread_home": -6.5,
-      "spread_home_price": 1.9,
-      "spread_away": 6.5,
-      "spread_away_price": 1.9,
-      "total": 227.5,
-      "over_price": 1.9,
-      "under_total": 227.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 1.43,
-      "ml_away": 2.9,
-      "spread_home": -6.5,
-      "spread_home_price": 1.94,
-      "spread_away": 6.5,
-      "spread_away_price": 1.87
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 1.42,
-      "ml_away": 2.88,
-      "spread_home": -6.5,
-      "spread_home_price": 1.93,
-      "spread_away": 6.5,
-      "spread_away_price": 1.85,
-      "total": 228.5,
-      "over_price": 1.91,
-      "under_total": 228.5,
-      "under_price": 1.87
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.44,
-      "ml_away": 2.85
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 1.44,
-      "ml_away": 2.85
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.48,
-      "ml_away": 3.0
+      "under_price": 1.93
      }
     ],
     "spread_home": -6.5,
-    "total": 228.5,
-    "ml_home_prob": 0.6696,
+    "total": 227.5,
+    "ml_home_prob": 0.6628,
     "best": {
      "ml_home": {
-      "price": 1.48,
-      "book": "Betfair",
+      "price": 1.45,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 3.0,
-      "book": "Betfair",
+      "price": 2.85,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
-      "book": "Unibet",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": -6.5
      },
      "spread_away": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 6.5
      },
      "over": {
-      "price": 1.93,
-      "book": "SportsBet",
-      "point": 228.5
+      "price": 1.87,
+      "book": "Sportsbet",
+      "point": 227.5
      },
      "under": {
-      "price": 1.9,
-      "book": "PlayUp",
-      "point": 228.5
+      "price": 1.93,
+      "book": "Sportsbet",
+      "point": 227.5
      }
     }
    },
@@ -2033,17 +1439,17 @@
      "edge_pts": 1.2,
      "prob": 0.533,
      "price": 1.9,
-     "book": "SportsBet",
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 228.5,
-     "edge_pts": 3.5,
-     "prob": 0.575,
-     "price": 1.9,
-     "book": "PlayUp",
+     "line": 227.5,
+     "edge_pts": 2.5,
+     "prob": 0.554,
+     "price": 1.93,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -2051,11 +1457,11 @@
      "side": "IND",
      "side_is_home": false,
      "prob": 0.356,
-     "market_prob": 0.33,
-     "edge": 0.025,
-     "price": 3.0,
-     "book": "Betfair",
-     "ev": 0.067,
+     "market_prob": 0.337,
+     "edge": 0.018,
+     "price": 2.85,
+     "book": "Sportsbet",
+     "ev": 0.014,
      "pick": false,
      "strong": false
     }
@@ -2199,7 +1605,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:57:02Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -2237,7 +1643,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -2322,8 +1728,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 1.15,
       "ml_away": 5.85,
       "spread_home": -13.5,
@@ -2334,160 +1740,40 @@
       "over_price": 1.95,
       "under_total": 216.5,
       "under_price": 1.86
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 1.16,
-      "ml_away": 5.5,
-      "spread_home": -13.5,
-      "spread_home_price": 1.9,
-      "spread_away": 13.5,
-      "spread_away_price": 1.9,
-      "total": 216.5,
-      "over_price": 1.9,
-      "under_total": 216.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 1.14,
-      "ml_away": 5.25
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.15,
-      "ml_away": 5.5
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 1.16,
-      "ml_away": 5.25,
-      "spread_home": -13.5,
-      "spread_home_price": 1.91,
-      "spread_away": 13.5,
-      "spread_away_price": 1.88,
-      "total": 216.5,
-      "over_price": 1.88,
-      "under_total": 216.5,
-      "under_price": 1.85
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.16,
-      "ml_away": 5.25
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 1.15,
-      "ml_away": 5.75
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 1.13,
-      "ml_away": 6.0,
-      "spread_home": -12.5,
-      "spread_home_price": 1.85,
-      "spread_away": 12.5,
-      "spread_away_price": 1.92,
-      "total": 215.5,
-      "over_price": 1.88,
-      "under_total": 215.5,
-      "under_price": 1.89
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 1.13,
-      "ml_away": 6.0,
-      "spread_home": -12.5,
-      "spread_home_price": 1.88,
-      "spread_away": 12.5,
-      "spread_away_price": 1.93
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 1.16,
-      "ml_away": 5.5,
-      "spread_home": -13.5,
-      "spread_home_price": 1.9,
-      "spread_away": 13.5,
-      "spread_away_price": 1.9,
-      "total": 215.5,
-      "over_price": 1.9,
-      "under_total": 215.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.18,
-      "ml_away": 5.0
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 1.18,
-      "ml_away": 5.0
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.18,
-      "ml_away": 6.0
      }
     ],
     "spread_home": -13.5,
     "total": 216.5,
-    "ml_home_prob": 0.8258,
+    "ml_home_prob": 0.8357,
     "best": {
      "ml_home": {
-      "price": 1.18,
-      "book": "Neds",
+      "price": 1.15,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 6.0,
-      "book": "TABtouch",
+      "price": 5.85,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
       "price": 1.92,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": -13.5
      },
      "spread_away": {
-      "price": 1.9,
-      "book": "PointsBet (AU)",
+      "price": 1.88,
+      "book": "Sportsbet",
       "point": 13.5
      },
      "over": {
       "price": 1.95,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 216.5
      },
      "under": {
-      "price": 1.9,
-      "book": "PointsBet (AU)",
+      "price": 1.86,
+      "book": "Sportsbet",
       "point": 216.5
      }
     }
@@ -2499,8 +1785,8 @@
      "line": 13.5,
      "edge_pts": 5.6,
      "prob": 0.651,
-     "price": 1.9,
-     "book": "PointsBet (AU)",
+     "price": 1.88,
+     "book": "Sportsbet",
      "pick": true,
      "strong": true
     },
@@ -2510,7 +1796,7 @@
      "edge_pts": 3.7,
      "prob": 0.579,
      "price": 1.95,
-     "book": "SportsBet",
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -2518,11 +1804,11 @@
      "side": "TOR",
      "side_is_home": false,
      "prob": 0.291,
-     "market_prob": 0.174,
-     "edge": 0.117,
-     "price": 6.0,
-     "book": "TABtouch",
-     "ev": 0.748,
+     "market_prob": 0.164,
+     "edge": 0.127,
+     "price": 5.85,
+     "book": "Sportsbet",
+     "ev": 0.705,
      "pick": true,
      "strong": true
     }
@@ -2634,7 +1920,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:57:02Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -2672,7 +1958,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T13:02:44Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -2757,8 +2043,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 3.6,
       "ml_away": 1.31,
       "spread_home": 8.5,
@@ -2769,161 +2055,41 @@
       "over_price": 1.85,
       "under_total": 219.5,
       "under_price": 1.96
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 3.3,
-      "ml_away": 1.3
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 3.4,
-      "ml_away": 1.33,
-      "spread_home": 7.5,
-      "spread_home_price": 1.95,
-      "spread_away": -7.5,
-      "spread_away_price": 1.87,
-      "total": 220.5,
-      "over_price": 1.9,
-      "under_total": 220.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 3.5,
-      "ml_away": 1.28,
-      "spread_home": 7.5,
-      "spread_home_price": 1.94,
-      "spread_away": -7.5,
-      "spread_away_price": 1.87,
-      "total": 220.5,
-      "over_price": 1.9,
-      "under_total": 220.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 3.35,
-      "ml_away": 1.33
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 3.5,
-      "ml_away": 1.32
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 3.5,
-      "ml_away": 1.3
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 3.5,
-      "ml_away": 1.3,
-      "spread_home": 8.5,
-      "spread_home_price": 1.88,
-      "spread_away": -8.5,
-      "spread_away_price": 1.89,
-      "total": 220.5,
-      "over_price": 1.91,
-      "under_total": 220.5,
-      "under_price": 1.87
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 3.55,
-      "ml_away": 1.32,
-      "spread_home": 8.5,
-      "spread_home_price": 1.9,
-      "spread_away": -8.5,
-      "spread_away_price": 1.91
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 3.5,
-      "ml_away": 1.32,
-      "spread_home": 7.5,
-      "spread_home_price": 1.9,
-      "spread_away": -7.5,
-      "spread_away_price": 1.9,
-      "total": 220.5,
-      "over_price": 1.9,
-      "under_total": 220.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 3.45,
-      "ml_away": 1.32
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 3.45,
-      "ml_away": 1.32
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 3.55,
-      "ml_away": 1.38
      }
     ],
-    "spread_home": 8.0,
-    "total": 220.5,
-    "ml_home_prob": 0.2739,
+    "spread_home": 8.5,
+    "total": 219.5,
+    "ml_home_prob": 0.2668,
     "best": {
      "ml_home": {
       "price": 3.6,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.38,
-      "book": "Betfair",
+      "price": 1.31,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
-      "point": 7.5
+      "price": 1.88,
+      "book": "Sportsbet",
+      "point": 8.5
      },
      "spread_away": {
       "price": 1.92,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": -8.5
      },
      "over": {
-      "price": 1.91,
-      "book": "TABtouch",
-      "point": 220.5
+      "price": 1.85,
+      "book": "Sportsbet",
+      "point": 219.5
      },
      "under": {
-      "price": 1.9,
-      "book": "PointsBet (AU)",
-      "point": 220.5
+      "price": 1.96,
+      "book": "Sportsbet",
+      "point": 219.5
      }
     }
    },
@@ -2931,21 +2097,21 @@
     "spread": {
      "side": "NY",
      "side_is_home": false,
-     "line": -8.0,
-     "edge_pts": 1.6,
-     "prob": 0.544,
+     "line": -8.5,
+     "edge_pts": 1.1,
+     "prob": 0.53,
      "price": 1.92,
-     "book": "SportsBet",
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 220.5,
-     "edge_pts": 3.6,
-     "prob": 0.575,
-     "price": 1.9,
-     "book": "PointsBet (AU)",
+     "line": 219.5,
+     "edge_pts": 2.6,
+     "prob": 0.554,
+     "price": 1.96,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -2953,11 +2119,11 @@
      "side": "NY",
      "side_is_home": false,
      "prob": 0.747,
-     "market_prob": 0.726,
-     "edge": 0.021,
-     "price": 1.38,
-     "book": "Betfair",
-     "ev": 0.031,
+     "market_prob": 0.733,
+     "edge": 0.014,
+     "price": 1.31,
+     "book": "Sportsbet",
+     "ev": -0.021,
      "pick": false,
      "strong": false
     }
@@ -3107,7 +2273,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T13:02:44Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -3192,8 +2358,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_away": 5.35,
       "ml_home": 1.17,
       "spread_away": 11.5,
@@ -3204,161 +2370,41 @@
       "over_price": 1.85,
       "under_total": 221.5,
       "under_price": 1.96
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_away": 5.25,
-      "ml_home": 1.16
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_away": 5.5,
-      "ml_home": 1.16
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_away": 4.9,
-      "ml_home": 1.18
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_away": 5.0,
-      "ml_home": 1.16,
-      "spread_away": 11.5,
-      "spread_away_price": 1.91,
-      "spread_home": -11.5,
-      "spread_home_price": 1.87,
-      "total": 222.5,
-      "over_price": 1.88,
-      "under_total": 222.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_away": 5.25,
-      "ml_home": 1.14
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_away": 5.5,
-      "ml_home": 1.16,
-      "spread_away": 11.5,
-      "spread_away_price": 1.9,
-      "spread_home": -11.5,
-      "spread_home_price": 1.9,
-      "total": 222.5,
-      "over_price": 1.87,
-      "under_total": 222.5,
-      "under_price": 1.95
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_away": 5.2,
-      "ml_home": 1.18,
-      "spread_away": 12.0,
-      "spread_away_price": 1.9,
-      "spread_home": -12.0,
-      "spread_home_price": 1.9,
-      "total": 222.5,
-      "over_price": 1.95,
-      "under_total": 222.5,
-      "under_price": 1.85
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_away": 4.8,
-      "ml_home": 1.18,
-      "spread_away": 11.5,
-      "spread_away_price": 1.93,
-      "spread_home": -11.5,
-      "spread_home_price": 1.83,
-      "total": 221.5,
-      "over_price": 1.88,
-      "under_total": 221.5,
-      "under_price": 1.89
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_away": 4.8,
-      "ml_home": 1.19,
-      "spread_away": 11.5,
-      "spread_away_price": 1.96,
-      "spread_home": -11.5,
-      "spread_home_price": 1.85
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_away": 5.0,
-      "ml_home": 1.18
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_away": 5.0,
-      "ml_home": 1.18
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_away": 5.7,
-      "ml_home": 1.2
      }
     ],
     "spread_home": -11.5,
-    "total": 222.5,
-    "ml_home_prob": 0.815,
+    "total": 221.5,
+    "ml_home_prob": 0.8206,
     "best": {
      "ml_home": {
-      "price": 1.2,
-      "book": "Betfair",
+      "price": 1.17,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 5.7,
-      "book": "Betfair",
+      "price": 5.35,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.9,
-      "book": "PointsBet (AU)",
+      "price": 1.88,
+      "book": "Sportsbet",
       "point": -11.5
      },
      "spread_away": {
-      "price": 1.96,
-      "book": "Unibet",
+      "price": 1.92,
+      "book": "Sportsbet",
       "point": 11.5
      },
      "over": {
-      "price": 1.95,
-      "book": "TAB",
-      "point": 222.5
+      "price": 1.85,
+      "book": "Sportsbet",
+      "point": 221.5
      },
      "under": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
-      "point": 222.5
+      "price": 1.96,
+      "book": "Sportsbet",
+      "point": 221.5
      }
     }
    },
@@ -3369,18 +2415,18 @@
      "line": -11.5,
      "edge_pts": 3.3,
      "prob": 0.59,
-     "price": 1.9,
-     "book": "PointsBet (AU)",
+     "price": 1.88,
+     "book": "Sportsbet",
      "pick": true,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 222.5,
-     "edge_pts": 1.7,
-     "prob": 0.536,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "line": 221.5,
+     "edge_pts": 0.7,
+     "prob": 0.515,
+     "price": 1.96,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -3388,11 +2434,11 @@
      "side": "OKC",
      "side_is_home": true,
      "prob": 0.848,
-     "market_prob": 0.815,
-     "edge": 0.033,
-     "price": 1.2,
-     "book": "Betfair",
-     "ev": 0.018,
+     "market_prob": 0.821,
+     "edge": 0.027,
+     "price": 1.17,
+     "book": "Sportsbet",
+     "ev": -0.008,
      "pick": false,
      "strong": false
     }
@@ -3520,7 +2566,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -3558,7 +2604,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -3643,8 +2689,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 1.87,
       "ml_away": 1.97,
       "spread_home": -1.5,
@@ -3655,160 +2701,40 @@
       "over_price": 1.9,
       "under_total": 218.5,
       "under_price": 1.9
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.85,
-      "ml_away": 1.95
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 1.85,
-      "ml_away": 2.0
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.85,
-      "ml_away": 1.95
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 1.8,
-      "ml_away": 1.95
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 1.87,
-      "ml_away": 1.95,
-      "spread_home": -1.5,
-      "spread_home_price": 1.95,
-      "spread_away": 1.5,
-      "spread_away_price": 1.87,
-      "total": 217.5,
-      "over_price": 1.9,
-      "under_total": 217.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 1.87,
-      "ml_away": 1.93,
-      "spread_home": -1.5,
-      "spread_home_price": 1.94,
-      "spread_away": 1.5,
-      "spread_away_price": 1.86,
-      "total": 218.5,
-      "over_price": 1.87,
-      "under_total": 218.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 1.85,
-      "ml_away": 2.0,
-      "spread_home": -1.5,
-      "spread_home_price": 1.9,
-      "spread_away": 1.5,
-      "spread_away_price": 1.9,
-      "total": 218.5,
-      "over_price": 1.9,
-      "under_total": 218.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 1.82,
-      "ml_away": 1.97,
-      "spread_home": -1.5,
-      "spread_home_price": 1.93,
-      "spread_away": 1.5,
-      "spread_away_price": 1.85,
-      "total": 217.5,
-      "over_price": 1.85,
-      "under_total": 217.5,
-      "under_price": 1.92
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 1.83,
-      "ml_away": 2.0,
-      "spread_home": -1.5,
-      "spread_home_price": 1.94,
-      "spread_away": 1.5,
-      "spread_away_price": 1.87
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.9,
-      "ml_away": 1.9
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 1.9,
-      "ml_away": 1.9
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.9,
-      "ml_away": 2.08
      }
     ],
     "spread_home": -1.5,
     "total": 218.5,
-    "ml_home_prob": 0.5132,
+    "ml_home_prob": 0.513,
     "best": {
      "ml_home": {
-      "price": 1.9,
-      "book": "Neds",
+      "price": 1.87,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.08,
-      "book": "Betfair",
+      "price": 1.97,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.92,
+      "book": "Sportsbet",
       "point": -1.5
      },
      "spread_away": {
-      "price": 1.9,
-      "book": "TAB",
+      "price": 1.88,
+      "book": "Sportsbet",
       "point": 1.5
      },
      "over": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 218.5
      },
      "under": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 218.5
      }
     }
@@ -3820,8 +2746,8 @@
      "line": -1.5,
      "edge_pts": 0.5,
      "prob": 0.515,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "price": 1.92,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -3831,7 +2757,7 @@
      "edge_pts": 0.8,
      "prob": 0.517,
      "price": 1.9,
-     "book": "SportsBet",
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -3841,9 +2767,9 @@
      "prob": 0.556,
      "market_prob": 0.513,
      "edge": 0.043,
-     "price": 1.9,
-     "book": "Neds",
-     "ev": 0.056,
+     "price": 1.87,
+     "book": "Sportsbet",
+     "ev": 0.04,
      "pick": false,
      "strong": false
     }
@@ -4019,7 +2945,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -4142,8 +3068,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 1.29,
       "ml_away": 3.75,
       "spread_home": -9.5,
@@ -4154,160 +3080,40 @@
       "over_price": 1.9,
       "under_total": 223.5,
       "under_price": 1.9
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 1.24,
-      "ml_away": 3.8
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 1.25,
-      "ml_away": 4.1,
-      "spread_home": -9.5,
-      "spread_home_price": 1.87,
-      "spread_away": 9.5,
-      "spread_away_price": 1.95,
-      "total": 223.5,
-      "over_price": 1.87,
-      "under_total": 223.5,
-      "under_price": 1.95
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.25,
-      "ml_away": 4.0
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.25,
-      "ml_away": 4.0
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 1.26,
-      "ml_away": 4.0
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 1.23,
-      "ml_away": 3.6,
-      "spread_home": -9.5,
-      "spread_home_price": 1.9,
-      "spread_away": 9.5,
-      "spread_away_price": 1.88,
-      "total": 223.5,
-      "over_price": 1.9,
-      "under_total": 223.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 1.25,
-      "ml_away": 3.95,
-      "spread_home": -9.5,
-      "spread_home_price": 1.94,
-      "spread_away": 9.5,
-      "spread_away_price": 1.83,
-      "total": 223.5,
-      "over_price": 1.88,
-      "under_total": 223.5,
-      "under_price": 1.89
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 1.26,
-      "ml_away": 3.95,
-      "spread_home": -9.5,
-      "spread_home_price": 1.96,
-      "spread_away": 9.5,
-      "spread_away_price": 1.85
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 1.26,
-      "ml_away": 4.0,
-      "spread_home": -9.5,
-      "spread_home_price": 1.9,
-      "spread_away": 9.5,
-      "spread_away_price": 1.9,
-      "total": 223.5,
-      "over_price": 1.9,
-      "under_total": 223.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 1.28,
-      "ml_away": 3.7
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 1.28,
-      "ml_away": 3.7
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 1.29,
-      "ml_away": 4.2
      }
     ],
     "spread_home": -9.5,
     "total": 223.5,
-    "ml_home_prob": 0.7596,
+    "ml_home_prob": 0.744,
     "best": {
      "ml_home": {
       "price": 1.29,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 4.2,
-      "book": "Betfair",
+      "price": 3.75,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.96,
-      "book": "Unibet",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": -9.5
      },
      "spread_away": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 9.5
      },
      "over": {
       "price": 1.9,
-      "book": "SportsBet",
+      "book": "Sportsbet",
       "point": 223.5
      },
      "under": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.9,
+      "book": "Sportsbet",
       "point": 223.5
      }
     }
@@ -4319,8 +3125,8 @@
      "line": 9.5,
      "edge_pts": 1.1,
      "prob": 0.53,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "price": 1.9,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -4329,8 +3135,8 @@
      "line": 223.5,
      "edge_pts": 1.1,
      "prob": 0.523,
-     "price": 1.95,
-     "book": "PointsBet (AU)",
+     "price": 1.9,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -4338,11 +3144,11 @@
      "side": "SAC",
      "side_is_home": false,
      "prob": 0.28,
-     "market_prob": 0.24,
-     "edge": 0.039,
-     "price": 4.2,
-     "book": "Betfair",
-     "ev": 0.174,
+     "market_prob": 0.256,
+     "edge": 0.024,
+     "price": 3.75,
+     "book": "Sportsbet",
+     "ev": 0.049,
      "pick": false,
      "strong": false
     }
@@ -4444,7 +3250,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -4529,8 +3335,8 @@
     "books": [
      {
       "key": "sportsbet",
-      "title": "SportsBet",
-      "updated": "2026-12-02T13:04:48Z",
+      "title": "Sportsbet",
+      "updated": "2026-12-02T13:21:26Z",
       "ml_home": 2.7,
       "ml_away": 1.49,
       "spread_home": 4.5,
@@ -4541,160 +3347,40 @@
       "over_price": 1.89,
       "under_total": 216.5,
       "under_price": 1.91
-     },
-     {
-      "key": "pointsbetau",
-      "title": "PointsBet (AU)",
-      "updated": "2026-12-02T13:04:26Z",
-      "ml_home": 2.65,
-      "ml_away": 1.5,
-      "spread_home": 4.5,
-      "spread_home_price": 1.95,
-      "spread_away": -4.5,
-      "spread_away_price": 1.87,
-      "total": 216.5,
-      "over_price": 1.9,
-      "under_total": 216.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "playup",
-      "title": "PlayUp",
-      "updated": "2026-12-02T13:04:25Z",
-      "ml_home": 2.7,
-      "ml_away": 1.48,
-      "spread_home": 4.5,
-      "spread_home_price": 1.93,
-      "spread_away": -4.5,
-      "spread_away_price": 1.83,
-      "total": 216.5,
-      "over_price": 1.88,
-      "under_total": 216.5,
-      "under_price": 1.92
-     },
-     {
-      "key": "picklebet_au",
-      "title": "Picklebet (AU)",
-      "updated": "2026-12-02T13:04:49Z",
-      "ml_home": 2.5,
-      "ml_away": 1.48
-     },
-     {
-      "key": "swiftbet",
-      "title": "Swiftbet",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 2.55,
-      "ml_away": 1.5
-     },
-     {
-      "key": "betright",
-      "title": "Bet Right",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 2.6,
-      "ml_away": 1.5
-     },
-     {
-      "key": "betr_au",
-      "title": "Betr",
-      "updated": "2026-12-02T13:04:46Z",
-      "ml_home": 2.65,
-      "ml_away": 1.5
-     },
-     {
-      "key": "tab",
-      "title": "TAB",
-      "updated": "2026-12-02T13:05:05Z",
-      "ml_home": 2.65,
-      "ml_away": 1.5,
-      "spread_home": 5.0,
-      "spread_home_price": 1.9,
-      "spread_away": -5.0,
-      "spread_away_price": 1.9,
-      "total": 216.5,
-      "over_price": 1.9,
-      "under_total": 216.5,
-      "under_price": 1.9
-     },
-     {
-      "key": "neds",
-      "title": "Neds",
-      "updated": "2026-12-02T13:05:02Z",
-      "ml_home": 2.65,
-      "ml_away": 1.5
-     },
-     {
-      "key": "ladbrokes_au",
-      "title": "Ladbrokes",
-      "updated": "2026-12-02T13:04:10Z",
-      "ml_home": 2.65,
-      "ml_away": 1.5
-     },
-     {
-      "key": "betfair_ex_au",
-      "title": "Betfair",
-      "updated": "2026-12-02T13:05:03Z",
-      "ml_home": 2.8,
-      "ml_away": 1.54
-     },
-     {
-      "key": "tabtouch",
-      "title": "TABtouch",
-      "updated": "2026-12-02T13:04:47Z",
-      "ml_home": 2.63,
-      "ml_away": 1.49,
-      "spread_home": 4.5,
-      "spread_home_price": 1.93,
-      "spread_away": -4.5,
-      "spread_away_price": 1.85,
-      "total": 216.5,
-      "over_price": 1.92,
-      "under_total": 216.5,
-      "under_price": 1.85
-     },
-     {
-      "key": "unibet",
-      "title": "Unibet",
-      "updated": "2026-12-02T13:05:11Z",
-      "ml_home": 2.65,
-      "ml_away": 1.5,
-      "spread_home": 4.5,
-      "spread_home_price": 1.95,
-      "spread_away": -4.5,
-      "spread_away_price": 1.86
      }
     ],
     "spread_home": 4.5,
     "total": 216.5,
-    "ml_home_prob": 0.3614,
+    "ml_home_prob": 0.3556,
     "best": {
      "ml_home": {
-      "price": 2.8,
-      "book": "Betfair",
+      "price": 2.7,
+      "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.54,
-      "book": "Betfair",
+      "price": 1.49,
+      "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.95,
-      "book": "PointsBet (AU)",
+      "price": 1.94,
+      "book": "Sportsbet",
       "point": 4.5
      },
      "spread_away": {
-      "price": 1.87,
-      "book": "PointsBet (AU)",
+      "price": 1.86,
+      "book": "Sportsbet",
       "point": -4.5
      },
      "over": {
-      "price": 1.92,
-      "book": "TABtouch",
+      "price": 1.89,
+      "book": "Sportsbet",
       "point": 216.5
      },
      "under": {
-      "price": 1.92,
-      "book": "PlayUp",
+      "price": 1.91,
+      "book": "Sportsbet",
       "point": 216.5
      }
     }
@@ -4706,8 +3392,8 @@
      "line": -4.5,
      "edge_pts": 3.5,
      "prob": 0.595,
-     "price": 1.87,
-     "book": "PointsBet (AU)",
+     "price": 1.86,
+     "book": "Sportsbet",
      "pick": true,
      "strong": false
     },
@@ -4716,8 +3402,8 @@
      "line": 216.5,
      "edge_pts": 2.1,
      "prob": 0.544,
-     "price": 1.92,
-     "book": "TABtouch",
+     "price": 1.89,
+     "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
@@ -4725,11 +3411,11 @@
      "side": "MIN",
      "side_is_home": false,
      "prob": 0.71,
-     "market_prob": 0.639,
-     "edge": 0.072,
-     "price": 1.54,
-     "book": "Betfair",
-     "ev": 0.094,
+     "market_prob": 0.644,
+     "edge": 0.066,
+     "price": 1.49,
+     "book": "Sportsbet",
+     "ev": 0.058,
      "pick": true,
      "strong": false
     }
@@ -4857,7 +3543,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -5051,7 +3737,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:57:02Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
@@ -5294,7 +3980,7 @@
      {
       "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
       "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T12:58:33Z",
+      "published": "2026-12-02T12:13:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      },
      {
