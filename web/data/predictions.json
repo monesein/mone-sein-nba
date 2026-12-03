@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T23:44:02.251480+00:00",
+  "generated_at": "2026-12-03T01:25:00.074525+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "482",
-   "used": "18",
-   "fetched_at": "2026-12-02T23:44:02.402044+00:00"
+   "remaining": "479",
+   "used": "21",
+   "fetched_at": "2026-12-03T01:25:00.373563+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -44,7 +44,7 @@
   {
    "id": 401910076,
    "date_utc": "2026-12-03T00:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 8,
@@ -74,7 +74,7 @@
    },
    "model": {
     "home_pts": 111.2,
-    "away_pts": 107.8,
+    "away_pts": 107.7,
     "margin": 3.4,
     "total": 218.9,
     "home_win_prob": 0.594,
@@ -91,88 +91,88 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 1.65,
-      "ml_away": 2.31,
-      "spread_home": -3.5,
-      "spread_home_price": 1.85,
-      "spread_away": 3.5,
-      "spread_away_price": 1.95,
-      "total": 214.5,
-      "over_price": 1.87,
-      "under_total": 214.5,
-      "under_price": 1.93
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 2.25,
+      "ml_away": 1.63,
+      "spread_home": 2.5,
+      "spread_home_price": 1.9,
+      "spread_away": -2.5,
+      "spread_away_price": 1.87,
+      "total": 184.5,
+      "over_price": 2.0,
+      "under_total": 184.5,
+      "under_price": 1.75
      }
     ],
-    "spread_home": -3.5,
-    "total": 214.5,
-    "ml_home_prob": 0.5833,
+    "spread_home": 2.5,
+    "total": 184.5,
+    "ml_home_prob": 0.4201,
     "best": {
      "ml_home": {
-      "price": 1.65,
+      "price": 2.25,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.31,
+      "price": 1.63,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.85,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": -3.5
+      "point": 2.5
      },
      "spread_away": {
-      "price": 1.95,
-      "book": "Sportsbet",
-      "point": 3.5
-     },
-     "over": {
       "price": 1.87,
       "book": "Sportsbet",
-      "point": 214.5
+      "point": -2.5
+     },
+     "over": {
+      "price": 2.0,
+      "book": "Sportsbet",
+      "point": 184.5
      },
      "under": {
-      "price": 1.93,
+      "price": 1.75,
       "book": "Sportsbet",
-      "point": 214.5
+      "point": 184.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "MEM",
-     "side_is_home": false,
-     "line": 3.5,
-     "edge_pts": 0.1,
-     "prob": 0.502,
-     "price": 1.95,
+     "side": "DET",
+     "side_is_home": true,
+     "line": 2.5,
+     "edge_pts": 5.9,
+     "prob": 0.66,
+     "price": 1.9,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "total": {
      "side": "Over",
-     "line": 214.5,
-     "edge_pts": 4.4,
-     "prob": 0.593,
-     "price": 1.87,
+     "line": 184.5,
+     "edge_pts": 34.4,
+     "prob": 0.966,
+     "price": 2.0,
      "book": "Sportsbet",
      "pick": true,
-     "strong": false
+     "strong": true
     },
     "ml": {
      "side": "DET",
      "side_is_home": true,
      "prob": 0.594,
-     "market_prob": 0.583,
-     "edge": 0.011,
-     "price": 1.65,
+     "market_prob": 0.42,
+     "edge": 0.174,
+     "price": 2.25,
      "book": "Sportsbet",
-     "ev": -0.02,
-     "pick": false,
-     "strong": false
+     "ev": 0.337,
+     "pick": true,
+     "strong": true
     }
    },
    "injuries": {
@@ -366,9 +366,15 @@
     ],
     "away": [
      {
-      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James out against Nuggets",
-      "description": "The Sixers will be without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
-      "published": "2026-12-02T22:20:05Z",
+      "headline": "Cam Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
+      "description": "The NBA fined Grizzlies guard Cam Spencer $25,000 after he kicked a water bottle into the stands following Tuesday's 103-97 road loss to the Sixers.",
+      "published": "2026-12-03T00:23:36Z",
+      "url": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands"
+     },
+     {
+      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss game against Nuggets",
+      "description": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
+      "published": "2026-12-03T00:19:34Z",
       "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
      },
      {
@@ -394,12 +400,6 @@
       "description": "Memphis Grizzlies vs. Philadelphia 76ers: Game Highlights",
       "published": "2026-12-02T02:30:00Z",
       "url": "https://www.espn.com/video/clip/_/id/50659204/game-highlights"
-     },
-     {
-      "headline": "The seven biggest surprises, trends of the 2026-27 NBA season",
-      "description": "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.",
-      "published": "2026-11-30T11:55:45Z",
-      "url": "https://www.espn.com/nba/story/_/id/50598400/nba-biggest-surprises-trends-2026-27-season"
      }
     ]
    }
@@ -407,7 +407,7 @@
   {
    "id": 401910077,
    "date_utc": "2026-12-03T00:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 20,
@@ -454,88 +454,88 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_away": 1.34,
-      "ml_home": 3.4,
-      "spread_away": -8.5,
-      "spread_away_price": 1.92,
-      "spread_home": 8.5,
-      "spread_home_price": 1.88,
-      "total": 227.5,
-      "over_price": 1.85,
-      "under_total": 227.5,
-      "under_price": 1.96
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_away": 7.0,
+      "ml_home": 1.09,
+      "spread_away": 12.5,
+      "spread_away_price": 1.83,
+      "spread_home": -12.5,
+      "spread_home_price": 1.95,
+      "total": 237.5,
+      "over_price": 2.05,
+      "under_total": 237.5,
+      "under_price": 1.72
      }
     ],
-    "spread_home": 8.5,
-    "total": 227.5,
-    "ml_home_prob": 0.2827,
+    "spread_home": -12.5,
+    "total": 237.5,
+    "ml_home_prob": 0.8653,
     "best": {
      "ml_home": {
-      "price": 3.4,
+      "price": 1.09,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.34,
+      "price": 7.0,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.88,
+      "price": 1.95,
       "book": "Sportsbet",
-      "point": 8.5
+      "point": -12.5
      },
      "spread_away": {
-      "price": 1.92,
+      "price": 1.83,
       "book": "Sportsbet",
-      "point": -8.5
+      "point": 12.5
      },
      "over": {
-      "price": 1.85,
+      "price": 2.05,
       "book": "Sportsbet",
-      "point": 227.5
+      "point": 237.5
      },
      "under": {
-      "price": 1.96,
+      "price": 1.72,
       "book": "Sportsbet",
-      "point": 227.5
+      "point": 237.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "PHI",
-     "side_is_home": true,
-     "line": 8.5,
-     "edge_pts": 0.9,
-     "prob": 0.525,
-     "price": 1.88,
+     "side": "DEN",
+     "side_is_home": false,
+     "line": 12.5,
+     "edge_pts": 20.1,
+     "prob": 0.918,
+     "price": 1.83,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "total": {
      "side": "Under",
-     "line": 227.5,
-     "edge_pts": 0.7,
-     "prob": 0.515,
-     "price": 1.96,
+     "line": 237.5,
+     "edge_pts": 10.7,
+     "prob": 0.715,
+     "price": 1.72,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "ml": {
-     "side": "PHI",
-     "side_is_home": true,
-     "prob": 0.299,
-     "market_prob": 0.283,
-     "edge": 0.016,
-     "price": 3.4,
+     "side": "DEN",
+     "side_is_home": false,
+     "prob": 0.701,
+     "market_prob": 0.135,
+     "edge": 0.566,
+     "price": 7.0,
      "book": "Sportsbet",
-     "ev": 0.017,
-     "pick": false,
-     "strong": false
+     "ev": 3.907,
+     "pick": true,
+     "strong": true
     }
    },
    "injuries": {
@@ -659,9 +659,9 @@
    "news": {
     "home": [
      {
-      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James out against Nuggets",
-      "description": "The Sixers will be without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
-      "published": "2026-12-02T22:20:05Z",
+      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss game against Nuggets",
+      "description": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
+      "published": "2026-12-03T00:19:34Z",
       "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
      },
      {
@@ -697,9 +697,9 @@
     ],
     "away": [
      {
-      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James out against Nuggets",
-      "description": "The Sixers will be without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
-      "published": "2026-12-02T22:20:05Z",
+      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss game against Nuggets",
+      "description": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
+      "published": "2026-12-03T00:19:34Z",
       "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
      },
      {
@@ -738,7 +738,7 @@
   {
    "id": 401910078,
    "date_utc": "2026-12-03T00:30Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 2,
@@ -770,11 +770,11 @@
     "home_pts": 108.0,
     "away_pts": 95.4,
     "margin": 12.6,
-    "total": 203.5,
+    "total": 203.4,
     "home_win_prob": 0.808,
     "home_line": -12.6,
     "base_margin": 12.6,
-    "base_total": 203.5,
+    "base_total": 203.4,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.3
@@ -785,52 +785,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 1.15,
-      "ml_away": 5.85,
-      "spread_home": -12.5,
-      "spread_home_price": 1.94,
-      "spread_away": 12.5,
-      "spread_away_price": 1.86,
-      "total": 204.5,
-      "over_price": 1.9,
-      "under_total": 204.5,
-      "under_price": 1.9
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 1.22,
+      "ml_away": 4.1,
+      "spread_home": -8.5,
+      "spread_home_price": 1.88,
+      "spread_away": 8.5,
+      "spread_away_price": 1.89,
+      "total": 201.5,
+      "over_price": 1.78,
+      "under_total": 201.5,
+      "under_price": 1.95
      }
     ],
-    "spread_home": -12.5,
-    "total": 204.5,
-    "ml_home_prob": 0.8357,
+    "spread_home": -8.5,
+    "total": 201.5,
+    "ml_home_prob": 0.7707,
     "best": {
      "ml_home": {
-      "price": 1.15,
+      "price": 1.22,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 5.85,
+      "price": 4.1,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 1.88,
       "book": "Sportsbet",
-      "point": -12.5
+      "point": -8.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.89,
       "book": "Sportsbet",
-      "point": 12.5
+      "point": 8.5
      },
      "over": {
-      "price": 1.9,
+      "price": 1.78,
       "book": "Sportsbet",
-      "point": 204.5
+      "point": 201.5
      },
      "under": {
-      "price": 1.9,
+      "price": 1.95,
       "book": "Sportsbet",
-      "point": 204.5
+      "point": 201.5
      }
     }
    },
@@ -838,33 +838,33 @@
     "spread": {
      "side": "BOS",
      "side_is_home": true,
-     "line": -12.5,
-     "edge_pts": 0.1,
-     "prob": 0.502,
-     "price": 1.94,
+     "line": -8.5,
+     "edge_pts": 4.1,
+     "prob": 0.611,
+     "price": 1.88,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "total": {
-     "side": "Under",
-     "line": 204.5,
-     "edge_pts": 1.0,
-     "prob": 0.522,
-     "price": 1.9,
+     "side": "Over",
+     "line": 201.5,
+     "edge_pts": 1.9,
+     "prob": 0.541,
+     "price": 1.78,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "ml": {
-     "side": "CHA",
-     "side_is_home": false,
-     "prob": 0.192,
-     "market_prob": 0.164,
-     "edge": 0.027,
-     "price": 5.85,
+     "side": "BOS",
+     "side_is_home": true,
+     "prob": 0.808,
+     "market_prob": 0.771,
+     "edge": 0.038,
+     "price": 1.22,
      "book": "Sportsbet",
-     "ev": 0.122,
+     "ev": -0.014,
      "pick": false,
      "strong": false
     }
@@ -988,7 +988,7 @@
   {
    "id": 401910081,
    "date_utc": "2026-12-03T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 3,
@@ -1017,15 +1017,15 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 110.5,
-    "away_pts": 119.0,
-    "margin": -8.5,
-    "total": 229.5,
-    "home_win_prob": 0.278,
-    "home_line": 8.5,
+    "home_pts": 110.9,
+    "away_pts": 118.7,
+    "margin": -7.9,
+    "total": 229.6,
+    "home_win_prob": 0.293,
+    "home_line": 7.9,
     "base_margin": -7.9,
     "base_total": 229.6,
-    "injury_home": 0.62,
+    "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.3
    },
@@ -1035,124 +1035,92 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_away": 1.28,
-      "ml_home": 3.85,
-      "spread_away": -8.5,
-      "spread_away_price": 1.9,
-      "spread_home": 8.5,
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_away": 1.51,
+      "ml_home": 2.5,
+      "spread_away": -4.5,
+      "spread_away_price": 1.87,
+      "spread_home": 4.5,
       "spread_home_price": 1.9,
-      "total": 230.5,
-      "over_price": 1.89,
-      "under_total": 230.5,
-      "under_price": 1.91
+      "total": 231.5,
+      "over_price": 1.91,
+      "under_total": 231.5,
+      "under_price": 1.83
      }
     ],
-    "spread_home": 8.5,
-    "total": 230.5,
-    "ml_home_prob": 0.2495,
+    "spread_home": 4.5,
+    "total": 231.5,
+    "ml_home_prob": 0.3766,
     "best": {
      "ml_home": {
-      "price": 3.85,
+      "price": 2.5,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.28,
+      "price": 1.51,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 8.5
+      "point": 4.5
      },
      "spread_away": {
-      "price": 1.9,
+      "price": 1.87,
       "book": "Sportsbet",
-      "point": -8.5
+      "point": -4.5
      },
      "over": {
-      "price": 1.89,
-      "book": "Sportsbet",
-      "point": 230.5
-     },
-     "under": {
       "price": 1.91,
       "book": "Sportsbet",
-      "point": 230.5
+      "point": 231.5
+     },
+     "under": {
+      "price": 1.83,
+      "book": "Sportsbet",
+      "point": 231.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "NO",
-     "side_is_home": true,
-     "line": 8.5,
-     "edge_pts": 0.0,
-     "prob": 0.501,
-     "price": 1.9,
+     "side": "LAL",
+     "side_is_home": false,
+     "line": -4.5,
+     "edge_pts": 3.4,
+     "prob": 0.592,
+     "price": 1.87,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 230.5,
-     "edge_pts": 1.0,
-     "prob": 0.522,
-     "price": 1.91,
+     "line": 231.5,
+     "edge_pts": 1.9,
+     "prob": 0.541,
+     "price": 1.83,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "ml": {
-     "side": "NO",
-     "side_is_home": true,
-     "prob": 0.278,
-     "market_prob": 0.249,
-     "edge": 0.029,
-     "price": 3.85,
+     "side": "LAL",
+     "side_is_home": false,
+     "prob": 0.707,
+     "market_prob": 0.623,
+     "edge": 0.084,
+     "price": 1.51,
      "book": "Sportsbet",
-     "ev": 0.072,
-     "pick": false,
-     "strong": false
+     "ev": 0.068,
+     "pick": true,
+     "strong": true
     }
    },
    "injuries": {
     "home": [
-     {
-      "name": "Trey Murphy III",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
-      "long": "Murphy missed Monday's 113-105 win over the Kings due to bilateral patellar tendinopathy, but he's on track to get back out there for Wednesday's game. Murphy's return will likely mean Trendon Watford heads back to the second unit.",
-      "date": "2026-12-01T22:35Z",
-      "return_date": "2026-12-02",
-      "prob_out": 0.35,
-      "value": 1.76,
-      "impact": 0.62,
-      "rotation": true,
-      "recent_share": 0.4,
-      "mpg": 33.6,
-      "gs36": 17.0
-     },
-     {
-      "name": "Yves Missi",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "short": "Missi (knee) has been upgraded to probable for Wednesday's game against the Lakers.",
-      "long": "Missi initially drew a questionable tag, though he's now trending toward returning from a one-game absence due to left knee soreness. DeAndre Jordan, who started Monday's win over the Kings, could fall out of the rotation entirely if Missi is cleared to return. The third-year center has averaged 4.2 points and 9.4 rebounds in 24.6 minutes per contest over his last five outings.",
-      "date": "2026-12-02T18:58Z",
-      "return_date": "2026-12-02",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 22.7,
-      "gs36": 10.4
-     },
      {
       "name": "Bennedict Mathurin",
       "pos": "G",
@@ -1318,7 +1286,7 @@
   {
    "id": 401910085,
    "date_utc": "2026-12-03T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 1,
@@ -1365,52 +1333,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 1.42,
-      "ml_away": 2.99,
-      "spread_home": -6.5,
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 1.43,
+      "ml_away": 2.75,
+      "spread_home": -5.5,
       "spread_home_price": 1.92,
-      "spread_away": 6.5,
-      "spread_away_price": 1.88,
-      "total": 227.5,
-      "over_price": 1.91,
-      "under_total": 227.5,
-      "under_price": 1.89
+      "spread_away": 5.5,
+      "spread_away_price": 1.85,
+      "total": 233.5,
+      "over_price": 1.9,
+      "under_total": 233.5,
+      "under_price": 1.84
      }
     ],
-    "spread_home": -6.5,
-    "total": 227.5,
-    "ml_home_prob": 0.678,
+    "spread_home": -5.5,
+    "total": 233.5,
+    "ml_home_prob": 0.6579,
     "best": {
      "ml_home": {
-      "price": 1.42,
+      "price": 1.43,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.99,
+      "price": 2.75,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
       "price": 1.92,
       "book": "Sportsbet",
-      "point": -6.5
+      "point": -5.5
      },
      "spread_away": {
-      "price": 1.88,
+      "price": 1.85,
       "book": "Sportsbet",
-      "point": 6.5
+      "point": 5.5
      },
      "over": {
-      "price": 1.91,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 227.5
+      "point": 233.5
      },
      "under": {
-      "price": 1.89,
+      "price": 1.84,
       "book": "Sportsbet",
-      "point": 227.5
+      "point": 233.5
      }
     }
    },
@@ -1418,9 +1386,9 @@
     "spread": {
      "side": "ATL",
      "side_is_home": true,
-     "line": -6.5,
-     "edge_pts": 0.4,
-     "prob": 0.512,
+     "line": -5.5,
+     "edge_pts": 1.4,
+     "prob": 0.54,
      "price": 1.92,
      "book": "Sportsbet",
      "pick": false,
@@ -1428,23 +1396,23 @@
     },
     "total": {
      "side": "Under",
-     "line": 227.5,
-     "edge_pts": 2.9,
-     "prob": 0.56,
-     "price": 1.89,
+     "line": 233.5,
+     "edge_pts": 8.9,
+     "prob": 0.681,
+     "price": 1.84,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "ml": {
      "side": "ATL",
      "side_is_home": true,
      "prob": 0.685,
-     "market_prob": 0.678,
-     "edge": 0.007,
-     "price": 1.42,
+     "market_prob": 0.658,
+     "edge": 0.027,
+     "price": 1.43,
      "book": "Sportsbet",
-     "ev": -0.028,
+     "ev": -0.021,
      "pick": false,
      "strong": false
     }
@@ -1586,9 +1554,9 @@
    "news": {
     "home": [
      {
-      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James out against Nuggets",
-      "description": "The Sixers will be without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
-      "published": "2026-12-02T22:20:05Z",
+      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss game against Nuggets",
+      "description": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets.",
+      "published": "2026-12-03T00:19:34Z",
       "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
      },
      {
@@ -1665,7 +1633,7 @@
   {
    "id": 401910088,
    "date_utc": "2026-12-03T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 24,
@@ -1694,16 +1662,16 @@
     "b2b": true
    },
    "model": {
-    "home_pts": 115.3,
-    "away_pts": 104.3,
-    "margin": 11.1,
-    "total": 219.6,
-    "home_win_prob": 0.779,
-    "home_line": -11.1,
+    "home_pts": 116.4,
+    "away_pts": 102.6,
+    "margin": 13.8,
+    "total": 219.1,
+    "home_win_prob": 0.831,
+    "home_line": -13.8,
     "base_margin": 9.0,
-    "base_total": 221.0,
-    "injury_home": 2.4,
-    "injury_away": 4.49,
+    "base_total": 220.9,
+    "injury_home": 2.3,
+    "injury_away": 7.1,
     "hca": 1.3
    },
    "market": {
@@ -1712,87 +1680,87 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 1.12,
-      "ml_away": 6.8,
-      "spread_home": -15.5,
-      "spread_home_price": 1.96,
-      "spread_away": 15.5,
-      "spread_away_price": 1.84,
-      "total": 214.5,
-      "over_price": 1.91,
-      "under_total": 214.5,
-      "under_price": 1.89
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 1.1,
+      "ml_away": 6.5,
+      "spread_home": -13.5,
+      "spread_home_price": 1.97,
+      "spread_away": 13.5,
+      "spread_away_price": 1.81,
+      "total": 215.5,
+      "over_price": 1.7,
+      "under_total": 215.5,
+      "under_price": 2.07
      }
     ],
-    "spread_home": -15.5,
-    "total": 214.5,
-    "ml_home_prob": 0.8586,
+    "spread_home": -13.5,
+    "total": 215.5,
+    "ml_home_prob": 0.8553,
     "best": {
      "ml_home": {
-      "price": 1.12,
+      "price": 1.1,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 6.8,
+      "price": 6.5,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.96,
+      "price": 1.97,
       "book": "Sportsbet",
-      "point": -15.5
+      "point": -13.5
      },
      "spread_away": {
-      "price": 1.84,
+      "price": 1.81,
       "book": "Sportsbet",
-      "point": 15.5
+      "point": 13.5
      },
      "over": {
-      "price": 1.91,
+      "price": 1.7,
       "book": "Sportsbet",
-      "point": 214.5
+      "point": 215.5
      },
      "under": {
-      "price": 1.89,
+      "price": 2.07,
       "book": "Sportsbet",
-      "point": 214.5
+      "point": 215.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "TOR",
-     "side_is_home": false,
-     "line": 15.5,
-     "edge_pts": 4.4,
-     "prob": 0.62,
-     "price": 1.84,
+     "side": "SA",
+     "side_is_home": true,
+     "line": -13.5,
+     "edge_pts": 0.3,
+     "prob": 0.508,
+     "price": 1.97,
      "book": "Sportsbet",
-     "pick": true,
+     "pick": false,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 214.5,
-     "edge_pts": 5.1,
-     "prob": 0.606,
-     "price": 1.91,
+     "line": 215.5,
+     "edge_pts": 3.6,
+     "prob": 0.575,
+     "price": 1.7,
      "book": "Sportsbet",
-     "pick": true,
+     "pick": false,
      "strong": false
     },
     "ml": {
      "side": "TOR",
      "side_is_home": false,
-     "prob": 0.221,
-     "market_prob": 0.141,
-     "edge": 0.08,
-     "price": 6.8,
+     "prob": 0.169,
+     "market_prob": 0.145,
+     "edge": 0.025,
+     "price": 6.5,
      "book": "Sportsbet",
-     "ev": 0.504,
-     "pick": true,
+     "ev": 0.101,
+     "pick": false,
      "strong": false
     }
    },
@@ -1813,22 +1781,6 @@
       "recent_share": 1.0,
       "mpg": 32.3,
       "gs36": 18.8
-     },
-     {
-      "name": "Julian Champagnie",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
-      "long": "The Spurs may want Champagnie to test his hamstring while going through his pregame routine, so he could be headed for a game-time decision. If he's not able to give it a go, Harrison Barnes or Keldon Johnson could draw the start.",
-      "date": "2026-12-01T23:15Z",
-      "return_date": "2026-12-02",
-      "prob_out": 0.35,
-      "value": 0.29,
-      "impact": 0.1,
-      "rotation": true,
-      "recent_share": 1.0,
-      "mpg": 29.7,
-      "gs36": 12.9
      },
      {
       "name": "Tobias Harris",
@@ -1867,14 +1819,14 @@
      {
       "name": "Scottie Barnes",
       "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",
-      "long": "After racking up 39 points, nine assists, four rebounds, three steals and a block across 38 minutes in Tuesday's loss to the Rockets. Barnes is in danger of missing the second leg of this back-to-back due to right knee soreness. If the star forward joins RJ Barrett (hamstring), Kawhi Leonard (knee), Immanuel Quickley (foot) and Collin Murray-Boyles (shin) on the inactive list, Jamison Battle, Kyle Anderson and Alijah Martin would all be candidates to see a significant uptick in minutes.",
-      "date": "2026-12-02T18:15Z",
-      "return_date": "2026-12-02",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+      "long": "Barnes had a monster game in Tuesday's loss to Houston. However, he also suffered a knee injury. While the 25-year-old was able to finish the contest, he will sit out Wednesday. Without Barnes, Jamison Battle, Kyle Anderson and Trayce Jackson-Davis are candidates for more minutes.",
+      "date": "2026-12-03T00:02Z",
+      "return_date": "2026-12-07",
+      "prob_out": 1.0,
       "value": 4.03,
-      "impact": 1.41,
+      "impact": 4.03,
       "rotation": true,
       "recent_share": 0.7,
       "mpg": 36.0,
@@ -1989,7 +1941,7 @@
      {
       "headline": "Raptors' Darko Rajakovic fined $25K for postgame rant over officiating",
       "description": "Raptors coach Darko Rajakovic was hit with a $25,000 fine by the NBA following his rant after Tuesday's loss in which he called the officiating \"complete B.S.\"",
-      "published": "2026-12-02T23:38:26Z",
+      "published": "2026-12-03T00:03:53Z",
       "url": "https://www.espn.com/nba/story/_/id/50668693/raptors-rajakovic-fined-25k-rant-officiating"
      },
      {
@@ -2028,7 +1980,7 @@
   {
    "id": 401910080,
    "date_utc": "2026-12-03T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 15,
@@ -2057,16 +2009,16 @@
     "b2b": true
    },
    "model": {
-    "home_pts": 103.8,
-    "away_pts": 113.2,
-    "margin": -9.4,
-    "total": 217.0,
-    "home_win_prob": 0.257,
-    "home_line": 9.4,
+    "home_pts": 105.1,
+    "away_pts": 111.3,
+    "margin": -6.2,
+    "total": 216.4,
+    "home_win_prob": 0.335,
+    "home_line": 6.2,
     "base_margin": -8.8,
-    "base_total": 217.2,
-    "injury_home": 0.63,
-    "injury_away": 0.0,
+    "base_total": 217.1,
+    "injury_home": 0.51,
+    "injury_away": 3.17,
     "hca": 1.3
    },
    "market": {
@@ -2075,86 +2027,86 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 3.6,
-      "ml_away": 1.31,
-      "spread_home": 8.5,
-      "spread_home_price": 1.85,
-      "spread_away": -8.5,
-      "spread_away_price": 1.95,
-      "total": 223.5,
-      "over_price": 1.89,
-      "under_total": 223.5,
-      "under_price": 1.91
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 2.85,
+      "ml_away": 1.41,
+      "spread_home": 6.5,
+      "spread_home_price": 1.87,
+      "spread_away": -6.5,
+      "spread_away_price": 1.9,
+      "total": 220.5,
+      "over_price": 2.07,
+      "under_total": 220.5,
+      "under_price": 1.7
      }
     ],
-    "spread_home": 8.5,
-    "total": 223.5,
-    "ml_home_prob": 0.2668,
+    "spread_home": 6.5,
+    "total": 220.5,
+    "ml_home_prob": 0.331,
     "best": {
      "ml_home": {
-      "price": 3.6,
+      "price": 2.85,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.31,
+      "price": 1.41,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.85,
+      "price": 1.87,
       "book": "Sportsbet",
-      "point": 8.5
+      "point": 6.5
      },
      "spread_away": {
-      "price": 1.95,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": -8.5
+      "point": -6.5
      },
      "over": {
-      "price": 1.89,
+      "price": 2.07,
       "book": "Sportsbet",
-      "point": 223.5
+      "point": 220.5
      },
      "under": {
-      "price": 1.91,
+      "price": 1.7,
       "book": "Sportsbet",
-      "point": 223.5
+      "point": 220.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "NY",
-     "side_is_home": false,
-     "line": -8.5,
-     "edge_pts": 0.9,
-     "prob": 0.526,
-     "price": 1.95,
+     "side": "MIL",
+     "side_is_home": true,
+     "line": 6.5,
+     "edge_pts": 0.3,
+     "prob": 0.51,
+     "price": 1.87,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 223.5,
-     "edge_pts": 6.5,
-     "prob": 0.634,
-     "price": 1.91,
+     "line": 220.5,
+     "edge_pts": 4.1,
+     "prob": 0.586,
+     "price": 1.7,
      "book": "Sportsbet",
      "pick": true,
-     "strong": true
+     "strong": false
     },
     "ml": {
-     "side": "NY",
-     "side_is_home": false,
-     "prob": 0.743,
-     "market_prob": 0.733,
-     "edge": 0.01,
-     "price": 1.31,
+     "side": "MIL",
+     "side_is_home": true,
+     "prob": 0.335,
+     "market_prob": 0.331,
+     "edge": 0.004,
+     "price": 2.85,
      "book": "Sportsbet",
-     "ev": -0.026,
+     "ev": -0.045,
      "pick": false,
      "strong": false
     }
@@ -2176,22 +2128,6 @@
       "recent_share": 0.6,
       "mpg": 16.0,
       "gs36": 15.1
-     },
-     {
-      "name": "Jaime Jaquez Jr.",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks.",
-      "long": "Jaquez has missed the past two games for the Bucks with an ankle injury, but it looks like there's a chance he might be able to get back out there for Wednesday's game. If Jaquez is cleared to play, there will be fewer minutes available for Ousmane Dieng and Nate Ament.",
-      "date": "2026-12-01T23:17Z",
-      "return_date": "2026-12-02",
-      "prob_out": 0.35,
-      "value": 0.32,
-      "impact": 0.11,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 28.2,
-      "gs36": 13.1
      },
      {
       "name": "Cormac Ryan",
@@ -2227,6 +2163,22 @@
      }
     ],
     "away": [
+     {
+      "name": "Karl-Anthony Towns",
+      "pos": "C",
+      "status": "Out",
+      "short": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+      "long": "Towns will miss just his second game of the season due to right Achilles soreness. With Andre Drummond (concussion) sidelined, James Wiseman could draw the first start of his Knicks' tenure, while Pacome Dadiet and Mohamed Diawara should get a boost in minutes off the bench.",
+      "date": "2026-12-03T00:00Z",
+      "return_date": "2026-12-06",
+      "prob_out": 1.0,
+      "value": 3.17,
+      "impact": 3.17,
+      "rotation": true,
+      "recent_share": 0.9,
+      "mpg": 32.8,
+      "gs36": 21.3
+     },
      {
       "name": "Jordan Clarkson",
       "pos": "G",
@@ -2302,6 +2254,12 @@
     ],
     "away": [
      {
+      "headline": "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness",
+      "description": "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.",
+      "published": "2026-12-03T00:30:22Z",
+      "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness"
+     },
+     {
       "headline": "Kendrick Perkins: Knicks are too 'complacent' right now",
       "description": "Kendrick Perkins: Knicks are too 'complacent' right now",
       "published": "2026-12-02T21:19:20Z",
@@ -2330,12 +2288,6 @@
       "description": "\u2014 Matas Buzelis and Jalen Smith each scored 26 points as the Chicago Bulls rallied from 17 points down to beat the New York Knicks 123-117 on Tuesday night for their fourth straight victory.",
       "published": "2026-12-02T03:54:32Z",
       "url": "http://www.espn.com/nba/recap?gameId=401910071"
-     },
-     {
-      "headline": "Bulls down the Knicks at home",
-      "description": "Bulls down the Knicks at home",
-      "published": "2026-12-02T03:44:00Z",
-      "url": "https://www.espn.com/video/clip/_/id/50659931/bulls-knicks-home"
      }
     ]
    }
@@ -2343,7 +2295,7 @@
   {
    "id": 401910082,
    "date_utc": "2026-12-03T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 25,
@@ -2375,7 +2327,7 @@
     "home_pts": 117.8,
     "away_pts": 102.9,
     "margin": 14.9,
-    "total": 220.8,
+    "total": 220.7,
     "home_win_prob": 0.849,
     "home_line": -14.9,
     "base_margin": 13.7,
@@ -2390,52 +2342,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_away": 5.0,
-      "ml_home": 1.19,
-      "spread_away": 11.5,
-      "spread_away_price": 1.92,
-      "spread_home": -11.5,
-      "spread_home_price": 1.88,
-      "total": 223.5,
-      "over_price": 1.9,
-      "under_total": 223.5,
-      "under_price": 1.9
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_away": 4.1,
+      "ml_home": 1.22,
+      "spread_away": 10.5,
+      "spread_away_price": 1.75,
+      "spread_home": -10.5,
+      "spread_home_price": 2.04,
+      "total": 216.5,
+      "over_price": 1.74,
+      "under_total": 216.5,
+      "under_price": 2.02
      }
     ],
-    "spread_home": -11.5,
-    "total": 223.5,
-    "ml_home_prob": 0.8078,
+    "spread_home": -10.5,
+    "total": 216.5,
+    "ml_home_prob": 0.7707,
     "best": {
      "ml_home": {
-      "price": 1.19,
+      "price": 1.22,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 5.0,
+      "price": 4.1,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.88,
+      "price": 2.04,
       "book": "Sportsbet",
-      "point": -11.5
+      "point": -10.5
      },
      "spread_away": {
-      "price": 1.92,
+      "price": 1.75,
       "book": "Sportsbet",
-      "point": 11.5
+      "point": 10.5
      },
      "over": {
-      "price": 1.9,
+      "price": 1.74,
       "book": "Sportsbet",
-      "point": 223.5
+      "point": 216.5
      },
      "under": {
-      "price": 1.9,
+      "price": 2.02,
       "book": "Sportsbet",
-      "point": 223.5
+      "point": 216.5
      }
     }
    },
@@ -2443,34 +2395,34 @@
     "spread": {
      "side": "OKC",
      "side_is_home": true,
-     "line": -11.5,
-     "edge_pts": 3.4,
-     "prob": 0.594,
-     "price": 1.88,
+     "line": -10.5,
+     "edge_pts": 4.4,
+     "prob": 0.62,
+     "price": 2.04,
      "book": "Sportsbet",
      "pick": true,
      "strong": false
     },
     "total": {
-     "side": "Under",
-     "line": 223.5,
-     "edge_pts": 2.7,
-     "prob": 0.558,
-     "price": 1.9,
+     "side": "Over",
+     "line": 216.5,
+     "edge_pts": 4.2,
+     "prob": 0.589,
+     "price": 1.74,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "ml": {
      "side": "OKC",
      "side_is_home": true,
      "prob": 0.849,
-     "market_prob": 0.808,
-     "edge": 0.042,
-     "price": 1.19,
+     "market_prob": 0.771,
+     "edge": 0.079,
+     "price": 1.22,
      "book": "Sportsbet",
-     "ev": 0.011,
-     "pick": false,
+     "ev": 0.036,
+     "pick": true,
      "strong": false
     }
    },
@@ -2674,7 +2626,7 @@
   {
    "id": 401910079,
    "date_utc": "2026-12-03T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 6,
@@ -2710,7 +2662,7 @@
     "home_win_prob": 0.547,
     "home_line": -1.7,
     "base_margin": 2.1,
-    "base_total": 219.4,
+    "base_total": 219.3,
     "injury_home": 0.35,
     "injury_away": 0.0,
     "hca": 1.3
@@ -2721,87 +2673,87 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 1.86,
-      "ml_away": 1.99,
-      "spread_home": -1.5,
-      "spread_home_price": 1.94,
-      "spread_away": 1.5,
-      "spread_away_price": 1.86,
-      "total": 218.5,
-      "over_price": 1.9,
-      "under_total": 218.5,
-      "under_price": 1.9
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 1.57,
+      "ml_away": 2.35,
+      "spread_home": -3.5,
+      "spread_home_price": 1.83,
+      "spread_away": 3.5,
+      "spread_away_price": 1.95,
+      "total": 212.5,
+      "over_price": 1.94,
+      "under_total": 212.5,
+      "under_price": 1.8
      }
     ],
-    "spread_home": -1.5,
-    "total": 218.5,
-    "ml_home_prob": 0.5169,
+    "spread_home": -3.5,
+    "total": 212.5,
+    "ml_home_prob": 0.5995,
     "best": {
      "ml_home": {
-      "price": 1.86,
+      "price": 1.57,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.99,
+      "price": 2.35,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 1.83,
       "book": "Sportsbet",
-      "point": -1.5
+      "point": -3.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.95,
       "book": "Sportsbet",
-      "point": 1.5
+      "point": 3.5
      },
      "over": {
-      "price": 1.9,
+      "price": 1.94,
       "book": "Sportsbet",
-      "point": 218.5
+      "point": 212.5
      },
      "under": {
-      "price": 1.9,
+      "price": 1.8,
       "book": "Sportsbet",
-      "point": 218.5
+      "point": 212.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "DAL",
-     "side_is_home": true,
-     "line": -1.5,
-     "edge_pts": 0.2,
-     "prob": 0.506,
-     "price": 1.94,
+     "side": "ORL",
+     "side_is_home": false,
+     "line": 3.5,
+     "edge_pts": 1.8,
+     "prob": 0.549,
+     "price": 1.95,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 218.5,
-     "edge_pts": 0.8,
-     "prob": 0.517,
-     "price": 1.9,
+     "line": 212.5,
+     "edge_pts": 6.8,
+     "prob": 0.64,
+     "price": 1.94,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "ml": {
-     "side": "DAL",
-     "side_is_home": true,
-     "prob": 0.547,
-     "market_prob": 0.517,
-     "edge": 0.03,
-     "price": 1.86,
+     "side": "ORL",
+     "side_is_home": false,
+     "prob": 0.453,
+     "market_prob": 0.4,
+     "edge": 0.052,
+     "price": 2.35,
      "book": "Sportsbet",
-     "ev": 0.018,
-     "pick": false,
+     "ev": 0.064,
+     "pick": true,
      "strong": false
     }
    },
@@ -3100,17 +3052,17 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
+      "updated": "2026-12-03T01:24:16Z",
       "ml_home": 1.28,
       "ml_away": 3.85,
       "spread_home": -9.5,
-      "spread_home_price": 1.9,
+      "spread_home_price": 1.96,
       "spread_away": 9.5,
-      "spread_away_price": 1.9,
+      "spread_away_price": 1.84,
       "total": 221.5,
-      "over_price": 1.85,
+      "over_price": 1.93,
       "under_total": 221.5,
-      "under_price": 1.96
+      "under_price": 1.87
      }
     ],
     "spread_home": -9.5,
@@ -3128,22 +3080,22 @@
       "point": null
      },
      "spread_home": {
-      "price": 1.9,
+      "price": 1.96,
       "book": "Sportsbet",
       "point": -9.5
      },
      "spread_away": {
-      "price": 1.9,
+      "price": 1.84,
       "book": "Sportsbet",
       "point": 9.5
      },
      "over": {
-      "price": 1.85,
+      "price": 1.93,
       "book": "Sportsbet",
       "point": 221.5
      },
      "under": {
-      "price": 1.96,
+      "price": 1.87,
       "book": "Sportsbet",
       "point": 221.5
      }
@@ -3156,7 +3108,7 @@
      "line": 9.5,
      "edge_pts": 1.1,
      "prob": 0.531,
-     "price": 1.9,
+     "price": 1.84,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -3166,7 +3118,7 @@
      "line": 221.5,
      "edge_pts": 0.9,
      "prob": 0.519,
-     "price": 1.85,
+     "price": 1.93,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -3189,12 +3141,12 @@
      {
       "name": "Jalen Green",
       "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
-      "long": "Green is in danger of missing the second leg of this back-to-back set after posting 13 points, five rebounds, five assists and a steal across 30 minutes in Tuesday's loss to the Clippers. If the 24-year-old guard is unable to play, Luke Kennard and Collin Gillespie would likely see increased playing time.",
-      "date": "2026-12-02T20:23Z",
-      "return_date": "2026-12-02",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
+      "long": "Green was carrying a questionable tag, but the shooting guard ultimately won't suit up for Wednesday's contest. As a result, he'll miss the second leg of this back-to-back set after posting 13 points, five rebounds, five assists and a steal across 30 minutes in Tuesday's loss to the Clippers. Luke Kennard and Collin Gillespie are options to replace him in the lineup, and both could see an uptick in playing time as well.",
+      "date": "2026-12-03T00:25Z",
+      "return_date": "2026-12-06",
+      "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
       "rotation": true,
@@ -3365,7 +3317,7 @@
     "b2b": true
    },
    "model": {
-    "home_pts": 105.0,
+    "home_pts": 104.9,
     "away_pts": 113.6,
     "margin": -8.7,
     "total": 218.6,
@@ -3383,9 +3335,9 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
-      "ml_home": 2.5,
-      "ml_away": 1.56,
+      "updated": "2026-12-03T01:24:16Z",
+      "ml_home": 2.55,
+      "ml_away": 1.54,
       "spread_home": 4.5,
       "spread_home_price": 1.9,
       "spread_away": -4.5,
@@ -3398,15 +3350,15 @@
     ],
     "spread_home": 4.5,
     "total": 216.5,
-    "ml_home_prob": 0.3842,
+    "ml_home_prob": 0.3765,
     "best": {
      "ml_home": {
-      "price": 2.5,
+      "price": 2.55,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.56,
+      "price": 1.54,
       "book": "Sportsbet",
       "point": null
      },
@@ -3448,7 +3400,7 @@
      "side": "Over",
      "line": 216.5,
      "edge_pts": 2.1,
-     "prob": 0.544,
+     "prob": 0.543,
      "price": 1.91,
      "book": "Sportsbet",
      "pick": false,
@@ -3458,11 +3410,11 @@
      "side": "MIN",
      "side_is_home": false,
      "prob": 0.726,
-     "market_prob": 0.616,
-     "edge": 0.11,
-     "price": 1.56,
+     "market_prob": 0.623,
+     "edge": 0.102,
+     "price": 1.54,
      "book": "Sportsbet",
-     "ev": 0.132,
+     "ev": 0.118,
      "pick": true,
      "strong": true
     }
@@ -3762,7 +3714,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-02T23:43:19Z",
+      "updated": "2026-12-03T01:24:16Z",
       "ml_home": 1.2,
       "ml_away": 4.85,
       "spread_home": -10.5,
@@ -3827,7 +3779,7 @@
      "side": "Over",
      "line": 231.5,
      "edge_pts": 2.6,
-     "prob": 0.556,
+     "prob": 0.555,
      "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
@@ -4289,10 +4241,10 @@
       "name": "Damian Lillard",
       "pos": "G",
       "status": "Out",
-      "short": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-      "long": "Lillard remains sidelined due to soreness in his right calf, as he's slated to miss a third consecutive outing. Ja Morant returned from a lengthy absence and immediately returned to the starting lineup. Jrue Holiday and Scoot Henderson will continue earning extra minutes with Lillard out.",
-      "date": "2026-12-01T00:21Z",
-      "return_date": "2026-12-03",
+      "short": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+      "long": "Lillard will now miss his fourth consecutive game. Without him, Ja Morant, who has started the last two contests for Portland, is expected to remain with the first five.",
+      "date": "2026-12-03T01:11Z",
+      "return_date": "2026-12-05",
       "prob_out": 1.0,
       "value": 1.84,
       "impact": 1.84,
@@ -4320,12 +4272,12 @@
      {
       "name": "Yang Hansen",
       "pos": "C",
-      "status": "Day-To-Day",
+      "status": "Out",
       "short": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
       "long": "This will be Hansen's second straight game on the sidelines due to injury. His next chance to suit up will come Thursday against the Jazz.",
-      "date": "2026-12-02T14:58Z",
-      "return_date": "2026-12-03",
-      "prob_out": 0.35,
+      "date": "2026-12-03T01:13Z",
+      "return_date": "2026-12-05",
+      "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
       "rotation": false,
@@ -4384,36 +4336,36 @@
     ],
     "away": [
      {
-      "name": "Svi Mykhailiuk",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-      "long": "Mykhailiuk will miss a second straight game due to a left calf strain. His next opportunity to take the court will arrive Thursday in Portland.",
-      "date": "2026-12-02T14:59Z",
-      "return_date": "2026-12-03",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 23.3,
-      "gs36": 11.1
-     },
-     {
       "name": "Josh Green",
       "pos": "G",
-      "status": "Day-To-Day",
+      "status": "Out",
       "short": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
       "long": "Green didn't last long before suffering a sprained right ankle. For now, he should be considered questionable for Thursday's meeting with the Warriors. In the meantime, Josh Okogie is in line to absorb most of Green's minutes.",
-      "date": "2026-12-02T14:57Z",
-      "return_date": "2026-12-03",
-      "prob_out": 0.35,
+      "date": "2026-12-03T01:07Z",
+      "return_date": "2026-12-06",
+      "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
       "rotation": true,
       "recent_share": 1.0,
       "mpg": 19.5,
       "gs36": 5.8
+     },
+     {
+      "name": "Svi Mykhailiuk",
+      "pos": "G",
+      "status": "Out",
+      "short": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
+      "long": "Mykhailiuk will miss a third consecutive game due to a left calf strain. His next chance to suit up will come Sunday against the Bucks.",
+      "date": "2026-12-03T01:05Z",
+      "return_date": "2026-12-06",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": true,
+      "recent_share": 0.8,
+      "mpg": 23.3,
+      "gs36": 11.1
      },
      {
       "name": "Lauri Markkanen",
