@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T01:36:00.848750+00:00",
+  "generated_at": "2026-12-04T14:02:50.536353+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "467",
-   "used": "33",
-   "fetched_at": "2026-12-04T01:36:01.113015+00:00"
+   "remaining": "464",
+   "used": "36",
+   "fetched_at": "2026-12-04T14:02:50.726399+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -36,17 +36,17 @@
    "b2b_off": 0.2,
    "b2b_def": 0.9,
    "rest_adv": 0.5,
-   "playoff": -3.6,
+   "playoff": -3.5,
    "drift": -2.1
   }
  },
  "winner": {
-  "correct": 6,
-  "games": 11
+  "correct": 9,
+  "games": 14
  },
  "picks": {
   "spread": {
-   "wins": 1,
+   "wins": 2,
    "losses": 2,
    "pushes": 0
   },
@@ -57,28 +57,220 @@
   },
   "ml": {
    "wins": 1,
-   "losses": 1,
+   "losses": 3,
    "pushes": 0
   }
  },
  "all_leans": {
   "spread": {
-   "wins": 3,
-   "losses": 8,
+   "wins": 5,
+   "losses": 9,
    "pushes": 0
   },
   "total": {
-   "wins": 5,
-   "losses": 6,
+   "wins": 6,
+   "losses": 8,
    "pushes": 0
   },
   "ml": {
    "wins": 3,
-   "losses": 8,
+   "losses": 11,
    "pushes": 0
   }
  },
  "recent": [
+  {
+   "date_utc": "2026-12-04T03:00Z",
+   "home": "POR",
+   "away": "UTAH",
+   "model": {
+    "home_pts": 114.2,
+    "away_pts": 107.7,
+    "margin": 6.5,
+    "total": 222.0,
+    "home_win_prob": 0.673,
+    "home_line": -6.5,
+    "base_margin": 9.4,
+    "base_total": 222.6,
+    "injury_home": 2.92,
+    "injury_away": 0.0,
+    "hca": 1.3
+   },
+   "edges": {
+    "spread": {
+     "side": "UTAH",
+     "side_is_home": false,
+     "line": 10.5,
+     "edge_pts": 4.0,
+     "prob": 0.61,
+     "price": 1.86,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": false
+    },
+    "total": {
+     "side": "Under",
+     "line": 225.5,
+     "edge_pts": 3.5,
+     "prob": 0.574,
+     "price": 1.91,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "UTAH",
+     "side_is_home": false,
+     "prob": 0.327,
+     "market_prob": 0.224,
+     "edge": 0.103,
+     "price": 4.3,
+     "book": "Sportsbet",
+     "ev": 0.405,
+     "pick": true,
+     "strong": true
+    }
+   },
+   "market_source": "au",
+   "logged_at": "2026-12-04T01:36:00.848750+00:00",
+   "result": {
+    "home_score": 118.0,
+    "away_score": 109.0,
+    "winner_correct": true,
+    "spread": "win",
+    "total": "loss",
+    "ml": "loss"
+   },
+   "event_id": "401910089"
+  },
+  {
+   "date_utc": "2026-12-04T01:00Z",
+   "home": "CHI",
+   "away": "CLE",
+   "model": {
+    "home_pts": 118.2,
+    "away_pts": 120.7,
+    "margin": -2.5,
+    "total": 238.9,
+    "home_win_prob": 0.431,
+    "home_line": 2.5,
+    "base_margin": -1.9,
+    "base_total": 239.3,
+    "injury_home": 1.21,
+    "injury_away": 0.62,
+    "hca": 1.3
+   },
+   "edges": {
+    "spread": {
+     "side": "CHI",
+     "side_is_home": true,
+     "line": 4.5,
+     "edge_pts": 2.0,
+     "prob": 0.555,
+     "price": 1.88,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "total": {
+     "side": "Over",
+     "line": 235.5,
+     "edge_pts": 3.4,
+     "prob": 0.572,
+     "price": 1.9,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "CHI",
+     "side_is_home": true,
+     "prob": 0.431,
+     "market_prob": 0.392,
+     "edge": 0.039,
+     "price": 2.45,
+     "book": "Sportsbet",
+     "ev": 0.057,
+     "pick": false,
+     "strong": false
+    }
+   },
+   "market_source": "au",
+   "logged_at": "2026-12-03T23:31:18.687124+00:00",
+   "result": {
+    "home_score": 104.0,
+    "away_score": 116.0,
+    "winner_correct": true,
+    "spread": "loss",
+    "total": "loss",
+    "ml": "loss"
+   },
+   "event_id": "401910087"
+  },
+  {
+   "date_utc": "2026-12-04T00:30Z",
+   "home": "MIA",
+   "away": "WSH",
+   "model": {
+    "home_pts": 121.7,
+    "away_pts": 112.9,
+    "margin": 8.8,
+    "total": 234.6,
+    "home_win_prob": 0.73,
+    "home_line": -8.8,
+    "base_margin": 8.8,
+    "base_total": 234.6,
+    "injury_home": 0.0,
+    "injury_away": 0.0,
+    "hca": 1.3
+   },
+   "edges": {
+    "spread": {
+     "side": "WSH",
+     "side_is_home": false,
+     "line": 10.5,
+     "edge_pts": 1.7,
+     "prob": 0.546,
+     "price": 1.86,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "total": {
+     "side": "Over",
+     "line": 231.5,
+     "edge_pts": 3.1,
+     "prob": 0.565,
+     "price": 1.95,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "WSH",
+     "side_is_home": false,
+     "prob": 0.27,
+     "market_prob": 0.219,
+     "edge": 0.052,
+     "price": 4.4,
+     "book": "Sportsbet",
+     "ev": 0.189,
+     "pick": true,
+     "strong": false
+    }
+   },
+   "market_source": "au",
+   "logged_at": "2026-12-03T23:31:18.687124+00:00",
+   "result": {
+    "home_score": 125.0,
+    "away_score": 121.0,
+    "winner_correct": true,
+    "spread": "win",
+    "total": "win",
+    "ml": "loss"
+   },
+   "event_id": "401910086"
+  },
   {
    "date_utc": "2026-12-03T03:30Z",
    "home": "LAC",
