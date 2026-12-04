@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T23:31:18.687124+00:00",
+  "generated_at": "2026-12-04T01:36:00.848750+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "470",
-   "used": "30",
-   "fetched_at": "2026-12-03T23:31:18.913896+00:00"
+   "remaining": "467",
+   "used": "33",
+   "fetched_at": "2026-12-04T01:36:01.113015+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -44,7 +44,7 @@
   {
    "id": 401910086,
    "date_utc": "2026-12-04T00:30Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 14,
@@ -91,88 +91,88 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-03T23:31:07Z",
-      "ml_home": 1.23,
-      "ml_away": 4.4,
-      "spread_home": -10.5,
-      "spread_home_price": 1.94,
-      "spread_away": 10.5,
-      "spread_away_price": 1.86,
-      "total": 231.5,
-      "over_price": 1.95,
-      "under_total": 231.5,
-      "under_price": 1.86
+      "updated": "2026-12-04T01:35:56Z",
+      "ml_home": 1.87,
+      "ml_away": 1.9,
+      "spread_home": -1.5,
+      "spread_home_price": 2.0,
+      "spread_away": 1.5,
+      "spread_away_price": 1.78,
+      "total": 226.5,
+      "over_price": 1.76,
+      "under_total": 226.5,
+      "under_price": 1.98
      }
     ],
-    "spread_home": -10.5,
-    "total": 231.5,
-    "ml_home_prob": 0.7815,
+    "spread_home": -1.5,
+    "total": 226.5,
+    "ml_home_prob": 0.504,
     "best": {
      "ml_home": {
-      "price": 1.23,
+      "price": 1.87,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 4.4,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 2.0,
       "book": "Sportsbet",
-      "point": -10.5
+      "point": -1.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.78,
       "book": "Sportsbet",
-      "point": 10.5
+      "point": 1.5
      },
      "over": {
-      "price": 1.95,
+      "price": 1.76,
       "book": "Sportsbet",
-      "point": 231.5
+      "point": 226.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.98,
       "book": "Sportsbet",
-      "point": 231.5
+      "point": 226.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "WSH",
-     "side_is_home": false,
-     "line": 10.5,
-     "edge_pts": 1.7,
-     "prob": 0.546,
-     "price": 1.86,
+     "side": "MIA",
+     "side_is_home": true,
+     "line": -1.5,
+     "edge_pts": 7.3,
+     "prob": 0.694,
+     "price": 2.0,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "total": {
      "side": "Over",
-     "line": 231.5,
-     "edge_pts": 3.1,
-     "prob": 0.565,
-     "price": 1.95,
+     "line": 226.5,
+     "edge_pts": 8.1,
+     "prob": 0.666,
+     "price": 1.76,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "ml": {
-     "side": "WSH",
-     "side_is_home": false,
-     "prob": 0.27,
-     "market_prob": 0.219,
-     "edge": 0.052,
-     "price": 4.4,
+     "side": "MIA",
+     "side_is_home": true,
+     "prob": 0.73,
+     "market_prob": 0.504,
+     "edge": 0.226,
+     "price": 1.87,
      "book": "Sportsbet",
-     "ev": 0.189,
+     "ev": 0.365,
      "pick": true,
-     "strong": false
+     "strong": true
     }
    },
    "injuries": {
@@ -326,7 +326,7 @@
   {
    "id": 401910087,
    "date_utc": "2026-12-04T01:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 4,
@@ -355,16 +355,16 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 118.2,
-    "away_pts": 120.7,
-    "margin": -2.5,
-    "total": 238.9,
-    "home_win_prob": 0.431,
-    "home_line": 2.5,
+    "home_pts": 118.0,
+    "away_pts": 121.1,
+    "margin": -3.1,
+    "total": 239.0,
+    "home_win_prob": 0.415,
+    "home_line": 3.1,
     "base_margin": -1.9,
     "base_total": 239.3,
     "injury_home": 1.21,
-    "injury_away": 0.62,
+    "injury_away": 0.0,
     "hca": 1.3
    },
    "market": {
@@ -373,52 +373,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-03T23:31:07Z",
-      "ml_home": 2.45,
-      "ml_away": 1.58,
-      "spread_home": 4.5,
-      "spread_home_price": 1.88,
-      "spread_away": -4.5,
-      "spread_away_price": 1.92,
-      "total": 235.5,
-      "over_price": 1.9,
-      "under_total": 235.5,
-      "under_price": 1.9
+      "updated": "2026-12-04T01:35:56Z",
+      "ml_home": 2.6,
+      "ml_away": 1.48,
+      "spread_home": 6.5,
+      "spread_home_price": 1.81,
+      "spread_away": -6.5,
+      "spread_away_price": 1.97,
+      "total": 226.5,
+      "over_price": 1.78,
+      "under_total": 226.5,
+      "under_price": 1.95
      }
     ],
-    "spread_home": 4.5,
-    "total": 235.5,
-    "ml_home_prob": 0.3921,
+    "spread_home": 6.5,
+    "total": 226.5,
+    "ml_home_prob": 0.3627,
     "best": {
      "ml_home": {
-      "price": 2.45,
+      "price": 2.6,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.58,
+      "price": 1.48,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.88,
+      "price": 1.81,
       "book": "Sportsbet",
-      "point": 4.5
+      "point": 6.5
      },
      "spread_away": {
-      "price": 1.92,
+      "price": 1.97,
       "book": "Sportsbet",
-      "point": -4.5
+      "point": -6.5
      },
      "over": {
-      "price": 1.9,
+      "price": 1.78,
       "book": "Sportsbet",
-      "point": 235.5
+      "point": 226.5
      },
      "under": {
-      "price": 1.9,
+      "price": 1.95,
       "book": "Sportsbet",
-      "point": 235.5
+      "point": 226.5
      }
     }
    },
@@ -426,34 +426,34 @@
     "spread": {
      "side": "CHI",
      "side_is_home": true,
-     "line": 4.5,
-     "edge_pts": 2.0,
-     "prob": 0.555,
-     "price": 1.88,
+     "line": 6.5,
+     "edge_pts": 3.4,
+     "prob": 0.593,
+     "price": 1.81,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 235.5,
-     "edge_pts": 3.4,
-     "prob": 0.572,
-     "price": 1.9,
+     "line": 226.5,
+     "edge_pts": 12.5,
+     "prob": 0.747,
+     "price": 1.78,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "ml": {
      "side": "CHI",
      "side_is_home": true,
-     "prob": 0.431,
-     "market_prob": 0.392,
-     "edge": 0.039,
-     "price": 2.45,
+     "prob": 0.415,
+     "market_prob": 0.363,
+     "edge": 0.052,
+     "price": 2.6,
      "book": "Sportsbet",
-     "ev": 0.057,
-     "pick": false,
+     "ev": 0.078,
+     "pick": true,
      "strong": false
     }
    },
@@ -493,22 +493,6 @@
      }
     ],
     "away": [
-     {
-      "name": "James Harden",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Harden (illness) is questionable for Thursday's game against Chicago.",
-      "long": "Harden didn't play in Tuesday's 124-107 loss to Indiana due to an illness. If he remains out Thursday versus the Bulls, Sam Merrill could draw another start.",
-      "date": "2026-12-02T23:04Z",
-      "return_date": "2026-12-03",
-      "prob_out": 0.35,
-      "value": 1.76,
-      "impact": 0.62,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 34.8,
-      "gs36": 16.9
-     },
      {
       "name": "Norchad Omier",
       "pos": "C",
@@ -688,7 +672,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-03T23:31:07Z",
+      "updated": "2026-12-04T01:35:56Z",
       "ml_home": 1.24,
       "ml_away": 4.3,
       "spread_home": -10.5,
@@ -1051,7 +1035,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-03T23:31:07Z",
+      "updated": "2026-12-04T01:35:56Z",
       "ml_home": 1.93,
       "ml_away": 1.9,
       "spread_home": 1.5,
@@ -1382,7 +1366,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-03T23:31:07Z",
+      "updated": "2026-12-04T01:35:56Z",
       "ml_home": 3.7,
       "ml_away": 1.3,
       "spread_home": 8.5,
@@ -1567,12 +1551,28 @@
     ],
     "away": [
      {
+      "name": "Jayden Quaintance",
+      "pos": "F",
+      "status": "Out",
+      "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+      "long": "Quaintance underwent right knee surgery in mid-July and remains without a clear timetable to return. He can be considered week-to-week until the Spurs offer an update on his progress.",
+      "date": "2026-12-03T23:20Z",
+      "return_date": "2026-12-13",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": null,
+      "gs36": null
+     },
+     {
       "name": "Tobias Harris",
       "pos": "F",
       "status": "Out",
-      "short": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-      "long": "Harris has yet to make his team debut due to a left calf strain he sustained during training camp. The veteran forward will likely operate on a minutes restriction once he's cleared to play, though his return will still leave fewer minutes available for guys like Carter Bryant and Harrison Barnes.",
-      "date": "2026-11-29T19:26Z",
+      "short": "Harris (calf) is out for Friday's game against the Mavericks.",
+      "long": "The veteran forward is still waiting to make his season debut for the Spurs. Harris remains in recovery mode due to a preseason calf strain.",
+      "date": "2026-12-03T23:19Z",
       "return_date": "2026-12-13",
       "prob_out": 1.0,
       "value": 0.0,
@@ -1581,22 +1581,6 @@
       "recent_share": 0.0,
       "mpg": 32.1,
       "gs36": 13.2
-     },
-     {
-      "name": "Jayden Quaintance",
-      "pos": "F",
-      "status": "Out",
-      "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-      "long": "The Spurs are expected to exercise extreme caution with the big man, as Quaintance suffered a torn ACL and meniscus with Arizona State in February 2025 before appearing in only four games with Kentucky last season due to severe complications and persistent swelling. The 19-year-old underwent a cleanup procedure on his meniscus in mid-July, and the Spurs will likely want him at 100 percent before ramping him up to basketball activities.",
-      "date": "2026-10-05T21:43Z",
-      "return_date": "2026-12-04",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": null,
-      "gs36": null
      }
     ]
    },
