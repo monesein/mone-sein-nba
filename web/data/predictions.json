@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T19:42:34.730737+00:00",
+  "generated_at": "2026-12-06T22:34:38.371774+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "437",
-   "used": "63",
-   "fetched_at": "2026-12-06T19:42:34.919595+00:00"
+   "remaining": "434",
+   "used": "66",
+   "fetched_at": "2026-12-06T22:34:38.481535+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -44,7 +44,7 @@
   {
    "id": 401937096,
    "date_utc": "2026-12-06T20:30Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 10,
@@ -74,14 +74,14 @@
    },
    "model": {
     "home_pts": 114.9,
-    "away_pts": 105.7,
-    "margin": 9.2,
+    "away_pts": 105.6,
+    "margin": 9.3,
     "total": 220.5,
-    "home_win_prob": 0.738,
-    "home_line": -9.2,
+    "home_win_prob": 0.741,
+    "home_line": -9.3,
     "base_margin": 9.3,
-    "base_total": 220.6,
-    "injury_home": 0.17,
+    "base_total": 220.5,
+    "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.2
    },
@@ -91,52 +91,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
-      "ml_home": 1.23,
-      "ml_away": 4.4,
-      "spread_home": -9.5,
+      "updated": "2026-12-06T22:33:51Z",
+      "ml_home": 1.0,
+      "ml_away": 501.0,
+      "spread_home": -20.5,
       "spread_home_price": 1.88,
-      "spread_away": 9.5,
-      "spread_away_price": 1.92,
-      "total": 220.5,
-      "over_price": 1.95,
-      "under_total": 220.5,
-      "under_price": 1.86
+      "spread_away": 20.5,
+      "spread_away_price": 1.89,
+      "total": 223.5,
+      "over_price": 1.75,
+      "under_total": 223.5,
+      "under_price": 1.98
      }
     ],
-    "spread_home": -9.5,
-    "total": 220.5,
-    "ml_home_prob": 0.7815,
+    "spread_home": -20.5,
+    "total": 223.5,
+    "ml_home_prob": 0.998,
     "best": {
      "ml_home": {
-      "price": 1.23,
+      "price": 1.0,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 4.4,
+      "price": 501.0,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
       "price": 1.88,
       "book": "Sportsbet",
-      "point": -9.5
+      "point": -20.5
      },
      "spread_away": {
-      "price": 1.92,
+      "price": 1.89,
       "book": "Sportsbet",
-      "point": 9.5
+      "point": 20.5
      },
      "over": {
-      "price": 1.95,
+      "price": 1.75,
       "book": "Sportsbet",
-      "point": 220.5
+      "point": 223.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.98,
       "book": "Sportsbet",
-      "point": 220.5
+      "point": 223.5
      }
     }
    },
@@ -144,20 +144,20 @@
     "spread": {
      "side": "PHX",
      "side_is_home": false,
-     "line": 9.5,
-     "edge_pts": 0.3,
-     "prob": 0.509,
-     "price": 1.92,
+     "line": 20.5,
+     "edge_pts": 11.2,
+     "prob": 0.78,
+     "price": 1.89,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "total": {
-     "side": "Over",
-     "line": 220.5,
-     "edge_pts": 0.0,
-     "prob": 0.501,
-     "price": 1.95,
+     "side": "Under",
+     "line": 223.5,
+     "edge_pts": 3.0,
+     "prob": 0.562,
+     "price": 1.98,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -165,51 +165,18 @@
     "ml": {
      "side": "PHX",
      "side_is_home": false,
-     "prob": 0.262,
-     "market_prob": 0.219,
-     "edge": 0.044,
-     "price": 4.4,
+     "prob": 0.259,
+     "market_prob": 0.002,
+     "edge": 0.257,
+     "price": 501.0,
      "book": "Sportsbet",
-     "ev": 0.154,
-     "pick": false,
-     "strong": false
+     "ev": 128.543,
+     "pick": true,
+     "strong": true
     }
    },
    "injuries": {
-    "home": [
-     {
-      "name": "Tari Eason",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Eason (illness) is questionable for Sunday's game against the Suns.",
-      "long": "Eason has yet to miss a game this season, but he's iffy for Sunday's home tilt due to an illness. If he's unable to play, Bogdan Bogdanovic and Isaiah Crawford would see an uptick in minutes off the bench.",
-      "date": "2026-12-05T23:21Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
-      "value": 0.49,
-      "impact": 0.17,
-      "rotation": true,
-      "recent_share": 1.0,
-      "mpg": 23.2,
-      "gs36": 14.0
-     },
-     {
-      "name": "Isaiah Crawford",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
-      "long": "Crawford has missed the last two games. However, he's averaged 5.4 minutes per outing during the 2026-27 campaign, so his status for Sunday's meeting with the Suns won't have much of an effect on the rotation.",
-      "date": "2026-12-05T23:18Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 6.5,
-      "gs36": 15.7
-     }
-    ],
+    "home": [],
     "away": [
      {
       "name": "Dejounte Murray",
@@ -327,7 +294,7 @@
   {
    "id": 401937097,
    "date_utc": "2026-12-06T22:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 26,
@@ -356,16 +323,16 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 114.7,
-    "away_pts": 110.7,
-    "margin": 4.0,
-    "total": 225.4,
-    "home_win_prob": 0.61,
-    "home_line": -4.0,
+    "home_pts": 114.5,
+    "away_pts": 111.0,
+    "margin": 3.5,
+    "total": 225.5,
+    "home_win_prob": 0.597,
+    "home_line": -3.5,
     "base_margin": 3.5,
     "base_total": 225.5,
     "injury_home": 0.0,
-    "injury_away": 0.51,
+    "injury_away": 0.0,
     "hca": 1.2
    },
    "market": {
@@ -374,52 +341,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
-      "ml_away": 2.26,
-      "ml_home": 1.67,
-      "spread_away": 3.5,
-      "spread_away_price": 1.84,
-      "spread_home": -3.5,
-      "spread_home_price": 1.96,
-      "total": 230.5,
-      "over_price": 1.9,
-      "under_total": 230.5,
-      "under_price": 1.9
+      "updated": "2026-12-06T22:33:51Z",
+      "ml_away": 1.81,
+      "ml_home": 1.97,
+      "spread_away": -1.5,
+      "spread_away_price": 1.9,
+      "spread_home": 1.5,
+      "spread_home_price": 1.87,
+      "total": 236.5,
+      "over_price": 1.85,
+      "under_total": 236.5,
+      "under_price": 1.87
      }
     ],
-    "spread_home": -3.5,
-    "total": 230.5,
-    "ml_home_prob": 0.5751,
+    "spread_home": 1.5,
+    "total": 236.5,
+    "ml_home_prob": 0.4788,
     "best": {
      "ml_home": {
-      "price": 1.67,
+      "price": 1.97,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.26,
+      "price": 1.81,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.96,
+      "price": 1.87,
       "book": "Sportsbet",
-      "point": -3.5
+      "point": 1.5
      },
      "spread_away": {
-      "price": 1.84,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 3.5
+      "point": -1.5
      },
      "over": {
-      "price": 1.9,
+      "price": 1.85,
       "book": "Sportsbet",
-      "point": 230.5
+      "point": 236.5
      },
      "under": {
-      "price": 1.9,
+      "price": 1.87,
       "book": "Sportsbet",
-      "point": 230.5
+      "point": 236.5
      }
     }
    },
@@ -427,35 +394,35 @@
     "spread": {
      "side": "UTAH",
      "side_is_home": true,
-     "line": -3.5,
-     "edge_pts": 0.5,
-     "prob": 0.515,
-     "price": 1.96,
+     "line": 1.5,
+     "edge_pts": 5.0,
+     "prob": 0.636,
+     "price": 1.87,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "total": {
      "side": "Under",
-     "line": 230.5,
-     "edge_pts": 5.1,
-     "prob": 0.607,
-     "price": 1.9,
+     "line": 236.5,
+     "edge_pts": 11.0,
+     "prob": 0.72,
+     "price": 1.87,
      "book": "Sportsbet",
      "pick": true,
-     "strong": false
+     "strong": true
     },
     "ml": {
      "side": "UTAH",
      "side_is_home": true,
-     "prob": 0.61,
-     "market_prob": 0.575,
-     "edge": 0.035,
-     "price": 1.67,
+     "prob": 0.597,
+     "market_prob": 0.479,
+     "edge": 0.118,
+     "price": 1.97,
      "book": "Sportsbet",
-     "ev": 0.019,
-     "pick": false,
-     "strong": false
+     "ev": 0.175,
+     "pick": true,
+     "strong": true
     }
    },
    "injuries": {
@@ -526,22 +493,6 @@
      }
     ],
     "away": [
-     {
-      "name": "Kasparas Jakucionis",
-      "pos": "G",
-      "status": "Out",
-      "short": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-      "long": "Jakucionis has spent time in the G League of late. He was recalled by the Bucks on Thursday, though he still appeared on the injury report due to an ankle issue. The 20-year-old is averaging 8.2 points, 2.5 rebounds and 3.3 assists over 17.6 minutes per contest.",
-      "date": "2026-12-05T23:55Z",
-      "return_date": "2026-12-06",
-      "prob_out": 1.0,
-      "value": 0.51,
-      "impact": 0.51,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 16.0,
-      "gs36": 15.1
-     },
      {
       "name": "Myles Turner",
       "pos": "C",
@@ -671,15 +622,15 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 114.8,
-    "away_pts": 102.3,
-    "margin": 12.4,
-    "total": 217.1,
-    "home_win_prob": 0.805,
-    "home_line": -12.4,
+    "home_pts": 114.4,
+    "away_pts": 102.5,
+    "margin": 11.9,
+    "total": 217.0,
+    "home_win_prob": 0.795,
+    "home_line": -11.9,
     "base_margin": 12.7,
     "base_total": 217.1,
-    "injury_home": 0.29,
+    "injury_home": 0.83,
     "injury_away": 0.0,
     "hca": 1.2
    },
@@ -689,12 +640,12 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
-      "ml_home": 1.21,
-      "ml_away": 4.7,
-      "spread_home": -10.5,
+      "updated": "2026-12-06T22:33:51Z",
+      "ml_home": 1.26,
+      "ml_away": 4.05,
+      "spread_home": -9.5,
       "spread_home_price": 1.9,
-      "spread_away": 10.5,
+      "spread_away": 9.5,
       "spread_away_price": 1.9,
       "total": 216.5,
       "over_price": 1.85,
@@ -702,29 +653,29 @@
       "under_price": 1.96
      }
     ],
-    "spread_home": -10.5,
+    "spread_home": -9.5,
     "total": 216.5,
-    "ml_home_prob": 0.7953,
+    "ml_home_prob": 0.7627,
     "best": {
      "ml_home": {
-      "price": 1.21,
+      "price": 1.26,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 4.7,
+      "price": 4.05,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": -10.5
+      "point": -9.5
      },
      "spread_away": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 10.5
+      "point": 9.5
      },
      "over": {
       "price": 1.85,
@@ -742,9 +693,9 @@
     "spread": {
      "side": "NY",
      "side_is_home": true,
-     "line": -10.5,
-     "edge_pts": 1.9,
-     "prob": 0.553,
+     "line": -9.5,
+     "edge_pts": 2.4,
+     "prob": 0.566,
      "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
@@ -753,8 +704,8 @@
     "total": {
      "side": "Over",
      "line": 216.5,
-     "edge_pts": 0.6,
-     "prob": 0.512,
+     "edge_pts": 0.5,
+     "prob": 0.51,
      "price": 1.85,
      "book": "Sportsbet",
      "pick": false,
@@ -763,12 +714,12 @@
     "ml": {
      "side": "NY",
      "side_is_home": true,
-     "prob": 0.805,
-     "market_prob": 0.795,
-     "edge": 0.01,
-     "price": 1.21,
+     "prob": 0.795,
+     "market_prob": 0.763,
+     "edge": 0.032,
+     "price": 1.26,
      "book": "Sportsbet",
-     "ev": -0.025,
+     "ev": 0.002,
      "pick": false,
      "strong": false
     }
@@ -778,14 +729,14 @@
      {
       "name": "OG Anunoby",
       "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-      "long": "A calf injury forced Anunoby to miss four games near the end of November, and he seems to be at risk of missing additional games now that he's picked up a hamstring issue. Landry Shamet would likely move back into the starting five if Anunoby is ruled out.",
-      "date": "2026-12-05T22:06Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+      "long": "After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet is the top candidate to enter the starting lineup in Anunoby's absence, while Mohamed Diawara could also see increased playing time.",
+      "date": "2026-12-06T21:31Z",
+      "return_date": "2026-12-10",
+      "prob_out": 1.0,
       "value": 0.83,
-      "impact": 0.29,
+      "impact": 0.83,
       "rotation": true,
       "recent_share": 0.6,
       "mpg": 34.7,
@@ -1018,15 +969,15 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 112.8,
-    "away_pts": 110.8,
-    "margin": 2.0,
-    "total": 223.5,
-    "home_win_prob": 0.556,
-    "home_line": -2.0,
+    "home_pts": 113.0,
+    "away_pts": 110.6,
+    "margin": 2.4,
+    "total": 223.6,
+    "home_win_prob": 0.565,
+    "home_line": -2.4,
     "base_margin": 2.8,
     "base_total": 223.7,
-    "injury_home": 0.79,
+    "injury_home": 0.45,
     "injury_away": 0.0,
     "hca": 1.2
    },
@@ -1036,9 +987,9 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
-      "ml_home": 1.92,
-      "ml_away": 1.92,
+      "updated": "2026-12-06T22:33:51Z",
+      "ml_home": 1.9,
+      "ml_away": 1.94,
       "spread_home": -1.5,
       "spread_home_price": 1.98,
       "spread_away": 1.5,
@@ -1051,15 +1002,15 @@
     ],
     "spread_home": -1.5,
     "total": 221.5,
-    "ml_home_prob": 0.5,
+    "ml_home_prob": 0.5052,
     "best": {
      "ml_home": {
-      "price": 1.92,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.92,
+      "price": 1.94,
       "book": "Sportsbet",
       "point": null
      },
@@ -1090,8 +1041,8 @@
      "side": "CLE",
      "side_is_home": true,
      "line": -1.5,
-     "edge_pts": 0.5,
-     "prob": 0.514,
+     "edge_pts": 0.9,
+     "prob": 0.524,
      "price": 1.98,
      "book": "Sportsbet",
      "pick": false,
@@ -1100,8 +1051,8 @@
     "total": {
      "side": "Over",
      "line": 221.5,
-     "edge_pts": 2.0,
-     "prob": 0.543,
+     "edge_pts": 2.1,
+     "prob": 0.544,
      "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
@@ -1110,12 +1061,12 @@
     "ml": {
      "side": "CLE",
      "side_is_home": true,
-     "prob": 0.556,
-     "market_prob": 0.5,
-     "edge": 0.056,
-     "price": 1.92,
+     "prob": 0.565,
+     "market_prob": 0.505,
+     "edge": 0.06,
+     "price": 1.9,
      "book": "Sportsbet",
-     "ev": 0.067,
+     "ev": 0.074,
      "pick": true,
      "strong": false
     }
@@ -1123,32 +1074,16 @@
    "injuries": {
     "home": [
      {
-      "name": "Jarrett Allen",
-      "pos": "C",
-      "status": "Day-To-Day",
-      "short": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-      "long": "Allen is coming off a 22-point, 12-rebound double-double in Thursday's 116-104 win over the Bulls. He's at risk of missing his first game since the victory over Dallas on Nov. 14. If Allen can't suit up against the Magic, Thomas Bryant may be in line to handle the bulk of the minutes in the middle.",
-      "date": "2026-12-05T22:07Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
-      "value": 1.82,
-      "impact": 0.64,
-      "rotation": true,
-      "recent_share": 0.9,
-      "mpg": 29.7,
-      "gs36": 17.9
-     },
-     {
       "name": "Meleek Thomas",
       "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-      "long": "Thomas was a late addition to the injury report and could miss his first game since Oct. 29. If the rookie swingman is ultimately ruled out, Jaylon Tyson, Sam Merrill and Tyrese Proctor would be candidates for increased playing time.",
-      "date": "2026-12-06T17:49Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+      "long": "Thomas has provided a spark off the Cavaliers' bench to begin his NBA career, but he'll be forced to miss his second contest of the season due to an illness. Sam Merrill, Tyrese Proctor and Craig Porter should all see a boost in minutes with Thomas sidelined.",
+      "date": "2026-12-06T22:12Z",
+      "return_date": "2026-12-10",
+      "prob_out": 1.0,
       "value": 0.45,
-      "impact": 0.16,
+      "impact": 0.45,
       "rotation": true,
       "recent_share": 1.0,
       "mpg": 21.9,
@@ -1381,15 +1316,15 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 114.5,
-    "away_pts": 104.6,
-    "margin": 9.9,
-    "total": 219.1,
-    "home_win_prob": 0.753,
-    "home_line": -9.9,
+    "home_pts": 114.0,
+    "away_pts": 104.9,
+    "margin": 9.1,
+    "total": 218.9,
+    "home_win_prob": 0.736,
+    "home_line": -9.1,
     "base_margin": 11.0,
     "base_total": 219.3,
-    "injury_home": 1.13,
+    "injury_home": 1.87,
     "injury_away": 0.0,
     "hca": 1.2
    },
@@ -1399,52 +1334,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
-      "ml_away": 3.66,
-      "ml_home": 1.3,
-      "spread_away": 7.5,
-      "spread_away_price": 1.95,
-      "spread_home": -7.5,
-      "spread_home_price": 1.85,
-      "total": 217.5,
-      "over_price": 1.93,
-      "under_total": 217.5,
-      "under_price": 1.87
+      "updated": "2026-12-06T22:33:51Z",
+      "ml_away": 2.92,
+      "ml_home": 1.43,
+      "spread_away": 6.5,
+      "spread_away_price": 1.88,
+      "spread_home": -6.5,
+      "spread_home_price": 1.92,
+      "total": 216.5,
+      "over_price": 1.9,
+      "under_total": 216.5,
+      "under_price": 1.9
      }
     ],
-    "spread_home": -7.5,
-    "total": 217.5,
-    "ml_home_prob": 0.7379,
+    "spread_home": -6.5,
+    "total": 216.5,
+    "ml_home_prob": 0.6713,
     "best": {
      "ml_home": {
-      "price": 1.3,
+      "price": 1.43,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 3.66,
+      "price": 2.92,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.85,
+      "price": 1.92,
       "book": "Sportsbet",
-      "point": -7.5
+      "point": -6.5
      },
      "spread_away": {
-      "price": 1.95,
+      "price": 1.88,
       "book": "Sportsbet",
-      "point": 7.5
+      "point": 6.5
      },
      "over": {
-      "price": 1.93,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 217.5
+      "point": 216.5
      },
      "under": {
-      "price": 1.87,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 217.5
+      "point": 216.5
      }
     }
    },
@@ -1452,20 +1387,20 @@
     "spread": {
      "side": "MIN",
      "side_is_home": true,
-     "line": -7.5,
-     "edge_pts": 2.4,
-     "prob": 0.565,
-     "price": 1.85,
+     "line": -6.5,
+     "edge_pts": 2.6,
+     "prob": 0.572,
+     "price": 1.92,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 217.5,
-     "edge_pts": 1.6,
-     "prob": 0.533,
-     "price": 1.93,
+     "line": 216.5,
+     "edge_pts": 2.4,
+     "prob": 0.551,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -1473,13 +1408,13 @@
     "ml": {
      "side": "MIN",
      "side_is_home": true,
-     "prob": 0.753,
-     "market_prob": 0.738,
-     "edge": 0.015,
-     "price": 1.3,
+     "prob": 0.736,
+     "market_prob": 0.671,
+     "edge": 0.065,
+     "price": 1.43,
      "book": "Sportsbet",
-     "ev": -0.022,
-     "pick": false,
+     "ev": 0.053,
+     "pick": true,
      "strong": false
     }
    },
@@ -1488,14 +1423,14 @@
      {
       "name": "Jaden McDaniels",
       "pos": "F",
-      "status": "Day-To-Day",
+      "status": "Out",
       "short": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
       "long": "McDaniels was a late addition to the injury report and could miss his first game of the season due to an illness. If the 26-year-old forward is ultimately ruled out, Trey Lyles and Cody Williams would be candidates for increased playing time.",
-      "date": "2026-12-06T17:27Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
+      "date": "2026-12-06T22:24Z",
+      "return_date": "2026-12-10",
+      "prob_out": 1.0,
       "value": 1.14,
-      "impact": 0.4,
+      "impact": 1.14,
       "rotation": true,
       "recent_share": 1.0,
       "mpg": 33.5,
@@ -1746,7 +1681,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
+      "updated": "2026-12-06T22:33:51Z",
       "ml_away": 1.97,
       "ml_home": 1.87,
       "spread_away": 1.5,
@@ -2044,22 +1979,22 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-06T19:41:47Z",
+      "updated": "2026-12-06T22:33:51Z",
       "ml_home": 1.11,
-      "ml_away": 7.0,
-      "spread_home": -13.5,
-      "spread_home_price": 1.84,
-      "spread_away": 13.5,
-      "spread_away_price": 1.96,
+      "ml_away": 7.2,
+      "spread_home": -14.5,
+      "spread_home_price": 1.92,
+      "spread_away": 14.5,
+      "spread_away_price": 1.88,
       "total": 229.5,
       "over_price": 1.85,
       "under_total": 229.5,
       "under_price": 1.96
      }
     ],
-    "spread_home": -13.5,
+    "spread_home": -14.5,
     "total": 229.5,
-    "ml_home_prob": 0.8631,
+    "ml_home_prob": 0.8664,
     "best": {
      "ml_home": {
       "price": 1.11,
@@ -2067,19 +2002,19 @@
       "point": null
      },
      "ml_away": {
-      "price": 7.0,
+      "price": 7.2,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.84,
+      "price": 1.92,
       "book": "Sportsbet",
-      "point": -13.5
+      "point": -14.5
      },
      "spread_away": {
-      "price": 1.96,
+      "price": 1.88,
       "book": "Sportsbet",
-      "point": 13.5
+      "point": 14.5
      },
      "over": {
       "price": 1.85,
@@ -2097,10 +2032,10 @@
     "spread": {
      "side": "SAC",
      "side_is_home": false,
-     "line": 13.5,
-     "edge_pts": 1.6,
-     "prob": 0.545,
-     "price": 1.96,
+     "line": 14.5,
+     "edge_pts": 2.6,
+     "prob": 0.573,
+     "price": 1.88,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -2119,11 +2054,11 @@
      "side": "SAC",
      "side_is_home": false,
      "prob": 0.206,
-     "market_prob": 0.137,
-     "edge": 0.069,
-     "price": 7.0,
+     "market_prob": 0.134,
+     "edge": 0.072,
+     "price": 7.2,
      "book": "Sportsbet",
-     "ev": 0.44,
+     "ev": 0.481,
      "pick": true,
      "strong": false
     }
@@ -2293,38 +2228,22 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 114.8,
-    "away_pts": 117.9,
-    "margin": -3.1,
-    "total": 232.7,
-    "home_win_prob": 0.414,
-    "home_line": 3.1,
+    "home_pts": 115.8,
+    "away_pts": 116.6,
+    "margin": -0.7,
+    "total": 232.4,
+    "home_win_prob": 0.479,
+    "home_line": 0.7,
     "base_margin": -2.1,
     "base_total": 232.9,
-    "injury_home": 1.07,
-    "injury_away": 0.0,
+    "injury_home": 0.51,
+    "injury_away": 1.84,
     "hca": 1.2
    },
    "market": null,
    "edges": {},
    "injuries": {
     "home": [
-     {
-      "name": "T.J. McConnell",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "short": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-      "long": "With Indiana ruling out Tyrese Haliburton (hamstring) as well Wednesday, McConnell's absence removes a second-unit playmaker from the backcourt rotation. He had posted 14 points and six assists in 18 minutes Tuesday, and his absence frees up minutes for Quenton Jackson at point guard.",
-      "date": "2026-12-03T05:38Z",
-      "return_date": "2026-12-07",
-      "prob_out": 0.35,
-      "value": 1.61,
-      "impact": 0.56,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 15.5,
-      "gs36": 22.0
-     },
      {
       "name": "Quenton Jackson",
       "pos": "G",
@@ -2342,20 +2261,20 @@
       "gs36": 14.4
      },
      {
-      "name": "Tyrese Haliburton",
+      "name": "Johnny Furphy",
       "pos": "G",
       "status": "Out",
-      "short": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-      "long": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday. With T.J. McConnell (hamstring injury management) also sidelined, Quenton Jackson and Braden Smith are candidates for increased burn, while Andrew Nembhard could take on increased playmaking duties.",
-      "date": "2026-12-02T18:24Z",
-      "return_date": "2026-12-07",
+      "short": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+      "long": "Furphy suffered a torn ACL in February and has yet to make his season debut for the parent club. However, he returned to game action with the Pacers' G League affiliate, the Noblesville Boom, on Sunday. In the Boom's win over the Cleveland Charge on Sunday, he posted 14 points (7-7 FG), six rebounds, two assists and a steal in 14 minutes. Furphy's next opportunity to suit up for the Pacers will come Thursday at Washington.",
+      "date": "2026-12-06T22:20Z",
+      "return_date": "2026-12-10",
       "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
       "rotation": false,
       "recent_share": 0.0,
-      "mpg": 29.7,
-      "gs36": 20.2
+      "mpg": 21.0,
+      "gs36": 8.0
      },
      {
       "name": "Ben Sheppard",
@@ -2376,12 +2295,28 @@
     ],
     "away": [
      {
+      "name": "Giannis Antetokounmpo",
+      "pos": "F",
+      "status": "Day-To-Day",
+      "short": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+      "long": "Antetokounmpo is dealing with toe soreness and could miss his second game of the season. If the superstar forward is unable to give it a go, Bobby Portis, Nikola Jovic and Andrew Wiggins would all be candidates for increased playing time. Antetokounmpo has averaged 29.2 points, 13.6 rebounds, 3.8 assists and 1.8 combined steals-plus-blocks in 33.2 minutes per game over his last five outings.",
+      "date": "2026-12-06T20:51Z",
+      "return_date": "2026-12-07",
+      "prob_out": 0.35,
+      "value": 5.24,
+      "impact": 1.84,
+      "rotation": true,
+      "recent_share": 0.9,
+      "mpg": 32.2,
+      "gs36": 27.6
+     },
+     {
       "name": "Pelle Larsson",
       "pos": "G",
       "status": "Day-To-Day",
-      "short": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
-      "long": "Larsson suffered a sprained right ankle in Thursday's win over the Wizards and did not return. If the third-year swingman is forced to miss Monday's game at Indiana, Myron Gardner and Ryan Conwell could see increased playing time.",
-      "date": "2026-12-05T17:41Z",
+      "short": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+      "long": "Larsson sprained his right ankle during Thursday's win over Washington, and he was subsequently limited in Saturday's practice. He's been deemed questionable to suit up in Indiana, and if he's forced to sit, Myron Gardner and Ryan Conwell could earn additional minutes off the bench.",
+      "date": "2026-12-06T20:52Z",
       "return_date": "2026-12-07",
       "prob_out": 0.35,
       "value": 0.0,
@@ -2504,16 +2439,16 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 109.2,
-    "away_pts": 102.5,
-    "margin": 6.7,
-    "total": 211.7,
-    "home_win_prob": 0.679,
-    "home_line": -6.7,
+    "home_pts": 109.5,
+    "away_pts": 102.1,
+    "margin": 7.4,
+    "total": 211.6,
+    "home_win_prob": 0.697,
+    "home_line": -7.4,
     "base_margin": 7.9,
-    "base_total": 212.0,
+    "base_total": 211.9,
     "injury_home": 1.13,
-    "injury_away": 0.0,
+    "injury_away": 0.71,
     "hca": 1.2
    },
    "market": null,
@@ -2524,10 +2459,10 @@
       "name": "RJ Barrett",
       "pos": "F",
       "status": "Out",
-      "short": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-      "long": "Barrett hasn't played since Nov. 17 due to a right hamstring strain, though it's encouraging to hear he's making progress. The veteran swingman still has to go through live action in practice and can be considered week-to-week until the Raptors provide another update on his progress.",
-      "date": "2026-12-05T17:57Z",
-      "return_date": "2026-12-13",
+      "short": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "long": "Barrett continues to work his way back from a right hamstring strain, which has kept him sidelined since Nov. 17. He's missed seven consecutive games due to the injury, and if he's forced to miss an eighth Monday, Barrett's next chance to suit up will come Thursday in Milwaukee.",
+      "date": "2026-12-06T21:14Z",
+      "return_date": "2026-12-07",
       "prob_out": 1.0,
       "value": 1.13,
       "impact": 1.13,
@@ -2535,6 +2470,22 @@
       "recent_share": 0.3,
       "mpg": 35.3,
       "gs36": 15.1
+     },
+     {
+      "name": "Trayce Jackson-Davis",
+      "pos": "F",
+      "status": "Out",
+      "short": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "long": "Jackson-Davis sprained his ankle in Wednesday's loss to the Spurs and won't play Monday. The big man's next chance to play will come Thursday at Milwaukee. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' absence.",
+      "date": "2026-12-06T21:14Z",
+      "return_date": "2026-12-10",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 8.4,
+      "gs36": 16.6
      },
      {
       "name": "Kawhi Leonard",
@@ -2551,40 +2502,24 @@
       "recent_share": 0.0,
       "mpg": 30.2,
       "gs36": 23.1
-     },
-     {
-      "name": "Trayce Jackson-Davis",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-      "long": "Toronto is already down a handful of players, but the list has grown a little longer now that Jackson-Davis is ruled out for the remainder of Wednesday's meeting with the Spurs. As a result, Nate Bittle is in line for more minutes.",
-      "date": "2026-12-03T05:54Z",
-      "return_date": "2026-12-07",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 8.4,
-      "gs36": 16.6
      }
     ],
     "away": [
      {
-      "name": "Dennis Schroder",
+      "name": "Coby White",
       "pos": "G",
-      "status": "Out",
-      "short": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-      "long": "Schroder remains out indefinitely with a hamstring strain. With Charlotte already eliminated from knockout-round contention in the NBA Cup, it's possible the veteran's point guard's absence extends into mid-December.",
-      "date": "2026-11-24T22:32Z",
-      "return_date": "2026-12-12",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 25.0,
-      "gs36": 6.4
+      "status": "Day-To-Day",
+      "short": "White closed with 25 points (8-18 FG, 4-10 3Pt, 5-5 FT), three rebounds, four assists and one steal across 30 minutes during Wednesday's 105-99 loss to Boston.",
+      "long": "White has been a force on the offensive end of late, having scored at least 25 points in three straight games. Despite a slow ramp-up following an early-season calf injury, White has been rolling lately, putting up top 30 value in six appearances over the past two weeks. During that time, he has averaged 22.8 points, 3.3 rebounds, 4.5 assists, 1.0 steals and 3.5 three-pointers.",
+      "date": "2026-12-06T22:19Z",
+      "return_date": "2026-12-07",
+      "prob_out": 0.35,
+      "value": 2.03,
+      "impact": 0.71,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 24.7,
+      "gs36": 19.9
      },
      {
       "name": "Kon Knueppel",
@@ -2785,10 +2720,10 @@
       "name": "Moritz Wagner",
       "pos": "C",
       "status": "Out",
-      "short": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-      "long": "With Wednesday's scheduled absence, Wagner is slated to miss four consecutive games due to left knee soreness. It's not a great sign that's he being ruled out several days in advance, but Wagner and the Nets don't play again until Monday, Dec. 7 following their home-and-home series with Oklahoma City.",
-      "date": "2026-11-30T23:18Z",
-      "return_date": "2026-12-07",
+      "short": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+      "long": "Wagner will miss his fifth straight game due to left knee injury management. His next chance to take the court will come Thursday against the Pelicans.",
+      "date": "2026-12-06T20:36Z",
+      "return_date": "2026-12-10",
       "prob_out": 1.0,
       "value": 0.56,
       "impact": 0.56,
@@ -2796,6 +2731,22 @@
       "recent_share": 0.6,
       "mpg": 15.0,
       "gs36": 15.6
+     },
+     {
+      "name": "Egor Demin",
+      "pos": "G",
+      "status": "Day-To-Day",
+      "short": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+      "long": "Demin is dealing with back stiffness, but his probable designation is a relatively good sign for the second-year guard's availability in Chicago. Brooklyn will confirm Demin's status prior to tipoff, but if he's unable to suit up, Keon Ellis would likely see an uptick in minutes off the bench.",
+      "date": "2026-12-06T20:41Z",
+      "return_date": "2026-12-07",
+      "prob_out": 0.35,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 22.6,
+      "gs36": 9.7
      }
     ]
    },
@@ -2927,44 +2878,12 @@
    "injuries": {
     "home": [
      {
-      "name": "Jalen Green",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-      "long": "The Pelicans traded Dejounte Murray (ankle) and draft capital to the Suns on Wednesday in exchange for Green. The 24-year-old shooting guard struggled in his first 20 regular-season appearances of the season, averaging 13.1 points, 3.6 rebounds, 3.0 assists and 0.9 steals across 27.3 minutes per contest. He'll look to bounce back with New Orleans, though he faces plenty of competition for usage.",
-      "date": "2026-12-05T19:31Z",
-      "return_date": "2026-12-07",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 27.6,
-      "gs36": 11.6
-     },
-     {
-      "name": "Herbert Jones",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Jones (knee) is out for Wednesday's game against the Lakers.",
-      "long": "Jones is missing back-to-back contests with knee tendinitis. His absence should keep Trendon Watford in the starting lineup and allow the struggling Saddiq Bey to see more playing time off the bench.",
-      "date": "2026-12-03T05:52Z",
-      "return_date": "2026-12-07",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 27.4,
-      "gs36": 5.2
-     },
-     {
       "name": "Bennedict Mathurin",
       "pos": "G",
       "status": "Day-To-Day",
-      "short": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-      "long": "Given that Wednesday is neither the front nor back end of a back-to-back for the Pelicans, it's unclear if Mathurin's absence with plantar fasciitis is for maintenance purposes or due to a re-aggravation of the issue. In any case, Jordan Poole should handle a larger role in the backcourt in Mathurin's place.",
-      "date": "2026-12-03T05:51Z",
+      "short": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
+      "long": "Mathurin has missed 10 of the previous 12 games due to left plantar fasciitis, playing a total of just 16 minutes across his two outings during that span. Jalen Green (illness) is expected to make his Pelicans' debut, so if/when Mathurin returns, he'll have added competition for minutes in the backcourt.",
+      "date": "2026-12-06T21:29Z",
       "return_date": "2026-12-07",
       "prob_out": 0.35,
       "value": 0.0,
@@ -2973,6 +2892,22 @@
       "recent_share": 0.0,
       "mpg": 15.7,
       "gs36": 8.2
+     },
+     {
+      "name": "Karlo Matkovic",
+      "pos": "F",
+      "status": "Day-To-Day",
+      "short": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+      "long": "Matkovic is dealing with left Achilles soreness but is expected to suit up Monday. He's totaled 14 minutes over two appearances in New Orleans' last four games, so the big man wouldn't be guaranteed a meaningful role if he's cleared to play.",
+      "date": "2026-12-06T21:27Z",
+      "return_date": "2026-12-07",
+      "prob_out": 0.35,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": true,
+      "recent_share": 0.8,
+      "mpg": 13.9,
+      "gs36": 6.7
      },
      {
       "name": "Julian Reese",
