@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T00:14:45.562950+00:00",
+  "generated_at": "2026-12-07T14:18:37.001426+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "431",
-   "used": "69",
-   "fetched_at": "2026-12-07T00:14:45.829272+00:00"
+   "remaining": "428",
+   "used": "72",
+   "fetched_at": "2026-12-07T14:18:37.192642+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -31,1921 +31,16 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 110.6,
+   "mu": 110.8,
    "hca": 1.2,
-   "b2b_off": 0.3,
-   "b2b_def": 0.8,
-   "rest_adv": 0.7,
+   "b2b_off": 0.2,
+   "b2b_def": 0.9,
+   "rest_adv": 0.5,
    "playoff": -3.6,
-   "drift": -2.0
+   "drift": -1.9
   }
  },
  "games": [
-  {
-   "id": 401937097,
-   "date_utc": "2026-12-06T22:00Z",
-   "status": "STATUS_IN_PROGRESS",
-   "neutral": false,
-   "home": {
-    "id": 26,
-    "abbr": "UTAH",
-    "name": "Utah Jazz",
-    "short": "Jazz",
-    "color": "#4e008e",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-    "off": -1.5,
-    "def": -1.8,
-    "net": -3.3,
-    "rest_days": 2,
-    "b2b": false
-   },
-   "away": {
-    "id": 15,
-    "abbr": "MIL",
-    "name": "Milwaukee Bucks",
-    "short": "Bucks",
-    "color": "#00471b",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-    "off": -1.7,
-    "def": -4.5,
-    "net": -6.2,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 114.6,
-    "away_pts": 111.0,
-    "margin": 3.5,
-    "total": 225.6,
-    "home_win_prob": 0.597,
-    "home_line": -3.5,
-    "base_margin": 3.5,
-    "base_total": 225.6,
-    "injury_home": 0.0,
-    "injury_away": 0.0,
-    "hca": 1.2
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-07T00:14:00Z",
-      "ml_away": 501.0,
-      "ml_home": 1.0,
-      "spread_away": 17.5,
-      "spread_away_price": 2.07,
-      "spread_home": -17.5,
-      "spread_home_price": 1.73,
-      "total": 235.5,
-      "over_price": 1.81,
-      "under_total": 235.5,
-      "under_price": 1.93
-     }
-    ],
-    "spread_home": -17.5,
-    "total": 235.5,
-    "ml_home_prob": 0.998,
-    "best": {
-     "ml_home": {
-      "price": 1.0,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 501.0,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.73,
-      "book": "Sportsbet",
-      "point": -17.5
-     },
-     "spread_away": {
-      "price": 2.07,
-      "book": "Sportsbet",
-      "point": 17.5
-     },
-     "over": {
-      "price": 1.81,
-      "book": "Sportsbet",
-      "point": 235.5
-     },
-     "under": {
-      "price": 1.93,
-      "book": "Sportsbet",
-      "point": 235.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "MIL",
-     "side_is_home": false,
-     "line": 17.5,
-     "edge_pts": 14.0,
-     "prob": 0.834,
-     "price": 2.07,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": true
-    },
-    "total": {
-     "side": "Under",
-     "line": 235.5,
-     "edge_pts": 9.9,
-     "prob": 0.7,
-     "price": 1.93,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": true
-    },
-    "ml": {
-     "side": "MIL",
-     "side_is_home": false,
-     "prob": 0.403,
-     "market_prob": 0.002,
-     "edge": 0.401,
-     "price": 501.0,
-     "book": "Sportsbet",
-     "ev": 201.132,
-     "pick": true,
-     "strong": true
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "name": "Svi Mykhailiuk",
-      "pos": "G",
-      "status": "Out",
-      "short": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-      "long": "Mykhailiuk is set to miss a fourth consecutive game due to his strained left calf. His next opportunity to play will come Thursday in Los Angeles versus the Lakers.",
-      "date": "2026-12-06T00:07Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.7,
-      "mpg": 23.3,
-      "gs36": 11.1
-     },
-     {
-      "name": "Josh Green",
-      "pos": "G",
-      "status": "Out",
-      "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
-      "long": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
-      "date": "2026-12-05T21:34Z",
-      "return_date": "2026-12-16",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.9,
-      "mpg": 19.5,
-      "gs36": 5.8
-     },
-     {
-      "name": "Lauri Markkanen",
-      "pos": "F",
-      "status": "Out",
-      "short": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-      "long": "Markkanen has missed two straight games due to what was being described as a right wrist sprain, but it appears the issue was much worse than initially thought. The talented big man now joins Jusuf Nurkic (foot) and Jaren Jackson (knee) on Utah's long-term injury list, while Keyonte George's status moving forward is unclear while dealing with an ankle sprain. Given all of the injuries, Ace Bailey and Darryn Peterson will have to lead the offense, while Isaiah Collier, Brice Sensabaugh, Svi Mykhailiuk, Josh Okogie and Josh Green are candidates for increased roles.",
-      "date": "2026-11-11T18:22Z",
-      "return_date": "2027-01-04",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 31.0,
-      "gs36": 17.3
-     },
-     {
-      "name": "Jaren Jackson Jr.",
-      "pos": "F",
-      "status": "Out",
-      "short": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-      "long": "Jackson sustained the injury early in Monday's loss to Memphis, and he's now expected to miss at least a month and a half of action. The star big man's absence creates a major void in the Utah lineup, one that is likely to be filled by a timeshare of Jaxson Hayes (shoulder), Kyle Filipowski and Mo Bamba. The Jazz could also shift Lauri Markkanen (wrist), when healthy, to the center spot at times, perhaps allowing Ace Bailey to spend more time at power forward.",
-      "date": "2026-10-27T19:25Z",
-      "return_date": "2026-12-14",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 27.7,
-      "gs36": 17.2
-     }
-    ],
-    "away": [
-     {
-      "name": "Myles Turner",
-      "pos": "C",
-      "status": "Out",
-      "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
-      "long": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes.",
-      "date": "2026-11-30T19:18Z",
-      "return_date": "2027-01-12",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.7,
-      "mpg": 25.0,
-      "gs36": 11.1
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Bucks take on the Jazz, aim for 4th straight win",
-      "description": "Milwaukee Bucks (5-18, 15th in the Eastern Conference) vs. Utah Jazz (5-18, 14th in the Western Conference)",
-      "published": "2026-12-05T07:04:34Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937097"
-     },
-     {
-      "headline": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
-      "description": "\u2014 Deni Avdija had 27 points, 10 assists and eight rebounds, Scoot Henderson scored 26 points and the Portland Trail Blazers beat the Utah Jazz 118-109 on Thursday night.",
-      "published": "2026-12-04T05:46:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910089"
-     },
-     {
-      "headline": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
-      "description": "Utah Jazz vs. Portland Trail Blazers: Game Highlights",
-      "published": "2026-12-04T05:41:57Z",
-      "url": "https://www.espn.com/video/clip/_/id/50682091/game-highlights"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     },
-     {
-      "headline": "Utah faces Portland for conference showdown",
-      "description": "Utah Jazz (5-17, 14th in the Western Conference) vs. Portland Trail Blazers (14-7, sixth in the Western Conference)",
-      "published": "2026-12-02T07:43:32Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910089"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Bucks take on the Jazz, aim for 4th straight win",
-      "description": "Milwaukee Bucks (5-18, 15th in the Eastern Conference) vs. Utah Jazz (5-18, 14th in the Western Conference)",
-      "published": "2026-12-05T07:04:34Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937097"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Kuzma, Ware lead Bucks to 114-103 victory over Towns-less Knicks",
-      "description": "\u2014 Kyle Kuzma had 23 points, Kel\u2019el Ware added 18 points and 13 rebounds and the Milwaukee Bucks won their third straight game, 114-103 over the New York Knicks on Wednesday night.",
-      "published": "2026-12-03T03:43:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910080"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     },
-     {
-      "headline": "New York faces Milwaukee, aims to break 3-game skid",
-      "description": "New York Knicks (12-9, sixth in the Eastern Conference) vs. Milwaukee Bucks (4-18, 15th in the Eastern Conference)",
-      "published": "2026-12-02T07:03:38Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910080"
-     },
-     {
-      "headline": "Five NBA blockbuster trades that shouldn't wait for February",
-      "description": "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline.",
-      "published": "2026-12-01T20:28:56Z",
-      "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401937099,
-   "date_utc": "2026-12-06T23:00Z",
-   "status": "STATUS_HALFTIME",
-   "neutral": false,
-   "home": {
-    "id": 18,
-    "abbr": "NY",
-    "name": "New York Knicks",
-    "short": "Knicks",
-    "color": "#1d428a",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-    "off": -2.2,
-    "def": 6.3,
-    "net": 4.1,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "away": {
-    "id": 27,
-    "abbr": "WSH",
-    "name": "Washington Wizards",
-    "short": "Wizards",
-    "color": "#e31837",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-    "off": -1.7,
-    "def": -5.0,
-    "net": -6.7,
-    "rest_days": 2,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 114.5,
-    "away_pts": 102.6,
-    "margin": 11.9,
-    "total": 217.1,
-    "home_win_prob": 0.795,
-    "home_line": -11.9,
-    "base_margin": 12.7,
-    "base_total": 217.3,
-    "injury_home": 0.83,
-    "injury_away": 0.0,
-    "hca": 1.2
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-07T00:14:00Z",
-      "ml_home": 1.25,
-      "ml_away": 3.85,
-      "spread_home": -7.5,
-      "spread_home_price": 1.9,
-      "spread_away": 7.5,
-      "spread_away_price": 1.87,
-      "total": 215.5,
-      "over_price": 1.9,
-      "under_total": 215.5,
-      "under_price": 1.84
-     }
-    ],
-    "spread_home": -7.5,
-    "total": 215.5,
-    "ml_home_prob": 0.7549,
-    "best": {
-     "ml_home": {
-      "price": 1.25,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 3.85,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": -7.5
-     },
-     "spread_away": {
-      "price": 1.87,
-      "book": "Sportsbet",
-      "point": 7.5
-     },
-     "over": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": 215.5
-     },
-     "under": {
-      "price": 1.84,
-      "book": "Sportsbet",
-      "point": 215.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "NY",
-     "side_is_home": true,
-     "line": -7.5,
-     "edge_pts": 4.4,
-     "prob": 0.619,
-     "price": 1.9,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": false
-    },
-    "total": {
-     "side": "Over",
-     "line": 215.5,
-     "edge_pts": 1.6,
-     "prob": 0.534,
-     "price": 1.9,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "NY",
-     "side_is_home": true,
-     "prob": 0.795,
-     "market_prob": 0.755,
-     "edge": 0.04,
-     "price": 1.25,
-     "book": "Sportsbet",
-     "ev": -0.006,
-     "pick": false,
-     "strong": false
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "name": "OG Anunoby",
-      "pos": "F",
-      "status": "Out",
-      "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-      "long": "After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet is the top candidate to enter the starting lineup in Anunoby's absence, while Mohamed Diawara could also see increased playing time.",
-      "date": "2026-12-06T21:31Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.83,
-      "impact": 0.83,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 34.7,
-      "gs36": 14.3
-     },
-     {
-      "name": "Jordan Clarkson",
-      "pos": "G",
-      "status": "Out",
-      "short": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-      "long": "Clarkson will be held out of a third consecutive contest due to plantar fasciitis. The veteran wing's next opportunity to play will come Thursday at Charlotte.",
-      "date": "2026-12-05T22:13Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 9.5,
-      "gs36": 9.4
-     },
-     {
-      "name": "Jaden Akins",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "short": "",
-      "long": "",
-      "date": "2026-12-05T16:09Z",
-      "return_date": "2026-12-06",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 2.0,
-      "gs36": 0.0
-     }
-    ],
-    "away": [
-     {
-      "name": "Deandre Ayton",
-      "pos": "C",
-      "status": "Out",
-      "short": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-      "long": "The veteran center will miss his first game of the season due to an illness, leaving additional minutes available for guys like Alex Sarr, Anthony Gill and Will Riley. Ayton's next opportunity to suit up will come Thursday against the Pacers.",
-      "date": "2026-12-06T17:18Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 12.0,
-      "gs36": 8.8
-     },
-     {
-      "name": "Tristan Vukcevic",
-      "pos": "F",
-      "status": "Out",
-      "short": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
-      "long": "Vukcevic has yet to make his season debut due to a left hip injury and remains without a clear timetable to return to game action. He can be considered week-to-week moving forward.",
-      "date": "2026-12-02T20:48Z",
-      "return_date": "2026-12-14",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 16.4,
-      "gs36": 19.6
-     },
-     {
-      "name": "Felix Okpara",
-      "pos": "F",
-      "status": "Suspension",
-      "short": "Okpara (illness) is available for Friday's game against Toronto.",
-      "long": "Okpara will shed his questionable tag due to an illness and suit up Friday. However, the two-way player isn't guaranteed to see the floor.",
-      "date": "2026-11-29T22:24Z",
-      "return_date": "2026-12-12",
-      "prob_out": 0.25,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 1.3,
-      "gs36": 16.6
-     },
-     {
-      "name": "Justin Champagnie",
-      "pos": "F",
-      "status": "Out",
-      "short": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
-      "long": "The forward underwent surgery Wednesday to address a fractured foot, and the Wizards hope Champagnie will be ready to return at some time around the All-Star break in February. The likes of Bilal Coulibaly, Tre Johnson and Bub Carrington will all be asked to help pick up the slack for the foreseeable future.",
-      "date": "2026-10-28T18:38Z",
-      "return_date": "2027-02-25",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 21.1,
-      "gs36": 16.2
-     },
-     {
-      "name": "Jamir Watkins",
-      "pos": "G",
-      "status": "Out",
-      "short": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
-      "long": "Watkins, a two-way player for the Wizards, suffered the injury during the Summer League. Although Washington has yet to offer a timetable for a return, a typical recovery time for the procedure is approximately 9-to-12 months. That leaves Watkins in serious jeopardy of missing most, if not all, of the 2026-27 season, and it remains to be seen if the team will continue keeping him around on a two-way roster spot while he's injured.",
-      "date": "2026-07-30T20:11Z",
-      "return_date": "2027-04-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 26.2,
-      "gs36": 12.5
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Knicks face the Wizards on 4-game slide",
-      "description": "Washington Wizards (7-15, 12th in the Eastern Conference) vs. New York Knicks (12-10, sixth in the Eastern Conference)",
-      "published": "2026-12-05T07:04:38Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937099"
-     },
-     {
-      "headline": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
-      "description": "Morgan also discussed in an appearance on \"Live with Kelly and Mark\" his experience traveling to Knicks road playoff games -- seven private jets and all.",
-      "published": "2026-12-04T02:18:51Z",
-      "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "New York Knicks vs. Milwaukee Bucks: Game Highlights",
-      "description": "New York Knicks vs. Milwaukee Bucks: Game Highlights",
-      "published": "2026-12-03T03:44:28Z",
-      "url": "https://www.espn.com/video/clip/_/id/50671599/game-highlights"
-     },
-     {
-      "headline": "Kuzma, Ware lead Bucks to 114-103 victory over Towns-less Knicks",
-      "description": "\u2014 Kyle Kuzma had 23 points, Kel\u2019el Ware added 18 points and 13 rebounds and the Milwaukee Bucks won their third straight game, 114-103 over the New York Knicks on Wednesday night.",
-      "published": "2026-12-03T03:43:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910080"
-     },
-     {
-      "headline": "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness",
-      "description": "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.",
-      "published": "2026-12-03T00:30:22Z",
-      "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Knicks face the Wizards on 4-game slide",
-      "description": "Washington Wizards (7-15, 12th in the Eastern Conference) vs. New York Knicks (12-10, sixth in the Eastern Conference)",
-      "published": "2026-12-05T07:04:38Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937099"
-     },
-     {
-      "headline": "NBA coaching carousel: Firings, hirings, what's next for each job",
-      "description": "Sacramento (Doug Christie) and Washington (Brian Keefe) have already made early season coaching changes. What could each look for now?",
-      "published": "2026-12-04T13:25:12Z",
-      "url": "https://www.espn.com/nba/story/_/id/50677209/coaching-firings-hirings-next-steps"
-     },
-     {
-      "headline": "Washington Wizards vs. Miami Heat: Game Highlights",
-      "description": "Washington Wizards vs. Miami Heat: Game Highlights",
-      "published": "2026-12-04T03:21:54Z",
-      "url": "https://www.espn.com/video/clip/_/id/50681055/game-highlights"
-     },
-     {
-      "headline": "Heat erase 16-point deficit on Thompson's big night, top Wizards 125-121 for 14th win in 17 games",
-      "description": "\u2014 Giannis Antetokounmpo had 29 points and 13 rebounds, Bam Adebayo was an assist shy of a triple-double and the Miami Heat erased a 16-point deficit to beat the Washington Wizards 125-121 on Thursday night.",
-      "published": "2026-12-04T03:11:34Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910086"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401937098,
-   "date_utc": "2026-12-06T23:00Z",
-   "status": "STATUS_HALFTIME",
-   "neutral": false,
-   "home": {
-    "id": 5,
-    "abbr": "CLE",
-    "name": "Cleveland Cavaliers",
-    "short": "Cavaliers",
-    "color": "#860038",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-    "off": 3.1,
-    "def": -2.7,
-    "net": 0.4,
-    "rest_days": 2,
-    "b2b": false
-   },
-   "away": {
-    "id": 19,
-    "abbr": "ORL",
-    "name": "Orlando Magic",
-    "short": "Magic",
-    "color": "#0150b5",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-    "off": -3.1,
-    "def": 1.4,
-    "net": -1.8,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 113.0,
-    "away_pts": 110.7,
-    "margin": 2.4,
-    "total": 223.7,
-    "home_win_prob": 0.565,
-    "home_line": -2.4,
-    "base_margin": 2.8,
-    "base_total": 223.8,
-    "injury_home": 0.45,
-    "injury_away": 0.0,
-    "hca": 1.2
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-07T00:14:00Z",
-      "ml_home": 2.2,
-      "ml_away": 1.65,
-      "spread_home": 2.5,
-      "spread_home_price": 1.87,
-      "spread_away": -2.5,
-      "spread_away_price": 1.9,
-      "total": 197.5,
-      "over_price": 1.95,
-      "under_total": 197.5,
-      "under_price": 1.78
-     }
-    ],
-    "spread_home": 2.5,
-    "total": 197.5,
-    "ml_home_prob": 0.4286,
-    "best": {
-     "ml_home": {
-      "price": 2.2,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 1.65,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.87,
-      "book": "Sportsbet",
-      "point": 2.5
-     },
-     "spread_away": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": -2.5
-     },
-     "over": {
-      "price": 1.95,
-      "book": "Sportsbet",
-      "point": 197.5
-     },
-     "under": {
-      "price": 1.78,
-      "book": "Sportsbet",
-      "point": 197.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "CLE",
-     "side_is_home": true,
-     "line": 2.5,
-     "edge_pts": 4.9,
-     "prob": 0.632,
-     "price": 1.87,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": true
-    },
-    "total": {
-     "side": "Over",
-     "line": 197.5,
-     "edge_pts": 26.2,
-     "prob": 0.918,
-     "price": 1.95,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": true
-    },
-    "ml": {
-     "side": "CLE",
-     "side_is_home": true,
-     "prob": 0.565,
-     "market_prob": 0.429,
-     "edge": 0.137,
-     "price": 2.2,
-     "book": "Sportsbet",
-     "ev": 0.243,
-     "pick": true,
-     "strong": true
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "name": "Meleek Thomas",
-      "pos": "G",
-      "status": "Out",
-      "short": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-      "long": "Thomas has provided a spark off the Cavaliers' bench to begin his NBA career, but he'll be forced to miss his second contest of the season due to an illness. Sam Merrill, Tyrese Proctor and Craig Porter should all see a boost in minutes with Thomas sidelined.",
-      "date": "2026-12-06T22:12Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.45,
-      "impact": 0.45,
-      "rotation": true,
-      "recent_share": 1.0,
-      "mpg": 21.9,
-      "gs36": 14.0
-     },
-     {
-      "name": "Norchad Omier",
-      "pos": "C",
-      "status": "Out",
-      "short": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
-      "long": "Omier averaged 18.3 points on 59.2 percent shooting, 11.4 rebounds and 2.5 assists per game in the G League last season. The 25-year-old forward brings an impressive rebounding profile to Minnesota, though he'll likely spend much of his time developing in the G League. Omier is unlikely to have a significant fantasy impact unless injuries open up opportunities in the Timberwolves' frontcourt.",
-      "date": "2026-12-01T19:07Z",
-      "return_date": "2027-01-13",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 8.4,
-      "gs36": 16.2
-     },
-     {
-      "name": "Nae'Qwan Tomlin",
-      "pos": "F",
-      "status": "Out",
-      "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
-      "long": "Tomlin was diagnosed with a lower-back stress reaction Oct. 20 after not playing in the preseason. He has yet to make his season debut and can still be considered week-to-week.",
-      "date": "2026-11-30T18:16Z",
-      "return_date": "2026-12-15",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 9.6,
-      "gs36": 14.3
-     },
-     {
-      "name": "Evan Mobley",
-      "pos": "C",
-      "status": "Out",
-      "short": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
-      "long": "Mobley hasn't played since Nov. 11 due to a left great toe sprain, though he's making progress in his recovery and could return to game action as soon as Dec. 10 against the Heat. Jaylon Tyson, Thomas Bryant and Mario Hezonja are all candidates for increased burn in Mobley's stead.",
-      "date": "2026-11-30T18:11Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 32.3,
-      "gs36": 16.1
-     }
-    ],
-    "away": [
-     {
-      "name": "Izaiyah Nelson",
-      "pos": "F",
-      "status": "Out",
-      "short": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
-      "long": "Nelson underwent surgery in the offseason to address a left ankle fracture, and it remains unknown when he'll be cleared to make his season debut.",
-      "date": "2026-12-05T17:16Z",
-      "return_date": "2026-12-14",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": null,
-      "gs36": null
-     },
-     {
-      "name": "Noah Penda",
-      "pos": "F",
-      "status": "Out",
-      "short": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
-      "long": "Penda suffered a right hamstring strain in the preseason and has yet to make his regular-season debut. The 21-year-old forward can be considered week-to-week until the Magic offer an update on his progress.",
-      "date": "2026-12-05T17:15Z",
-      "return_date": "2026-12-14",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 8.5,
-      "gs36": 4.8
-     },
-     {
-      "name": "Jonathan Isaac",
-      "pos": "F",
-      "status": "Out",
-      "short": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
-      "long": "Isaac has yet to make his season debut as he works his way back from a left knee injury. He should continue to be considered week-to-week until the team provides an update on his status.",
-      "date": "2026-12-05T17:14Z",
-      "return_date": "2026-12-14",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 9.1,
-      "gs36": 8.9
-     },
-     {
-      "name": "Paolo Banchero",
-      "pos": "F",
-      "status": "Out",
-      "short": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-      "long": "It was reported in late November that Banchero was \"right on schedule\" in his recovery from a high-ankle sprain, though it now appears he'll miss more time while ramping up. The star forward can be considered week-to-week until the Magic offer another update on his progress.",
-      "date": "2026-12-04T17:10Z",
-      "return_date": "2026-12-14",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 36.3,
-      "gs36": 18.9
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Orlando takes road win streak into matchup with Cleveland",
-      "description": "Orlando Magic (10-10, seventh in the Eastern Conference) vs. Cleveland Cavaliers (10-12, eighth in the Eastern Conference)",
-      "published": "2026-12-05T07:04:32Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937098"
-     },
-     {
-      "headline": "Allen and Mitchell each score 22 as the Cavaliers beat the Bulls 116-104 to end their 4-game skid",
-      "description": "\u2014 Jarrett Allen had 22 points and 12 rebounds, Donovan Mitchell also scored 22 points and the Cleveland Cavaliers snapped a four-game slide with a 116-104 victory over the Chicago Bulls on Thursday night.",
-      "published": "2026-12-04T03:54:42Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910087"
-     },
-     {
-      "headline": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
-      "description": "Cleveland Cavaliers vs. Chicago Bulls: Game Highlights",
-      "published": "2026-12-04T04:10:12Z",
-      "url": "https://www.espn.com/video/clip/_/id/50681223/game-highlights"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     },
-     {
-      "headline": "Chicago faces Cleveland, aims for 5th straight victory",
-      "description": "Cleveland Cavaliers (9-12, eighth in the Eastern Conference) vs. Chicago Bulls (8-12, 10th in the Eastern Conference)",
-      "published": "2026-12-02T07:03:36Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910087"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Orlando takes road win streak into matchup with Cleveland",
-      "description": "Orlando Magic (10-10, seventh in the Eastern Conference) vs. Cleveland Cavaliers (10-12, eighth in the Eastern Conference)",
-      "published": "2026-12-05T07:04:32Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937098"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Franz Wagner scores 26 points for Magic in 104-96 comeback win against Mavericks",
-      "description": "\u2014 Franz Wagner had 26 points and 12 rebounds, Tristan da Silva scored 23 off the bench and the Orlando Magic rallied from 17 down to defeat the Dallas Mavericks 104-96 on Wednesday night.",
-      "published": "2026-12-03T04:04:33Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910079"
-     },
-     {
-      "headline": "Orlando Magic vs. Dallas Mavericks: Game Highlights",
-      "description": "Orlando Magic vs. Dallas Mavericks: Game Highlights",
-      "published": "2026-12-03T03:49:13Z",
-      "url": "https://www.espn.com/video/clip/_/id/50671665/game-highlights"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     },
-     {
-      "headline": "Mavericks take on the Magic in non-conference action",
-      "description": "Orlando Magic (9-10, seventh in the Eastern Conference) vs. Dallas Mavericks (12-8, seventh in the Western Conference)",
-      "published": "2026-12-01T07:03:32Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910079"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401937100,
-   "date_utc": "2026-12-07T00:00Z",
-   "status": "STATUS_IN_PROGRESS",
-   "neutral": false,
-   "home": {
-    "id": 16,
-    "abbr": "MIN",
-    "name": "Minnesota Timberwolves",
-    "short": "Timberwolves",
-    "color": "#266092",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-    "off": 2.1,
-    "def": 3.9,
-    "net": 6.0,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "away": {
-    "id": 12,
-    "abbr": "LAC",
-    "name": "LA Clippers",
-    "short": "Clippers",
-    "color": "#12173f",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-    "off": -2.5,
-    "def": -1.2,
-    "net": -3.7,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 114.1,
-    "away_pts": 105.0,
-    "margin": 9.1,
-    "total": 219.0,
-    "home_win_prob": 0.736,
-    "home_line": -9.1,
-    "base_margin": 11.0,
-    "base_total": 219.4,
-    "injury_home": 1.87,
-    "injury_away": 0.0,
-    "hca": 1.2
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-07T00:14:00Z",
-      "ml_away": 2.85,
-      "ml_home": 1.42,
-      "spread_away": 5.5,
-      "spread_away_price": 2.0,
-      "spread_home": -5.5,
-      "spread_home_price": 1.78,
-      "total": 218.5,
-      "over_price": 1.74,
-      "under_total": 218.5,
-      "under_price": 2.02
-     }
-    ],
-    "spread_home": -5.5,
-    "total": 218.5,
-    "ml_home_prob": 0.6674,
-    "best": {
-     "ml_home": {
-      "price": 1.42,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 2.85,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.78,
-      "book": "Sportsbet",
-      "point": -5.5
-     },
-     "spread_away": {
-      "price": 2.0,
-      "book": "Sportsbet",
-      "point": 5.5
-     },
-     "over": {
-      "price": 1.74,
-      "book": "Sportsbet",
-      "point": 218.5
-     },
-     "under": {
-      "price": 2.02,
-      "book": "Sportsbet",
-      "point": 218.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "MIN",
-     "side_is_home": true,
-     "line": -5.5,
-     "edge_pts": 3.6,
-     "prob": 0.599,
-     "price": 1.78,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": false
-    },
-    "total": {
-     "side": "Over",
-     "line": 218.5,
-     "edge_pts": 0.5,
-     "prob": 0.511,
-     "price": 1.74,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "MIN",
-     "side_is_home": true,
-     "prob": 0.736,
-     "market_prob": 0.667,
-     "edge": 0.069,
-     "price": 1.42,
-     "book": "Sportsbet",
-     "ev": 0.045,
-     "pick": true,
-     "strong": false
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "name": "Jaden McDaniels",
-      "pos": "F",
-      "status": "Out",
-      "short": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-      "long": "McDaniels will miss his first game of the season after being a late addition to the injury report due to an illness. His next chance to play will come Thursday at Sacramento. With the 26-year-old forward sidelined, Trey Lyles, Cody Williams and Terrence Shannon could all see increased playing time.",
-      "date": "2026-12-06T22:25Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 1.14,
-      "impact": 1.14,
-      "rotation": true,
-      "recent_share": 1.0,
-      "mpg": 33.5,
-      "gs36": 15.3
-     },
-     {
-      "name": "LaMelo Ball",
-      "pos": "G",
-      "status": "Out",
-      "short": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-      "long": "Ball will miss a fifth consecutive contest due to a left ankle sprain, leaving additional minutes available for the likes of Terrence Shannon, Bones Hyland and Zyon Pullin. Ball's next opportunity to suit up will come Thursday at Sacramento.",
-      "date": "2026-12-05T22:10Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.73,
-      "impact": 0.73,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 29.6,
-      "gs36": 14.4
-     },
-     {
-      "name": "Jaylen Clark",
-      "pos": "G",
-      "status": "Out",
-      "short": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
-      "long": "Clark hasn't played since sustaining a right hamstring strain Nov. 14, though he's progressing in his recovery and could return as soon as Dec. 10 against the Kings. In the meantime, Bones Hyland and Terrence Shannon are candidates to continue seeing a bump in minutes.",
-      "date": "2026-11-29T19:07Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 14.1,
-      "gs36": 9.5
-     },
-     {
-      "name": "Donte DiVincenzo",
-      "pos": "G",
-      "status": "Out",
-      "short": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
-      "long": "DiVincenzo suffered a ruptured right Achilles in late April but is seemingly ahead of schedule in his recovery. With the veteran guard and Anthony Edwards (knee) both sidelined, Bones Hyland and Terrence Shannon figure to continue seeing increased playing time.",
-      "date": "2026-11-24T17:10Z",
-      "return_date": "2027-01-03",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 24.9,
-      "gs36": 11.6
-     },
-     {
-      "name": "Anthony Edwards",
-      "pos": "G",
-      "status": "Out",
-      "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
-      "long": "Edwards underwent debridement surgery in Minnesota, though the team did not provide a timetable for his return. The star guard is expected to make a full recovery, with additional updates coming as he progresses through rehabilitation. Based on previous reporting from ESPN's Shams Charania, Edwards could miss up to two months. Edwards was off to a scorching start this season, averaging 33.3 points, 4.8 rebounds, 3.5 assists and 2.0 steals across four appearances.",
-      "date": "2026-10-29T18:33Z",
-      "return_date": "2026-12-21",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 33.6,
-      "gs36": 18.4
-     }
-    ],
-    "away": [
-     {
-      "name": "Yanic Konan Niederhauser",
-      "pos": "C",
-      "status": "Out",
-      "short": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
-      "long": "Niederhauser is under the weather and managing toe soreness. Meanwhile, Isaiah Jackson should have the backup center spot behind Brook Lopez all to himself until Niederhauser is ready to suit back up.",
-      "date": "2026-12-04T20:51Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.5,
-      "mpg": 13.4,
-      "gs36": 10.8
-     },
-     {
-      "name": "Bradley Beal",
-      "pos": "G",
-      "status": "Out",
-      "short": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
-      "long": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
-      "date": "2026-10-15T01:03Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 25.0,
-      "gs36": 10.7
-     },
-     {
-      "name": "Jordan Miller",
-      "pos": "G",
-      "status": "Out",
-      "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
-      "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
-      "date": "2026-08-26T20:04Z",
-      "return_date": "2027-03-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 25.3,
-      "gs36": 14.9
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Timberwolves play the Clippers on 3-game win streak",
-      "description": "Los Angeles Clippers (5-16, 13th in the Western Conference) vs. Minnesota Timberwolves (17-6, fourth in the Western Conference)",
-      "published": "2026-12-05T07:04:37Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937100"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Hyland hits winning jumper as Timberwolves rally past Clippers 124-122 after trailing by 23 at half",
-      "description": "\u2014 Bones Hyland hit a fallaway jumper with 0.6 seconds remaining and finished with 32 points as the Minnesota Timberwolves rallied from a 23-point halftime deficit to beat the Los Angeles Clippers 124-122 on Wednesday night.",
-      "published": "2026-12-03T06:38:35Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910084"
-     },
-     {
-      "headline": "Minnesota Timberwolves vs. LA Clippers: Game Highlights",
-      "description": "Minnesota Timberwolves vs. LA Clippers: Game Highlights",
-      "published": "2026-12-03T06:20:41Z",
-      "url": "https://www.espn.com/video/clip/_/id/50672630/game-highlights"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     },
-     {
-      "headline": "Kuminga leads shorthanded Timberwolves past Trail Blazers 113-104",
-      "description": "\u2014 Jonthan Kuminga scored 20 points, Rudy Gobert had 13 points and 12 rebounds and Bones Hyland added 16 points off the bench as the Minnesota Timberwolves beat the Portland Trail Blazers 113-104 on Tuesday night.",
-      "published": "2026-12-02T07:23:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910074"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Timberwolves play the Clippers on 3-game win streak",
-      "description": "Los Angeles Clippers (5-16, 13th in the Western Conference) vs. Minnesota Timberwolves (17-6, fourth in the Western Conference)",
-      "published": "2026-12-05T07:04:37Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937100"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Hyland hits winning jumper as Timberwolves rally past Clippers 124-122 after trailing by 23 at half",
-      "description": "\u2014 Bones Hyland hit a fallaway jumper with 0.6 seconds remaining and finished with 32 points as the Minnesota Timberwolves rallied from a 23-point halftime deficit to beat the Los Angeles Clippers 124-122 on Wednesday night.",
-      "published": "2026-12-03T06:38:35Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910084"
-     },
-     {
-      "headline": "Minnesota Timberwolves vs. LA Clippers: Game Highlights",
-      "description": "Minnesota Timberwolves vs. LA Clippers: Game Highlights",
-      "published": "2026-12-03T06:20:41Z",
-      "url": "https://www.espn.com/video/clip/_/id/50672630/game-highlights"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     },
-     {
-      "headline": "Minnesota plays Los Angeles, aims for 5th straight road win",
-      "description": "Minnesota Timberwolves (15-6, fourth in the Western Conference) vs. Los Angeles Clippers (5-15, 13th in the Western Conference)",
-      "published": "2026-12-02T07:03:39Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910084"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401937101,
-   "date_utc": "2026-12-07T00:00Z",
-   "status": "STATUS_IN_PROGRESS",
-   "neutral": false,
-   "home": {
-    "id": 25,
-    "abbr": "OKC",
-    "name": "Oklahoma City Thunder",
-    "short": "Thunder",
-    "color": "#007ac1",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-    "off": 0.7,
-    "def": 2.8,
-    "net": 3.5,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "away": {
-    "id": 13,
-    "abbr": "LAL",
-    "name": "Los Angeles Lakers",
-    "short": "Lakers",
-    "color": "#552583",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-    "off": 2.6,
-    "def": 1.0,
-    "net": 3.6,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 111.5,
-    "away_pts": 110.4,
-    "margin": 1.1,
-    "total": 221.9,
-    "home_win_prob": 0.531,
-    "home_line": -1.1,
-    "base_margin": 1.1,
-    "base_total": 221.9,
-    "injury_home": 0.0,
-    "injury_away": 0.0,
-    "hca": 1.2
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-07T00:14:00Z",
-      "ml_away": 1.85,
-      "ml_home": 1.92,
-      "spread_away": 1.5,
-      "spread_away_price": 1.77,
-      "spread_home": -1.5,
-      "spread_home_price": 2.02,
-      "total": 222.5,
-      "over_price": 1.78,
-      "under_total": 222.5,
-      "under_price": 1.95
-     }
-    ],
-    "spread_home": -1.5,
-    "total": 222.5,
-    "ml_home_prob": 0.4907,
-    "best": {
-     "ml_home": {
-      "price": 1.92,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 1.85,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 2.02,
-      "book": "Sportsbet",
-      "point": -1.5
-     },
-     "spread_away": {
-      "price": 1.77,
-      "book": "Sportsbet",
-      "point": 1.5
-     },
-     "over": {
-      "price": 1.78,
-      "book": "Sportsbet",
-      "point": 222.5
-     },
-     "under": {
-      "price": 1.95,
-      "book": "Sportsbet",
-      "point": 222.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "LAL",
-     "side_is_home": false,
-     "line": 1.5,
-     "edge_pts": 0.4,
-     "prob": 0.511,
-     "price": 1.77,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "total": {
-     "side": "Under",
-     "line": 222.5,
-     "edge_pts": 0.6,
-     "prob": 0.513,
-     "price": 1.95,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "OKC",
-     "side_is_home": true,
-     "prob": 0.531,
-     "market_prob": 0.491,
-     "edge": 0.04,
-     "price": 1.92,
-     "book": "Sportsbet",
-     "ev": 0.019,
-     "pick": false,
-     "strong": false
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "name": "Jaylin Williams",
-      "pos": "F",
-      "status": "Out",
-      "short": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-      "long": "Williams will miss a sixth consecutive game Wednesday, so unless there is an update from the team stating otherwise, he should be considered week-to-week. In the meantime, Kenrich Williams, Micah Peavy, Alex Caruso and Aday Mara are in line for more minutes.",
-      "date": "2026-12-01T23:35Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 17.4,
-      "gs36": 5.5
-     },
-     {
-      "name": "Jalen Williams",
-      "pos": "G",
-      "status": "Out",
-      "short": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
-      "long": "Williams remains sidelined following left ankle surgery, with no confirmed return date. His continued absence leaves Oklahoma City without a key offensive contributor, allowing additional opportunities for the Thunder's remaining perimeter players.",
-      "date": "2026-11-23T18:43Z",
-      "return_date": "2027-03-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 26.2,
-      "gs36": 15.6
-     },
-     {
-      "name": "Thomas Sorber",
-      "pos": "C",
-      "status": "Out",
-      "short": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
-      "long": "Once Sorber begins on-court work, there will be a ramp-up period before he's cleared for game-time action, so his absence will likely extend well beyond this initial 6-8-week window. Sorber was selected by the Thunder with the No. 15 pick in the 2025 NBA Draft, but he missed his entire rookie season after tearing the ACL in his right knee and has yet to play this season due to right knee issues.",
-      "date": "2026-11-18T00:01Z",
-      "return_date": "2027-01-31",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": null,
-      "gs36": null
-     },
-     {
-      "name": "Cason Wallace",
-      "pos": "G",
-      "status": "Out",
-      "short": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
-      "long": "Wallace is expected to miss most, if not all, of the season. However, there's still a chance he will return late in the campaign after sustaining the shoulder injury in Sunday's win over the Clippers. With Jalen Williams (leg) also set to be re-evaluated before the end of the regular season, Alex Caruso (ankle) should see significant playing time once cleared to return. In the meantime, Jared McCain, Bennett Stirtz and Josh Dix are expected to see increased burn.",
-      "date": "2026-10-31T01:16Z",
-      "return_date": "2027-03-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 22.5,
-      "gs36": 13.8
-     },
-     {
-      "name": "Chet Holmgren",
-      "pos": "C",
-      "status": "Out",
-      "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
-      "long": "This is another massive blow to an Oklahoma City squad that's already set to be without Jalen Williams (leg) and Cason Wallace (shoulder) for most, if not all, of the season. With Holmgren sidelined, Kenrich Williams, Jaylin Williams and Aday Mara are all candidates to see increased playing time. Two-way player Brooks Barnhizer could also see more minutes.",
-      "date": "2026-10-31T01:02Z",
-      "return_date": "2027-01-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 29.8,
-      "gs36": 15.4
-     }
-    ],
-    "away": []
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Doncic leads Los Angeles against Oklahoma City after 45-point showing",
-      "description": "Los Angeles Lakers (17-5, third in the Western Conference) vs. Oklahoma City Thunder (11-11, 10th in the Western Conference)",
-      "published": "2026-12-05T07:04:33Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937101"
-     },
-     {
-      "headline": "2026-27 NBA trade grades: Pels send Murray, picks to Suns for Green",
-      "description": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix.",
-      "published": "2026-12-03T13:15:47Z",
-      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Michael Porter Jr. scores 35 points to lead Nets past Thunder 119-111",
-      "description": "\u2014 Michael Porter Jr. scored 35 points and Mikel Brown Jr. added 24 as the Brooklyn Nets rallied to beat the Oklahoma City Thunder 119-111 on Wednesday night and split a home-and-home series.",
-      "published": "2026-12-03T04:07:33Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910082"
-     },
-     {
-      "headline": "Brooklyn Nets vs. Oklahoma City Thunder: Game Highlights",
-      "description": "Brooklyn Nets vs. Oklahoma City Thunder: Game Highlights",
-      "published": "2026-12-03T03:46:16Z",
-      "url": "https://www.espn.com/video/clip/_/id/50671614/game-highlights"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Doncic leads Los Angeles against Oklahoma City after 45-point showing",
-      "description": "Los Angeles Lakers (17-5, third in the Western Conference) vs. Oklahoma City Thunder (11-11, 10th in the Western Conference)",
-      "published": "2026-12-05T07:04:33Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937101"
-     },
-     {
-      "headline": "Which NBA father-son duos have the most points?",
-      "description": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-      "published": "2026-12-05T06:36:05Z",
-      "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
-      "description": "Lakers star Luka Doncic became the first player in NBA history to have more than one career game in which he had at least 45 points, 10 rebounds, 10 assists and five steals.",
-      "published": "2026-12-03T07:29:31Z",
-      "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win"
-     },
-     {
-      "headline": "Luka Doncic has 45 points and his first triple-double of the season as Lakers beat Pelicans 129-123",
-      "description": "\u2014 Luka Doncic scored 45 points in his first triple-double of the season, and the Los Angeles Lakers beat the New Orleans Pelicans 129-123 on Wednesday night.",
-      "published": "2026-12-03T04:08:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910081"
-     },
-     {
-      "headline": "Los Angeles Lakers vs. New Orleans Pelicans: Game Highlights",
-      "description": "Los Angeles Lakers vs. New Orleans Pelicans: Game Highlights",
-      "published": "2026-12-03T03:53:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50671679/game-highlights"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401937102,
-   "date_utc": "2026-12-07T02:00Z",
-   "status": "STATUS_SCHEDULED",
-   "neutral": false,
-   "home": {
-    "id": 7,
-    "abbr": "DEN",
-    "name": "Denver Nuggets",
-    "short": "Nuggets",
-    "color": "#0e2240",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-    "off": 2.3,
-    "def": -2.2,
-    "net": 0.2,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "away": {
-    "id": 23,
-    "abbr": "SAC",
-    "name": "Sacramento Kings",
-    "short": "Kings",
-    "color": "#5a2d81",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-    "off": -4.7,
-    "def": -4.8,
-    "net": -9.6,
-    "rest_days": 3,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 119.4,
-    "away_pts": 107.5,
-    "margin": 11.9,
-    "total": 226.9,
-    "home_win_prob": 0.794,
-    "home_line": -11.9,
-    "base_margin": 11.0,
-    "base_total": 227.1,
-    "injury_home": 0.0,
-    "injury_away": 0.89,
-    "hca": 1.2
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-07T00:14:00Z",
-      "ml_home": 1.1,
-      "ml_away": 7.5,
-      "spread_home": -14.5,
-      "spread_home_price": 1.85,
-      "spread_away": 14.5,
-      "spread_away_price": 1.95,
-      "total": 230.5,
-      "over_price": 1.84,
-      "under_total": 230.5,
-      "under_price": 1.97
-     }
-    ],
-    "spread_home": -14.5,
-    "total": 230.5,
-    "ml_home_prob": 0.8721,
-    "best": {
-     "ml_home": {
-      "price": 1.1,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 7.5,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.85,
-      "book": "Sportsbet",
-      "point": -14.5
-     },
-     "spread_away": {
-      "price": 1.95,
-      "book": "Sportsbet",
-      "point": 14.5
-     },
-     "over": {
-      "price": 1.84,
-      "book": "Sportsbet",
-      "point": 230.5
-     },
-     "under": {
-      "price": 1.97,
-      "book": "Sportsbet",
-      "point": 230.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "SAC",
-     "side_is_home": false,
-     "line": 14.5,
-     "edge_pts": 2.6,
-     "prob": 0.573,
-     "price": 1.95,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "total": {
-     "side": "Under",
-     "line": 230.5,
-     "edge_pts": 3.6,
-     "prob": 0.575,
-     "price": 1.97,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "SAC",
-     "side_is_home": false,
-     "prob": 0.206,
-     "market_prob": 0.128,
-     "edge": 0.078,
-     "price": 7.5,
-     "book": "Sportsbet",
-     "ev": 0.541,
-     "pick": true,
-     "strong": false
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "name": "Spencer Jones",
-      "pos": "F",
-      "status": "Out",
-      "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
-      "long": "Jones is dealing with a thumb sprain, and it sounds like Denver wants him to head for further testing. As a result, the swingman could be facing a multi-week absence. Julian Strawther is worth considering in deeper fantasy leagues while Jones is on the mend.",
-      "date": "2026-12-02T22:45Z",
-      "return_date": "2026-12-17",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 18.6,
-      "gs36": 5.0
-     }
-    ],
-    "away": [
-     {
-      "name": "Zach LaVine",
-      "pos": "G",
-      "status": "Out",
-      "short": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
-      "long": "LaVine has missed three consecutive games due to pain in his right knee, and he'll now miss at least five more contests over the next two weeks because of the issue. He'll be reevaluated in approximately two weeks, when the Kings will provide further updates on LaVine's recovery. Emanuel Sharp, Gabe Vincent and Precious Achiuwa should all see more minutes in the meantime.",
-      "date": "2026-12-02T22:46Z",
-      "return_date": "2026-12-16",
-      "prob_out": 1.0,
-      "value": 0.89,
-      "impact": 0.89,
-      "rotation": true,
-      "recent_share": 0.5,
-      "mpg": 31.9,
-      "gs36": 14.7
-     },
-     {
-      "name": "Ben Simmons",
-      "pos": "G",
-      "status": "Out",
-      "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
-      "long": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
-      "date": "2026-10-21T04:22Z",
-      "return_date": "2027-10-01",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 12.0,
-      "gs36": 6.1
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Nuggets face the Kings on 3-game slide",
-      "description": "Sacramento Kings (2-19, 15th in the Western Conference) vs. Denver Nuggets (11-9, seventh in the Western Conference)",
-      "published": "2026-12-05T07:04:39Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937102"
-     },
-     {
-      "headline": "Stephen A.: The Nuggets have to trade Nikola Jokic",
-      "description": "Stephen A.: The Nuggets have to trade Nikola Jokic",
-      "published": "2026-12-03T15:58:23Z",
-      "url": "https://www.espn.com/video/clip/_/id/50675892/nuggets-trade-nikola-jokic"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-     },
-     {
-      "headline": "Denver Nuggets vs. Philadelphia 76ers: Game Highlights",
-      "description": "Denver Nuggets vs. Philadelphia 76ers: Game Highlights",
-      "published": "2026-12-03T02:41:43Z",
-      "url": "https://www.espn.com/video/clip/_/id/50670685/game-highlights"
-     },
-     {
-      "headline": "Maxey, Edgecombe lead short-handed 76ers past Jokic, Nuggets",
-      "description": "\u2014 Tyrese Maxey had 26 points, 11 rebounds and seven assists, VJ Edgecombe also scored 26 points and the short-handed Philadelphia 76ers coasted to an 119-103 victory over the Denver Nuggets on Wednesday night.",
-      "published": "2026-12-03T02:32:34Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910077"
-     },
-     {
-      "headline": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
-      "description": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday's win over the Nuggets.",
-      "published": "2026-12-03T02:24:31Z",
-      "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Nuggets face the Kings on 3-game slide",
-      "description": "Sacramento Kings (2-19, 15th in the Western Conference) vs. Denver Nuggets (11-9, seventh in the Western Conference)",
-      "published": "2026-12-05T07:04:39Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401937102"
-     },
-     {
-      "headline": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
-      "description": "In speaking with reporters Friday, Kings guard Malik Monk credited a tight ankle for his not entering Monday's game against the Pelicans when Doug Christie asked him to, a scene that occurred the same week the coach was fired.",
-      "published": "2026-12-05T00:32:02Z",
-      "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie"
-     },
-     {
-      "headline": "Inside the Kings' firing of Doug Christie, a mess of their own creation",
-      "description": "The end of Doug Christie's tenure as coach of the Kings can be tied directly back to the circumstances surrounding its beginnings.",
-      "published": "2026-12-04T13:03:03Z",
-      "url": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek"
-     },
-     {
-      "headline": "NBA coaching carousel: Firings, hirings, what's next for each job",
-      "description": "Sacramento (Doug Christie) and Washington (Brian Keefe) have already made early season coaching changes. What could each look for now?",
-      "published": "2026-12-04T13:25:12Z",
-      "url": "https://www.espn.com/nba/story/_/id/50677209/coaching-firings-hirings-next-steps"
-     },
-     {
-      "headline": "Kings GM Scott Perry cites underperformance for Doug Christie firing",
-      "description": "Sacramento general manager Scott Perry fired coach Doug Christie amid the Kings' NBA-worst start to the season.",
-      "published": "2026-12-04T13:04:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50679612/kings-gm-perry-underperformance-christie-firing"
-     },
-     {
-      "headline": "Shams Charania details what's next for Kings after Doug Christie's firing",
-      "description": "Shams Charania details what's next for Kings after Doug Christie's firing",
-      "published": "2026-12-03T20:22:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50677838/shams-charania-details-next-kings-doug-christie-firing"
-     }
-    ]
-   }
-  },
   {
    "id": 401937103,
    "date_utc": "2026-12-08T00:00Z",
@@ -1958,9 +53,9 @@
     "short": "Pacers",
     "color": "#0c2340",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-    "off": -0.6,
+    "off": -0.7,
     "def": -1.7,
-    "net": -2.3,
+    "net": -2.4,
     "rest_days": 3,
     "b2b": false
    },
@@ -1971,21 +66,21 @@
     "short": "Heat",
     "color": "#98002e",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-    "off": 5.3,
+    "off": 5.2,
     "def": -4.3,
-    "net": 1.0,
+    "net": 0.9,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 115.9,
-    "away_pts": 116.7,
-    "margin": -0.7,
-    "total": 232.6,
-    "home_win_prob": 0.48,
-    "home_line": 0.7,
-    "base_margin": -2.1,
-    "base_total": 233.0,
+    "home_pts": 116.0,
+    "away_pts": 116.8,
+    "margin": -0.8,
+    "total": 232.8,
+    "home_win_prob": 0.477,
+    "home_line": 0.8,
+    "base_margin": -2.2,
+    "base_total": 233.3,
     "injury_home": 0.51,
     "injury_away": 1.84,
     "hca": 1.2
@@ -2170,8 +265,8 @@
     "color": "#d91244",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
     "off": 0.3,
-    "def": 1.6,
-    "net": 1.9,
+    "def": 1.5,
+    "net": 1.8,
     "rest_days": 3,
     "b2b": false
    },
@@ -2184,19 +279,19 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
     "off": -6.9,
     "def": 2.2,
-    "net": -4.8,
+    "net": -4.7,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 109.6,
-    "away_pts": 102.1,
-    "margin": 7.4,
-    "total": 211.7,
-    "home_win_prob": 0.697,
-    "home_line": -7.4,
-    "base_margin": 7.9,
-    "base_total": 212.1,
+    "home_pts": 109.7,
+    "away_pts": 102.3,
+    "margin": 7.3,
+    "total": 212.0,
+    "home_win_prob": 0.694,
+    "home_line": -7.3,
+    "base_margin": 7.8,
+    "base_total": 212.4,
     "injury_home": 1.13,
     "injury_away": 0.71,
     "hca": 1.2
@@ -2292,6 +387,18 @@
    "news": {
     "home": [
      {
+      "headline": "Jontay Porter says he wagered $500M over 3 years, NBA knew about his gambling",
+      "description": "Jontay Porter says he wagered $500M over 3 years, NBA knew about his gambling",
+      "published": "2026-12-07T05:08:29Z",
+      "url": "https://www.espn.com/video/clip/_/id/50711377/jontay-porter-says-wagered-500m-3-years-nba-knew-gambling"
+     },
+     {
+      "headline": "Jontay Porter says NBA knew about his gambling prior to Raptors signing",
+      "description": "Former NBA player Jontay Porter, in an interview that aired Sunday, told \"60 Minutes\" he wagered roughly $500 million over three years and that the league knew about his prolific gambling before he signed with the Raptors during the 2023-24 season.",
+      "published": "2026-12-07T12:26:22Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing"
+     },
+     {
       "headline": "Charlotte faces Toronto, looks to stop road losing streak",
       "description": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
       "published": "2026-12-06T07:04:34Z",
@@ -2314,18 +421,6 @@
       "description": "\u2014 Victor Wembanyama had 34 points and 11 rebounds, Dylan Harper added 31 points and the San Antonio Spurs rallied past the Toronto Raptors 120-109 on Wednesday night.",
       "published": "2026-12-03T03:56:33Z",
       "url": "http://www.espn.com/nba/recap?gameId=401910088"
-     },
-     {
-      "headline": "Raptors' Darko Rajakovic fined $25K for postgame rant over officiating",
-      "description": "Raptors coach Darko Rajakovic was hit with a $25,000 fine by the NBA following his rant after Tuesday's loss in which he called the officiating \"complete B.S.\"",
-      "published": "2026-12-03T00:03:53Z",
-      "url": "https://www.espn.com/nba/story/_/id/50668693/raptors-rajakovic-fined-25k-rant-officiating"
-     },
-     {
-      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "description": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58Z",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
      }
     ],
     "away": [
@@ -2380,9 +475,9 @@
     "short": "Bulls",
     "color": "#ce1141",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-    "off": 3.1,
-    "def": -6.4,
-    "net": -3.3,
+    "off": 3.0,
+    "def": -6.5,
+    "net": -3.4,
     "rest_days": 3,
     "b2b": false
    },
@@ -2395,19 +490,19 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
     "off": -2.9,
     "def": -4.4,
-    "net": -7.2,
+    "net": -7.3,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 119.1,
-    "away_pts": 113.9,
-    "margin": 5.2,
-    "total": 233.0,
-    "home_win_prob": 0.64,
-    "home_line": -5.2,
+    "home_pts": 119.2,
+    "away_pts": 114.1,
+    "margin": 5.1,
+    "total": 233.2,
+    "home_win_prob": 0.638,
+    "home_line": -5.1,
     "base_margin": 5.1,
-    "base_total": 233.5,
+    "base_total": 233.7,
     "injury_home": 1.21,
     "injury_away": 1.24,
     "hca": 1.2
@@ -2592,8 +687,8 @@
     "color": "#0a2240",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
     "off": 1.0,
-    "def": -6.3,
-    "net": -5.4,
+    "def": -6.4,
+    "net": -5.3,
     "rest_days": 3,
     "b2b": false
    },
@@ -2605,20 +700,20 @@
     "color": "#fdb927",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
     "off": -1.0,
-    "def": 1.2,
-    "net": 0.2,
+    "def": 1.3,
+    "net": 0.3,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 111.6,
-    "away_pts": 115.9,
-    "margin": -4.3,
-    "total": 227.5,
-    "home_win_prob": 0.382,
-    "home_line": 4.3,
-    "base_margin": -4.3,
-    "base_total": 227.5,
+    "home_pts": 111.7,
+    "away_pts": 116.1,
+    "margin": -4.4,
+    "total": 227.9,
+    "home_win_prob": 0.38,
+    "home_line": 4.4,
+    "base_margin": -4.4,
+    "base_total": 227.9,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.2
@@ -2812,6 +907,459 @@
       "description": "Klay Thompson passed Ray Allen for third place on the NBA's career 3-pointers list Thursday night.",
       "published": "2026-12-04T04:10:44Z",
       "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers"
+     },
+     {
+      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
+      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
+      "published": "2026-12-03T21:08:00Z",
+      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
+     }
+    ]
+   }
+  },
+  {
+   "id": 401937079,
+   "date_utc": "2026-12-09T00:00Z",
+   "status": "STATUS_SCHEDULED",
+   "neutral": false,
+   "home": {
+    "id": 1,
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "short": "Hawks",
+    "color": "#c8102e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "off": 1.3,
+    "def": 0.4,
+    "net": 1.8,
+    "rest_days": 3,
+    "b2b": false
+   },
+   "away": {
+    "id": 2,
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "short": "Celtics",
+    "color": "#008348",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "off": -1.4,
+    "def": 7.7,
+    "net": 6.3,
+    "rest_days": 2,
+    "b2b": false
+   },
+   "model": {
+    "home_pts": 105.9,
+    "away_pts": 108.7,
+    "margin": -2.8,
+    "total": 214.5,
+    "home_win_prob": 0.423,
+    "home_line": 2.8,
+    "base_margin": -2.8,
+    "base_total": 214.5,
+    "injury_home": 0.0,
+    "injury_away": 0.0,
+    "hca": 1.2
+   },
+   "market": null,
+   "edges": {},
+   "injuries": {
+    "home": [
+     {
+      "name": "Luguentz Dort",
+      "pos": "G",
+      "status": "Day-To-Day",
+      "short": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+      "long": "Dort will end his evening with three points (1-1 FG, 1-1 3Pt) and nothing else over four minutes. For now, he should be considered questionable for Saturday's game in Portland.",
+      "date": "2026-12-05T07:00Z",
+      "return_date": "2026-12-08",
+      "prob_out": 0.35,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 23.4,
+      "gs36": 10.2
+     },
+     {
+      "name": "Asa Newell",
+      "pos": "F",
+      "status": "Out",
+      "short": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+      "long": "Newell suffered the toe injury in the Nov. 4 win over Washington and is now set to miss an extended period. With Mouhamed Gueye (foot) expected to miss at least three more weeks, Aaron Wiggins and Corey Kispert could see a slight bump in minutes moving forward.",
+      "date": "2026-11-17T21:16Z",
+      "return_date": "2027-03-17",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 11.5,
+      "gs36": 10.9
+     },
+     {
+      "name": "CJ McCollum",
+      "pos": "G",
+      "status": "Out",
+      "short": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+      "long": "The veteran combo guard has been diagnosed with a left calf strain, and he's in line to miss the next month or so. Once rookie first-rounder Kingston Flemings (back) is healthy, he'll have a long runway as Atlanta's top point guard. Aaron Wiggins remains worth holding in nearly all fantasy leagues as well.",
+      "date": "2026-11-17T21:08Z",
+      "return_date": "2026-12-19",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 27.3,
+      "gs36": 15.2
+     },
+     {
+      "name": "Mouhamed Gueye",
+      "pos": "F",
+      "status": "Out",
+      "short": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+      "long": "The team stated in July that the big man would remain sidelined for the next 3-to-4 months after undergoing surgery to repair a fractured left foot, and he's continuing to make progress in his rehab. A timetable for Gueye's 2026-27 debut has yet to be established, thought a date could come into focus following his next evaluation in mid-December.",
+      "date": "2026-11-13T00:06Z",
+      "return_date": "2026-12-19",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 11.0,
+      "gs36": 7.9
+     },
+     {
+      "name": "Henri Veesaar",
+      "pos": "C",
+      "status": "Out",
+      "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+      "long": "Veesaar suffered the injury during a workout on Sept. 15, and an MRI confirmed the diagnosis. The No. 52 overall pick in the 2026 NBA Draft, Veesaar was expected to spend a lot of time with Atlanta's G League affiliate this season.",
+      "date": "2026-09-21T19:50Z",
+      "return_date": "2027-07-01",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": null,
+      "gs36": null
+     }
+    ],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "headline": "Hawks and Celtics play Tuesday in NBA Cup semifinals",
+      "description": "Boston Celtics (15-8, third in the Eastern Conference) vs. Atlanta Hawks (14-8, fourth in the Eastern Conference)",
+      "published": "2026-12-07T07:04:33Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401937079"
+     },
+     {
+      "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+      "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "published": "2026-12-06T07:51:33Z",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "headline": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "description": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game and advance to the NBA Cup semifinals.",
+      "published": "2026-12-05T17:22:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
+     },
+     {
+      "headline": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "description": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals.",
+      "published": "2026-12-05T17:23:02Z",
+      "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
+     },
+     {
+      "headline": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
+      "description": "\u2014 Aaron Wiggins scored all 18 of his points in the fourth quarter to lead the Atlanta Hawks to a 107-98 win over the Philadelphia 76ers in the quarterfinals of the NBA Cup on Friday night.",
+      "published": "2026-12-05T05:48:32Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401909450"
+     },
+     {
+      "headline": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
+      "description": "Philadelphia 76ers vs. Atlanta Hawks: Game Highlights",
+      "published": "2026-12-05T03:48:03Z",
+      "url": "https://www.espn.com/video/clip/_/id/50688783/game-highlights"
+     }
+    ],
+    "away": [
+     {
+      "headline": "Hawks and Celtics play Tuesday in NBA Cup semifinals",
+      "description": "Boston Celtics (15-8, third in the Eastern Conference) vs. Atlanta Hawks (14-8, fourth in the Eastern Conference)",
+      "published": "2026-12-07T07:04:33Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401937079"
+     },
+     {
+      "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+      "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "published": "2026-12-06T07:51:33Z",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+      "description": "Jayson Tatum, still early in his recovery from an Achilles tear, said his efficient 27-point performance in Boston's NBA Cup win over Detroit \"was a big step.\"",
+      "published": "2026-12-06T15:35:29Z",
+      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
+     },
+     {
+      "headline": "Boston Celtics vs. Detroit Pistons: Game Highlights",
+      "description": "Boston Celtics vs. Detroit Pistons: Game Highlights",
+      "published": "2026-12-06T03:28:39Z",
+      "url": "https://www.espn.com/video/clip/_/id/50699240/game-highlights"
+     },
+     {
+      "headline": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103",
+      "description": "\u2014 Jayson Tatum scored 27 points, Peyton Pritchard added 23 and the Boston Celtics beat the Detroit Pistons 117-103 on Saturday night in an NBA Cup quarterfinal.",
+      "published": "2026-12-06T03:22:33Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401909452"
+     },
+     {
+      "headline": "Pistons and Celtics meet Saturday in NBA Cup group stage",
+      "description": "Boston Celtics (14-8, fourth in the Eastern Conference) vs. Detroit Pistons (14-7, third in the Eastern Conference)",
+      "published": "2026-12-04T07:03:33Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401909452"
+     }
+    ]
+   }
+  },
+  {
+   "id": 401937080,
+   "date_utc": "2026-12-09T02:30Z",
+   "status": "STATUS_SCHEDULED",
+   "neutral": false,
+   "home": {
+    "id": 29,
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "short": "Grizzlies",
+    "color": "#5d76a9",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+    "off": 1.7,
+    "def": 1.7,
+    "net": 3.3,
+    "rest_days": 2,
+    "b2b": false
+   },
+   "away": {
+    "id": 24,
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "short": "Spurs",
+    "color": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "off": 4.2,
+    "def": 3.6,
+    "net": 7.8,
+    "rest_days": 3,
+    "b2b": false
+   },
+   "model": {
+    "home_pts": 109.8,
+    "away_pts": 113.5,
+    "margin": -3.8,
+    "total": 223.3,
+    "home_win_prob": 0.397,
+    "home_line": 3.8,
+    "base_margin": -3.8,
+    "base_total": 223.3,
+    "injury_home": 0.0,
+    "injury_away": 0.0,
+    "hca": 1.2
+   },
+   "market": null,
+   "edges": {},
+   "injuries": {
+    "home": [
+     {
+      "name": "Scotty Pippen Jr.",
+      "pos": "G",
+      "status": "Out",
+      "short": "Pippen (back) is out for Wednesday's game against the Clippers.",
+      "long": "Pippen hasn't been available for Memphis since Oct. 29 due to a lumbar disc herniation and remains without a clear timeline to return. He can be deemed week-to-week going forward, though his absence could extend into mid-December if the Grizzlies don't advance in the NBA Cup.",
+      "date": "2026-11-24T23:04Z",
+      "return_date": "2026-12-08",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 19.8,
+      "gs36": 12.5
+     },
+     {
+      "name": "Cameron Boozer",
+      "pos": "F",
+      "status": "Out",
+      "short": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+      "long": "The rookie standout has been diagnosed with a moderate-grade ankle sprain, and he'll be sidelined for at least the next month or so. It's a tough blow for an upstart Grizzlies team, which will now rely even more heavily on Ty Jerome's playmaking for the foreseeable future. Taylor Hendricks has a chance to nail down a consistent role off the bench as well.",
+      "date": "2026-11-23T23:07Z",
+      "return_date": "2026-12-21",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 30.2,
+      "gs36": 16.5
+     },
+     {
+      "name": "Jerami Grant",
+      "pos": "F",
+      "status": "Out",
+      "short": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
+      "long": "Grant suffered the injury during Thursday's 126-98 victory over Golden State. He will now be sidelined for at least two weeks, with the team expected to provide an update on his condition at that time. While Grant is on the shelf, Taylor Hendricks and Kris Murray are candidates for more minutes.",
+      "date": "2026-11-23T04:04Z",
+      "return_date": "2026-12-08",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 21.3,
+      "gs36": 13.5
+     },
+     {
+      "name": "GG Jackson",
+      "pos": "F",
+      "status": "Out",
+      "short": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
+      "long": "Jackson suffered a foot injury in Saturday's 129-110 win over the Nets. Head coach Tuomas Iisalo indicated after the game that the injury was \"relatively serious,\" though it is now confirmed he will miss extended time. While Jackson is out of commission, Taylor Hendricks and Jerami Grant should receive more playing time.",
+      "date": "2026-11-17T23:18Z",
+      "return_date": "2027-01-18",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 16.5,
+      "gs36": 13.3
+     },
+     {
+      "name": "Richie Saunders",
+      "pos": "G",
+      "status": "Out",
+      "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
+      "long": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team.",
+      "date": "2026-11-07T17:24Z",
+      "return_date": "2027-01-18",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": null,
+      "gs36": null
+     }
+    ],
+    "away": [
+     {
+      "name": "Tobias Harris",
+      "pos": "F",
+      "status": "Out",
+      "short": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
+      "long": "Harris is still working his way back from a left calf strain he suffered during training camp, though he appears to be nearing a return to game action. The veteran forward may face restrictions upon his return, though his presence would still leave fewer minutes for Harrison Barnes and Carter Bryant. Harris' next chance to play will come in Tuesday's NBA Cup game at Memphis.",
+      "date": "2026-12-06T18:52Z",
+      "return_date": "2026-12-08",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 32.1,
+      "gs36": 13.2
+     },
+     {
+      "name": "Jayden Quaintance",
+      "pos": "F",
+      "status": "Out",
+      "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+      "long": "Quaintance underwent right knee surgery in mid-July and remains without a clear timetable to return. He can be considered week-to-week until the Spurs offer an update on his progress.",
+      "date": "2026-12-03T23:20Z",
+      "return_date": "2026-12-13",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": null,
+      "gs36": null
+     }
+    ]
+   },
+   "news": {
+    "home": [
+     {
+      "headline": "Grizzlies and Spurs play Tuesday in NBA Cup semifinals",
+      "description": "San Antonio Spurs (19-5, first in the Western Conference) vs. Memphis Grizzlies (16-8, fifth in the Western Conference)",
+      "published": "2026-12-07T07:04:32Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401937080"
+     },
+     {
+      "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+      "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "published": "2026-12-06T07:51:33Z",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "headline": "Grizzlies move past Trail Blazers, to face Spurs in NBA Cup semifinals",
+      "description": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
+      "published": "2026-12-06T15:52:18Z",
+      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals"
+     },
+     {
+      "headline": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs",
+      "description": "\u2014 Cam Spencer made five 3-pointers and scored 24 points to help the Memphis Grizzlies beat the Portland Trail Blazers 102-88 on Saturday night in the NBA Cup quarterfinals.",
+      "published": "2026-12-06T05:31:33Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401909453"
+     },
+     {
+      "headline": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
+      "description": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
+      "published": "2026-12-06T05:32:56Z",
+      "url": "https://www.espn.com/video/clip/_/id/50700028/game-highlights"
+     },
+     {
+      "headline": "Trail Blazers host Grizzlies Saturday for NBA Cup group stage game",
+      "description": "Memphis Grizzlies (15-8, sixth in the Western Conference) vs. Portland Trail Blazers (15-7, fifth in the Western Conference)",
+      "published": "2026-12-04T07:03:32Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401909453"
+     }
+    ],
+    "away": [
+     {
+      "headline": "Grizzlies and Spurs play Tuesday in NBA Cup semifinals",
+      "description": "San Antonio Spurs (19-5, first in the Western Conference) vs. Memphis Grizzlies (16-8, fifth in the Western Conference)",
+      "published": "2026-12-07T07:04:32Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401937080"
+     },
+     {
+      "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+      "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "published": "2026-12-06T07:51:33Z",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     },
+     {
+      "headline": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "description": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+      "published": "2026-12-05T16:56:27Z",
+      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
+     },
+     {
+      "headline": "Wembanyama scores 40 to lead the Spurs to a 129-122 win over the Mavericks in NBA Cup quarterfinals",
+      "description": "\u2014 Victor Wembanyama had 40 points, six rebounds and two blocks and Dylan Harper had 31 points as the San Antonio Spurs beat the Dallas Mavericks 129-122 in an NBA Cup quarterfinals game Friday night.",
+      "published": "2026-12-05T07:16:36Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401909451"
+     },
+     {
+      "headline": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
+      "description": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
+      "published": "2026-12-05T05:44:46Z",
+      "url": "https://www.espn.com/video/clip/_/id/50690012/game-highlight"
      },
      {
       "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
