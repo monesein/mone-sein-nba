@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T14:18:37.001426+00:00",
+  "generated_at": "2026-12-07T20:24:50.335831+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "428",
-   "used": "72",
-   "fetched_at": "2026-12-07T14:18:37.192642+00:00"
+   "remaining": "425",
+   "used": "75",
+   "fetched_at": "2026-12-07T20:24:50.670587+00:00"
   },
   "params": {
-   "half_life_days": 90,
+   "half_life_days": 60,
    "ridge": 4,
-   "prior_season_weight": 0.7,
+   "prior_season_weight": 1.0,
    "injury_k": 0.5,
    "injury_repl": 12.0,
    "drift_half_life_days": 7,
-   "margin_sigma": 14.43,
-   "total_sigma": 18.88
+   "margin_sigma": 14.41,
+   "total_sigma": 18.85
   },
   "thresholds": {
    "spread": 3.0,
@@ -31,13 +31,13 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 110.8,
+   "mu": 110.7,
    "hca": 1.2,
-   "b2b_off": 0.2,
-   "b2b_def": 0.9,
+   "b2b_off": 0.3,
+   "b2b_def": 1.0,
    "rest_adv": 0.5,
-   "playoff": -3.6,
-   "drift": -1.9
+   "playoff": -3.2,
+   "drift": -1.5
   }
  },
  "winner": {
