@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T00:25:53.107329+00:00",
+  "generated_at": "2026-12-09T14:43:00.054310+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "407",
-   "used": "93",
-   "fetched_at": "2026-12-09T00:25:53.256771+00:00"
+   "remaining": "404",
+   "used": "96",
+   "fetched_at": "2026-12-09T14:43:00.279592+00:00"
   },
   "params": {
    "half_life_days": 60,
@@ -31,54 +31,182 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 110.9,
-   "hca": 1.2,
+   "mu": 110.7,
+   "hca": 1.1,
    "b2b_off": 0.3,
    "b2b_def": 1.0,
    "rest_adv": 0.5,
-   "playoff": -3.2,
-   "drift": -1.4
+   "playoff": -3.1,
+   "drift": -1.6
   }
  },
  "winner": {
-  "correct": 18,
-  "games": 29
+  "correct": 20,
+  "games": 31
  },
  "picks": {
   "spread": {
    "wins": 3,
-   "losses": 4,
+   "losses": 5,
    "pushes": 0
   },
   "total": {
    "wins": 3,
-   "losses": 4,
+   "losses": 5,
    "pushes": 0
   },
   "ml": {
    "wins": 4,
-   "losses": 8,
+   "losses": 10,
    "pushes": 0
   }
  },
  "all_leans": {
   "spread": {
    "wins": 12,
-   "losses": 17,
+   "losses": 19,
    "pushes": 0
   },
   "total": {
-   "wins": 13,
-   "losses": 16,
+   "wins": 14,
+   "losses": 17,
    "pushes": 0
   },
   "ml": {
    "wins": 9,
-   "losses": 20,
+   "losses": 22,
    "pushes": 0
   }
  },
  "recent": [
+  {
+   "date_utc": "2026-12-09T02:30Z",
+   "home": "MEM",
+   "away": "SA",
+   "model": {
+    "home_pts": 109.3,
+    "away_pts": 113.3,
+    "margin": -4.0,
+    "total": 222.6,
+    "home_win_prob": 0.39,
+    "home_line": 4.0,
+    "base_margin": -2.5,
+    "base_total": 223.0,
+    "injury_home": 1.58,
+    "injury_away": 0.07,
+    "hca": 1.2
+   },
+   "edges": {
+    "spread": {
+     "side": "MEM",
+     "side_is_home": true,
+     "line": 9.5,
+     "edge_pts": 5.5,
+     "prob": 0.648,
+     "price": 1.9,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": true
+    },
+    "total": {
+     "side": "Over",
+     "line": 216.5,
+     "edge_pts": 6.1,
+     "prob": 0.628,
+     "price": 1.89,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": true
+    },
+    "ml": {
+     "side": "MEM",
+     "side_is_home": true,
+     "prob": 0.39,
+     "market_prob": 0.226,
+     "edge": 0.164,
+     "price": 4.25,
+     "book": "Sportsbet",
+     "ev": 0.657,
+     "pick": true,
+     "strong": true
+    }
+   },
+   "market_source": "au",
+   "logged_at": "2026-12-09T00:25:53.107329+00:00",
+   "result": {
+    "home_score": 91.0,
+    "away_score": 109.0,
+    "winner_correct": true,
+    "spread": "loss",
+    "total": "loss",
+    "ml": "loss"
+   },
+   "event_id": "401937080"
+  },
+  {
+   "date_utc": "2026-12-09T00:00Z",
+   "home": "ATL",
+   "away": "BOS",
+   "model": {
+    "home_pts": 105.9,
+    "away_pts": 108.4,
+    "margin": -2.5,
+    "total": 214.3,
+    "home_win_prob": 0.43,
+    "home_line": 2.5,
+    "base_margin": -2.5,
+    "base_total": 214.3,
+    "injury_home": 0.0,
+    "injury_away": 0.0,
+    "hca": 1.2
+   },
+   "edges": {
+    "spread": {
+     "side": "ATL",
+     "side_is_home": true,
+     "line": 5.5,
+     "edge_pts": 3.0,
+     "prob": 0.582,
+     "price": 1.84,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "total": {
+     "side": "Under",
+     "line": 217.5,
+     "edge_pts": 3.2,
+     "prob": 0.567,
+     "price": 1.86,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "ATL",
+     "side_is_home": true,
+     "prob": 0.43,
+     "market_prob": 0.367,
+     "edge": 0.063,
+     "price": 2.62,
+     "book": "Sportsbet",
+     "ev": 0.127,
+     "pick": true,
+     "strong": false
+    }
+   },
+   "market_source": "au",
+   "logged_at": "2026-12-08T22:45:19.326410+00:00",
+   "result": {
+    "home_score": 97.0,
+    "away_score": 111.0,
+    "winner_correct": true,
+    "spread": "loss",
+    "total": "win",
+    "ml": "loss"
+   },
+   "event_id": "401937079"
+  },
   {
    "date_utc": "2026-12-08T01:00Z",
    "home": "CHI",
