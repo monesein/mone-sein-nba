@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T22:45:19.326410+00:00",
+  "generated_at": "2026-12-09T00:25:53.107329+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "410",
-   "used": "90",
-   "fetched_at": "2026-12-08T22:45:19.637251+00:00"
+   "remaining": "407",
+   "used": "93",
+   "fetched_at": "2026-12-09T00:25:53.256771+00:00"
   },
   "params": {
    "half_life_days": 60,
@@ -44,7 +44,7 @@
   {
    "id": 401937079,
    "date_utc": "2026-12-09T00:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 1,
@@ -91,52 +91,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-08T22:44:44Z",
-      "ml_home": 2.62,
-      "ml_away": 1.52,
-      "spread_home": 5.5,
-      "spread_home_price": 1.84,
-      "spread_away": -5.5,
-      "spread_away_price": 1.96,
-      "total": 217.5,
-      "over_price": 1.94,
-      "under_total": 217.5,
-      "under_price": 1.86
+      "updated": "2026-12-09T00:25:46Z",
+      "ml_home": 3.5,
+      "ml_away": 1.29,
+      "spread_home": 7.5,
+      "spread_home_price": 2.04,
+      "spread_away": -7.5,
+      "spread_away_price": 1.77,
+      "total": 219.5,
+      "over_price": 1.85,
+      "under_total": 219.5,
+      "under_price": 1.89
      }
     ],
-    "spread_home": 5.5,
-    "total": 217.5,
-    "ml_home_prob": 0.3671,
+    "spread_home": 7.5,
+    "total": 219.5,
+    "ml_home_prob": 0.2693,
     "best": {
      "ml_home": {
-      "price": 2.62,
+      "price": 3.5,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.52,
+      "price": 1.29,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.84,
+      "price": 2.04,
       "book": "Sportsbet",
-      "point": 5.5
+      "point": 7.5
      },
      "spread_away": {
-      "price": 1.96,
+      "price": 1.77,
       "book": "Sportsbet",
-      "point": -5.5
+      "point": -7.5
      },
      "over": {
-      "price": 1.94,
+      "price": 1.85,
       "book": "Sportsbet",
-      "point": 217.5
+      "point": 219.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.89,
       "book": "Sportsbet",
-      "point": 217.5
+      "point": 219.5
      }
     }
    },
@@ -144,35 +144,35 @@
     "spread": {
      "side": "ATL",
      "side_is_home": true,
-     "line": 5.5,
-     "edge_pts": 3.0,
-     "prob": 0.582,
-     "price": 1.84,
+     "line": 7.5,
+     "edge_pts": 5.0,
+     "prob": 0.635,
+     "price": 2.04,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "total": {
      "side": "Under",
-     "line": 217.5,
-     "edge_pts": 3.2,
-     "prob": 0.567,
-     "price": 1.86,
+     "line": 219.5,
+     "edge_pts": 5.2,
+     "prob": 0.609,
+     "price": 1.89,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "ml": {
      "side": "ATL",
      "side_is_home": true,
      "prob": 0.43,
-     "market_prob": 0.367,
-     "edge": 0.063,
-     "price": 2.62,
+     "market_prob": 0.269,
+     "edge": 0.161,
+     "price": 3.5,
      "book": "Sportsbet",
-     "ev": 0.127,
+     "ev": 0.506,
      "pick": true,
-     "strong": false
+     "strong": true
     }
    },
    "injuries": {
@@ -263,6 +263,12 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
+      "description": "The NBA Cup semifinals are here. Follow along for live updates, highlights and results from the doubleheader.",
+      "published": "2026-12-08T23:07:30Z",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
+     },
+     {
       "headline": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
       "description": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
       "published": "2026-12-08T20:45:39Z",
@@ -291,15 +297,15 @@
       "description": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals.",
       "published": "2026-12-05T17:23:02Z",
       "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
-     },
-     {
-      "headline": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-      "description": "\u2014 Aaron Wiggins scored all 18 of his points in the fourth quarter to lead the Atlanta Hawks to a 107-98 win over the Philadelphia 76ers in the quarterfinals of the NBA Cup on Friday night.",
-      "published": "2026-12-05T05:48:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401909450"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
+      "description": "The NBA Cup semifinals are here. Follow along for live updates, highlights and results from the doubleheader.",
+      "published": "2026-12-09T00:11:55Z",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
+     },
      {
       "headline": "Hawks and Celtics play Tuesday in NBA Cup semifinals",
       "description": "Boston Celtics (15-8, third in the Eastern Conference) vs. Atlanta Hawks (14-8, fourth in the Eastern Conference)",
@@ -329,12 +335,6 @@
       "description": "\u2014 Jayson Tatum scored 27 points, Peyton Pritchard added 23 and the Boston Celtics beat the Detroit Pistons 117-103 on Saturday night in an NBA Cup quarterfinal.",
       "published": "2026-12-06T03:22:33Z",
       "url": "http://www.espn.com/nba/recap?gameId=401909452"
-     },
-     {
-      "headline": "Pistons and Celtics meet Saturday in NBA Cup group stage",
-      "description": "Boston Celtics (14-8, fourth in the Eastern Conference) vs. Detroit Pistons (14-7, third in the Eastern Conference)",
-      "published": "2026-12-04T07:03:33Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401909452"
      }
     ]
    }
@@ -389,30 +389,30 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-08T22:44:44Z",
-      "ml_home": 4.15,
-      "ml_away": 1.25,
+      "updated": "2026-12-09T00:25:46Z",
+      "ml_home": 4.25,
+      "ml_away": 1.24,
       "spread_home": 9.5,
       "spread_home_price": 1.9,
       "spread_away": -9.5,
       "spread_away_price": 1.9,
-      "total": 217.5,
-      "over_price": 1.94,
-      "under_total": 217.5,
-      "under_price": 1.86
+      "total": 216.5,
+      "over_price": 1.89,
+      "under_total": 216.5,
+      "under_price": 1.91
      }
     ],
     "spread_home": 9.5,
-    "total": 217.5,
-    "ml_home_prob": 0.2315,
+    "total": 216.5,
+    "ml_home_prob": 0.2259,
     "best": {
      "ml_home": {
-      "price": 4.15,
+      "price": 4.25,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.25,
+      "price": 1.24,
       "book": "Sportsbet",
       "point": null
      },
@@ -427,14 +427,14 @@
       "point": -9.5
      },
      "over": {
-      "price": 1.94,
+      "price": 1.89,
       "book": "Sportsbet",
-      "point": 217.5
+      "point": 216.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.91,
       "book": "Sportsbet",
-      "point": 217.5
+      "point": 216.5
      }
     }
    },
@@ -452,23 +452,23 @@
     },
     "total": {
      "side": "Over",
-     "line": 217.5,
-     "edge_pts": 5.1,
-     "prob": 0.607,
-     "price": 1.94,
+     "line": 216.5,
+     "edge_pts": 6.1,
+     "prob": 0.628,
+     "price": 1.89,
      "book": "Sportsbet",
      "pick": true,
-     "strong": false
+     "strong": true
     },
     "ml": {
      "side": "MEM",
      "side_is_home": true,
      "prob": 0.39,
-     "market_prob": 0.232,
-     "edge": 0.158,
-     "price": 4.15,
+     "market_prob": 0.226,
+     "edge": 0.164,
+     "price": 4.25,
      "book": "Sportsbet",
-     "ev": 0.618,
+     "ev": 0.657,
      "pick": true,
      "strong": true
     }
@@ -642,6 +642,12 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
+      "description": "The NBA Cup semifinals are here. Follow along for live updates, highlights and results from the doubleheader.",
+      "published": "2026-12-08T23:07:30Z",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
+     },
+     {
       "headline": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
       "description": "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.",
       "published": "2026-12-08T18:43:13Z",
@@ -670,15 +676,15 @@
       "description": "\u2014 Cam Spencer made five 3-pointers and scored 24 points to help the Memphis Grizzlies beat the Portland Trail Blazers 102-88 on Saturday night in the NBA Cup quarterfinals.",
       "published": "2026-12-06T05:31:33Z",
       "url": "http://www.espn.com/nba/recap?gameId=401909453"
-     },
-     {
-      "headline": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
-      "description": "Memphis Grizzlies vs. Portland Trail Blazers: Game Highlights",
-      "published": "2026-12-06T05:32:56Z",
-      "url": "https://www.espn.com/video/clip/_/id/50700028/game-highlights"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
+      "description": "The NBA Cup semifinals are here. Follow along for live updates, highlights and results from the doubleheader.",
+      "published": "2026-12-08T23:07:30Z",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
+     },
      {
       "headline": "Grizzlies and Spurs play Tuesday in NBA Cup semifinals",
       "description": "San Antonio Spurs (19-5, first in the Western Conference) vs. Memphis Grizzlies (16-8, fifth in the Western Conference)",
@@ -708,12 +714,6 @@
       "description": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
       "published": "2026-12-05T05:44:46Z",
       "url": "https://www.espn.com/video/clip/_/id/50690012/game-highlight"
-     },
-     {
-      "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-      "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-      "published": "2026-12-03T21:08:00Z",
-      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
      }
     ]
    }
