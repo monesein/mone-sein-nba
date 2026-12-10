@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T00:34:35.025118+00:00",
+  "generated_at": "2026-12-10T14:47:48.034405+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "395",
-   "used": "105",
-   "fetched_at": "2026-12-10T00:34:35.410276+00:00"
+   "remaining": "392",
+   "used": "108",
+   "fetched_at": "2026-12-10T14:47:48.381054+00:00"
   },
   "params": {
    "half_life_days": 60,
@@ -74,9 +74,9 @@
    },
    "model": {
     "home_pts": 99.3,
-    "away_pts": 106.6,
+    "away_pts": 106.5,
     "margin": -7.3,
-    "total": 205.9,
+    "total": 205.8,
     "home_win_prob": 0.307,
     "home_line": 7.3,
     "base_margin": -7.6,
@@ -91,30 +91,30 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_home": 2.63,
-      "ml_away": 1.51,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_home": 2.61,
+      "ml_away": 1.52,
       "spread_home": 4.5,
       "spread_home_price": 1.9,
       "spread_away": -4.5,
       "spread_away_price": 1.9,
-      "total": 206.5,
+      "total": 208.5,
       "over_price": 1.9,
-      "under_total": 206.5,
+      "under_total": 208.5,
       "under_price": 1.9
      }
     ],
     "spread_home": 4.5,
-    "total": 206.5,
-    "ml_home_prob": 0.3647,
+    "total": 208.5,
+    "ml_home_prob": 0.368,
     "best": {
      "ml_home": {
-      "price": 2.63,
+      "price": 2.61,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.51,
+      "price": 1.52,
       "book": "Sportsbet",
       "point": null
      },
@@ -131,12 +131,12 @@
      "over": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 206.5
+      "point": 208.5
      },
      "under": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 206.5
+      "point": 208.5
      }
     }
    },
@@ -154,9 +154,9 @@
     },
     "total": {
      "side": "Under",
-     "line": 206.5,
-     "edge_pts": 0.6,
-     "prob": 0.514,
+     "line": 208.5,
+     "edge_pts": 2.7,
+     "prob": 0.557,
      "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
@@ -166,11 +166,11 @@
      "side": "NY",
      "side_is_home": false,
      "prob": 0.693,
-     "market_prob": 0.635,
-     "edge": 0.058,
-     "price": 1.51,
+     "market_prob": 0.632,
+     "edge": 0.061,
+     "price": 1.52,
      "book": "Sportsbet",
-     "ev": 0.047,
+     "ev": 0.053,
      "pick": true,
      "strong": false
     }
@@ -286,6 +286,12 @@
     ],
     "away": [
      {
+      "headline": "What Karl-Anthony Towns' past can tell us about his Knicks future",
+      "description": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out.",
+      "published": "2026-12-10T11:41:30Z",
+      "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset"
+     },
+     {
       "headline": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
       "description": "After a season that included an NBA title, the NBA Cup and spreading his influence as the \"King of New York,\" Knicks guard Jalen Brunson was named Time magazine's \"Athlete of the Year\" on Wednesday.",
       "published": "2026-12-09T21:15:20Z",
@@ -314,12 +320,6 @@
       "description": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
       "published": "2026-12-08T00:31:32Z",
       "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
-     },
-     {
-      "headline": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
-      "description": "The Wizards won for the first time under interim head coach Adam Caporn, handing the defending champion Knicks their fifth straight loss.",
-      "published": "2026-12-07T14:00:21Z",
-      "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
      }
     ]
    }
@@ -336,7 +336,7 @@
     "short": "76ers",
     "color": "#1d428a",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-    "off": 0.9,
+    "off": 0.8,
     "def": 1.1,
     "net": 2.0,
     "rest_days": 3,
@@ -356,14 +356,14 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 107.8,
+    "home_pts": 107.7,
     "away_pts": 106.9,
     "margin": 0.9,
-    "total": 214.7,
+    "total": 214.6,
     "home_win_prob": 0.524,
     "home_line": -0.9,
     "base_margin": -1.0,
-    "base_total": 215.8,
+    "base_total": 215.7,
     "injury_home": 1.84,
     "injury_away": 3.75,
     "hca": 1.1
@@ -374,50 +374,50 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_away": 2.56,
-      "ml_home": 1.54,
-      "spread_away": 5.5,
-      "spread_away_price": 1.84,
-      "spread_home": -5.5,
-      "spread_home_price": 1.96,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 2.61,
+      "ml_home": 1.52,
+      "spread_away": 4.5,
+      "spread_away_price": 1.95,
+      "spread_home": -4.5,
+      "spread_home_price": 1.85,
       "total": 214.5,
-      "over_price": 1.89,
+      "over_price": 1.9,
       "under_total": 214.5,
-      "under_price": 1.91
+      "under_price": 1.9
      }
     ],
-    "spread_home": -5.5,
+    "spread_home": -4.5,
     "total": 214.5,
-    "ml_home_prob": 0.6244,
+    "ml_home_prob": 0.632,
     "best": {
      "ml_home": {
-      "price": 1.54,
+      "price": 1.52,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.56,
+      "price": 2.61,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.96,
+      "price": 1.85,
       "book": "Sportsbet",
-      "point": -5.5
+      "point": -4.5
      },
      "spread_away": {
-      "price": 1.84,
+      "price": 1.95,
       "book": "Sportsbet",
-      "point": 5.5
+      "point": 4.5
      },
      "over": {
-      "price": 1.89,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 214.5
      },
      "under": {
-      "price": 1.91,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 214.5
      }
@@ -427,20 +427,20 @@
     "spread": {
      "side": "DET",
      "side_is_home": false,
-     "line": 5.5,
-     "edge_pts": 4.6,
-     "prob": 0.626,
-     "price": 1.84,
+     "line": 4.5,
+     "edge_pts": 3.6,
+     "prob": 0.599,
+     "price": 1.95,
      "book": "Sportsbet",
      "pick": true,
-     "strong": true
+     "strong": false
     },
     "total": {
      "side": "Over",
      "line": 214.5,
-     "edge_pts": 0.2,
-     "prob": 0.504,
-     "price": 1.89,
+     "edge_pts": 0.1,
+     "prob": 0.502,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -449,11 +449,11 @@
      "side": "DET",
      "side_is_home": false,
      "prob": 0.476,
-     "market_prob": 0.376,
-     "edge": 0.1,
-     "price": 2.56,
+     "market_prob": 0.368,
+     "edge": 0.108,
+     "price": 2.61,
      "book": "Sportsbet",
-     "ev": 0.218,
+     "ev": 0.242,
      "pick": true,
      "strong": true
     }
@@ -483,7 +483,7 @@
       "short": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
       "long": "Wade is set to miss his sixth consecutive game due to left hamstring injury management and an illness. Jabari Walker and Justin Edwards should continue seeing additional minutes off the bench. Wade's next chance to suit up will come Saturday against Orlando.",
       "date": "2026-12-09T22:22Z",
-      "return_date": "2026-12-10",
+      "return_date": "2026-12-12",
       "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
@@ -719,14 +719,14 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 112.3,
+    "home_pts": 112.2,
     "away_pts": 115.0,
     "margin": -2.7,
-    "total": 227.3,
+    "total": 227.2,
     "home_win_prob": 0.425,
     "home_line": 2.7,
     "base_margin": -3.2,
-    "base_total": 227.4,
+    "base_total": 227.3,
     "injury_home": 0.0,
     "injury_away": 0.51,
     "hca": 1.1
@@ -737,52 +737,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_away": 1.52,
-      "ml_home": 2.62,
-      "spread_away": -5.5,
-      "spread_away_price": 1.95,
-      "spread_home": 5.5,
-      "spread_home_price": 1.85,
-      "total": 232.5,
-      "over_price": 1.91,
-      "under_total": 232.5,
-      "under_price": 1.89
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 1.56,
+      "ml_home": 2.5,
+      "spread_away": -4.5,
+      "spread_away_price": 1.88,
+      "spread_home": 4.5,
+      "spread_home_price": 1.92,
+      "total": 233.5,
+      "over_price": 1.94,
+      "under_total": 233.5,
+      "under_price": 1.86
      }
     ],
-    "spread_home": 5.5,
-    "total": 232.5,
-    "ml_home_prob": 0.3671,
+    "spread_home": 4.5,
+    "total": 233.5,
+    "ml_home_prob": 0.3842,
     "best": {
      "ml_home": {
-      "price": 2.62,
+      "price": 2.5,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.52,
+      "price": 1.56,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.85,
+      "price": 1.92,
       "book": "Sportsbet",
-      "point": 5.5
+      "point": 4.5
      },
      "spread_away": {
-      "price": 1.95,
+      "price": 1.88,
       "book": "Sportsbet",
-      "point": -5.5
+      "point": -4.5
      },
      "over": {
-      "price": 1.91,
+      "price": 1.94,
       "book": "Sportsbet",
-      "point": 232.5
+      "point": 233.5
      },
      "under": {
-      "price": 1.89,
+      "price": 1.86,
       "book": "Sportsbet",
-      "point": 232.5
+      "point": 233.5
      }
     }
    },
@@ -790,34 +790,34 @@
     "spread": {
      "side": "WSH",
      "side_is_home": true,
-     "line": 5.5,
-     "edge_pts": 2.8,
-     "prob": 0.576,
-     "price": 1.85,
+     "line": 4.5,
+     "edge_pts": 1.8,
+     "prob": 0.549,
+     "price": 1.92,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 232.5,
-     "edge_pts": 5.2,
-     "prob": 0.609,
-     "price": 1.89,
+     "line": 233.5,
+     "edge_pts": 6.3,
+     "prob": 0.631,
+     "price": 1.86,
      "book": "Sportsbet",
      "pick": true,
-     "strong": false
+     "strong": true
     },
     "ml": {
      "side": "WSH",
      "side_is_home": true,
      "prob": 0.425,
-     "market_prob": 0.367,
-     "edge": 0.058,
-     "price": 2.62,
+     "market_prob": 0.384,
+     "edge": 0.041,
+     "price": 2.5,
      "book": "Sportsbet",
-     "ev": 0.113,
-     "pick": true,
+     "ev": 0.062,
+     "pick": false,
      "strong": false
     }
    },
@@ -1053,11 +1053,11 @@
     "home_pts": 115.3,
     "away_pts": 110.3,
     "margin": 5.0,
-    "total": 225.6,
+    "total": 225.5,
     "home_win_prob": 0.635,
     "home_line": -5.0,
     "base_margin": 4.7,
-    "base_total": 225.7,
+    "base_total": 225.6,
     "injury_home": 0.0,
     "injury_away": 0.22,
     "hca": 1.1
@@ -1068,22 +1068,22 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_away": 3.6,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 3.55,
       "ml_home": 1.31,
       "spread_away": 8.5,
-      "spread_away_price": 1.86,
+      "spread_away_price": 1.84,
       "spread_home": -8.5,
-      "spread_home_price": 1.94,
-      "total": 222.5,
-      "over_price": 1.95,
-      "under_total": 222.5,
-      "under_price": 1.86
+      "spread_home_price": 1.96,
+      "total": 220.5,
+      "over_price": 1.9,
+      "under_total": 220.5,
+      "under_price": 1.9
      }
     ],
     "spread_home": -8.5,
-    "total": 222.5,
-    "ml_home_prob": 0.7332,
+    "total": 220.5,
+    "ml_home_prob": 0.7305,
     "best": {
      "ml_home": {
       "price": 1.31,
@@ -1091,29 +1091,29 @@
       "point": null
      },
      "ml_away": {
-      "price": 3.6,
+      "price": 3.55,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 1.96,
       "book": "Sportsbet",
       "point": -8.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.84,
       "book": "Sportsbet",
       "point": 8.5
      },
      "over": {
-      "price": 1.95,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 222.5
+      "point": 220.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 222.5
+      "point": 220.5
      }
     }
    },
@@ -1124,30 +1124,30 @@
      "line": 8.5,
      "edge_pts": 3.5,
      "prob": 0.597,
-     "price": 1.86,
+     "price": 1.84,
      "book": "Sportsbet",
      "pick": true,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 222.5,
-     "edge_pts": 3.1,
-     "prob": 0.566,
-     "price": 1.95,
+     "line": 220.5,
+     "edge_pts": 5.0,
+     "prob": 0.606,
+     "price": 1.9,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "ml": {
      "side": "CHI",
      "side_is_home": false,
      "prob": 0.365,
-     "market_prob": 0.267,
-     "edge": 0.098,
-     "price": 3.6,
+     "market_prob": 0.269,
+     "edge": 0.096,
+     "price": 3.55,
      "book": "Sportsbet",
-     "ev": 0.314,
+     "ev": 0.297,
      "pick": true,
      "strong": true
     }
@@ -1360,19 +1360,19 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
     "off": 2.5,
     "def": -3.4,
-    "net": -0.9,
+    "net": -0.8,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 118.6,
+    "home_pts": 118.5,
     "away_pts": 119.2,
     "margin": -0.6,
-    "total": 237.8,
+    "total": 237.7,
     "home_win_prob": 0.482,
     "home_line": 0.6,
     "base_margin": 1.2,
-    "base_total": 238.2,
+    "base_total": 238.1,
     "injury_home": 2.01,
     "injury_away": 0.16,
     "hca": 1.1
@@ -1383,52 +1383,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_away": 1.99,
-      "ml_home": 1.86,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 2.02,
+      "ml_home": 1.83,
       "spread_away": 1.5,
-      "spread_away_price": 1.86,
+      "spread_away_price": 1.9,
       "spread_home": -1.5,
-      "spread_home_price": 1.94,
-      "total": 237.5,
-      "over_price": 1.95,
-      "under_total": 237.5,
-      "under_price": 1.86
+      "spread_home_price": 1.9,
+      "total": 236.5,
+      "over_price": 1.9,
+      "under_total": 236.5,
+      "under_price": 1.9
      }
     ],
     "spread_home": -1.5,
-    "total": 237.5,
-    "ml_home_prob": 0.5169,
+    "total": 236.5,
+    "ml_home_prob": 0.5247,
     "best": {
      "ml_home": {
-      "price": 1.86,
+      "price": 1.83,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.99,
+      "price": 2.02,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": -1.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 1.5
      },
      "over": {
-      "price": 1.95,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 237.5
+      "point": 236.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 237.5
+      "point": 236.5
      }
     }
    },
@@ -1439,17 +1439,17 @@
      "line": 1.5,
      "edge_pts": 2.1,
      "prob": 0.559,
-     "price": 1.86,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 237.5,
-     "edge_pts": 0.3,
-     "prob": 0.506,
-     "price": 1.95,
+     "line": 236.5,
+     "edge_pts": 1.2,
+     "prob": 0.525,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -1458,11 +1458,11 @@
      "side": "CLE",
      "side_is_home": false,
      "prob": 0.518,
-     "market_prob": 0.483,
-     "edge": 0.035,
-     "price": 1.99,
+     "market_prob": 0.475,
+     "edge": 0.043,
+     "price": 2.02,
      "book": "Sportsbet",
-     "ev": 0.031,
+     "ev": 0.046,
      "pick": false,
      "strong": false
     }
@@ -1588,6 +1588,12 @@
    "news": {
     "home": [
      {
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "published": "2026-12-09T21:47:55Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
+     },
+     {
       "headline": "NBA Power Rankings: Where all 30 teams rank this week",
       "description": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams.",
       "published": "2026-12-09T12:07:27Z",
@@ -1616,15 +1622,15 @@
       "description": "The Heat ruled out Giannis Antetokounmpo for Monday's 138-110 loss to the Pacers because of left toe soreness, then lost Klay Thompson during the game because of a rolled left ankle.",
       "published": "2026-12-08T03:12:11Z",
       "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
-     },
-     {
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "published": "2026-12-07T19:00:25Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
      }
     ],
     "away": [
+     {
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "published": "2026-12-09T21:47:55Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
+     },
      {
       "headline": "NBA Power Rankings: Where all 30 teams rank this week",
       "description": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams.",
@@ -1636,12 +1642,6 @@
       "description": "Cleveland Cavaliers (10-13, eighth in the Eastern Conference) vs. Miami Heat (14-8, third in the Eastern Conference)",
       "published": "2026-12-09T07:04:36Z",
       "url": "http://www.espn.com/nba/preview?gameId=401937111"
-     },
-     {
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "published": "2026-12-07T19:00:25Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
      },
      {
       "headline": "Franz Wagner scores 21 points in 4th quarter, Magic pull away for 118-105 win over Cavaliers",
@@ -1676,7 +1676,7 @@
     "short": "Nets",
     "color": "#000000",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-    "off": -2.0,
+    "off": -1.9,
     "def": -3.5,
     "net": -5.4,
     "rest_days": 2,
@@ -1696,14 +1696,14 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 115.7,
-    "away_pts": 116.1,
+    "home_pts": 115.6,
+    "away_pts": 116.0,
     "margin": -0.4,
-    "total": 231.8,
+    "total": 231.7,
     "home_win_prob": 0.488,
     "home_line": 0.4,
     "base_margin": 0.8,
-    "base_total": 232.0,
+    "base_total": 231.9,
     "injury_home": 1.24,
     "injury_away": 0.0,
     "hca": 1.1
@@ -1714,9 +1714,9 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_home": 1.88,
-      "ml_away": 1.96,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_home": 1.89,
+      "ml_away": 1.95,
       "spread_home": -1.5,
       "spread_home_price": 1.95,
       "spread_away": 1.5,
@@ -1729,15 +1729,15 @@
     ],
     "spread_home": -1.5,
     "total": 230.5,
-    "ml_home_prob": 0.5104,
+    "ml_home_prob": 0.5078,
     "best": {
      "ml_home": {
-      "price": 1.88,
+      "price": 1.89,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.96,
+      "price": 1.95,
       "book": "Sportsbet",
       "point": null
      },
@@ -1778,8 +1778,8 @@
     "total": {
      "side": "Over",
      "line": 230.5,
-     "edge_pts": 1.3,
-     "prob": 0.527,
+     "edge_pts": 1.2,
+     "prob": 0.524,
      "price": 1.87,
      "book": "Sportsbet",
      "pick": false,
@@ -1789,11 +1789,11 @@
      "side": "NO",
      "side_is_home": false,
      "prob": 0.512,
-     "market_prob": 0.49,
-     "edge": 0.022,
-     "price": 1.96,
+     "market_prob": 0.492,
+     "edge": 0.02,
+     "price": 1.95,
      "book": "Sportsbet",
-     "ev": 0.003,
+     "ev": -0.002,
      "pick": false,
      "strong": false
     }
@@ -1988,21 +1988,21 @@
     "short": "Trail Blazers",
     "color": "#e03a3e",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-    "off": 1.8,
+    "off": 1.7,
     "def": 3.1,
     "net": 4.8,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 109.6,
+    "home_pts": 109.5,
     "away_pts": 111.9,
-    "margin": -2.4,
-    "total": 221.5,
+    "margin": -2.3,
+    "total": 221.4,
     "home_win_prob": 0.435,
-    "home_line": 2.4,
+    "home_line": 2.3,
     "base_margin": -4.5,
-    "base_total": 221.9,
+    "base_total": 221.8,
     "injury_home": 0.02,
     "injury_away": 2.19,
     "hca": 1.1
@@ -2013,22 +2013,22 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
+      "updated": "2026-12-10T14:46:50Z",
       "ml_home": 1.86,
-      "ml_away": 1.98,
+      "ml_away": 1.99,
       "spread_home": -1.5,
       "spread_home_price": 1.92,
       "spread_away": 1.5,
       "spread_away_price": 1.88,
-      "total": 225.5,
-      "over_price": 1.95,
-      "under_total": 225.5,
-      "under_price": 1.86
+      "total": 226.5,
+      "over_price": 1.9,
+      "under_total": 226.5,
+      "under_price": 1.9
      }
     ],
     "spread_home": -1.5,
-    "total": 225.5,
-    "ml_home_prob": 0.5156,
+    "total": 226.5,
+    "ml_home_prob": 0.5169,
     "best": {
      "ml_home": {
       "price": 1.86,
@@ -2036,7 +2036,7 @@
       "point": null
      },
      "ml_away": {
-      "price": 1.98,
+      "price": 1.99,
       "book": "Sportsbet",
       "point": null
      },
@@ -2051,14 +2051,14 @@
       "point": 1.5
      },
      "over": {
-      "price": 1.95,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 225.5
+      "point": 226.5
      },
      "under": {
-      "price": 1.86,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 225.5
+      "point": 226.5
      }
     }
    },
@@ -2067,7 +2067,7 @@
      "side": "POR",
      "side_is_home": false,
      "line": 1.5,
-     "edge_pts": 3.9,
+     "edge_pts": 3.8,
      "prob": 0.605,
      "price": 1.88,
      "book": "Sportsbet",
@@ -2076,10 +2076,10 @@
     },
     "total": {
      "side": "Under",
-     "line": 225.5,
-     "edge_pts": 4.0,
-     "prob": 0.585,
-     "price": 1.86,
+     "line": 226.5,
+     "edge_pts": 5.1,
+     "prob": 0.607,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": true,
      "strong": false
@@ -2088,11 +2088,11 @@
      "side": "POR",
      "side_is_home": false,
      "prob": 0.565,
-     "market_prob": 0.484,
-     "edge": 0.08,
-     "price": 1.98,
+     "market_prob": 0.483,
+     "edge": 0.082,
+     "price": 1.99,
      "book": "Sportsbet",
-     "ev": 0.118,
+     "ev": 0.124,
      "pick": true,
      "strong": true
     }
@@ -2266,9 +2266,15 @@
    "news": {
     "home": [
      {
+      "headline": "Wemby headlines Big Perk's top players under 25",
+      "description": "Wemby headlines Big Perk's top players under 25",
+      "published": "2026-12-09T21:06:19Z",
+      "url": "https://www.espn.com/video/clip/_/id/50734414/wemby-headlines-big-perk-top-players-25"
+     },
+     {
       "headline": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
       "description": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
-      "published": "2026-12-09T17:58:05Z",
+      "published": "2026-12-09T21:24:21Z",
       "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25"
      },
      {
@@ -2294,12 +2300,6 @@
       "description": "\u2014 Victor Wembanyama had 40 points, six rebounds and two blocks and Dylan Harper had 31 points as the San Antonio Spurs beat the Dallas Mavericks 129-122 in an NBA Cup quarterfinals game Friday night.",
       "published": "2026-12-05T07:16:36Z",
       "url": "http://www.espn.com/nba/recap?gameId=401909451"
-     },
-     {
-      "headline": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
-      "description": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
-      "published": "2026-12-05T05:44:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/50690012/game-highlight"
      }
     ],
     "away": [
@@ -2375,13 +2375,13 @@
    },
    "model": {
     "home_pts": 109.7,
-    "away_pts": 116.7,
+    "away_pts": 116.6,
     "margin": -7.0,
-    "total": 226.4,
+    "total": 226.3,
     "home_win_prob": 0.314,
     "home_line": 7.0,
     "base_margin": -7.0,
-    "base_total": 226.4,
+    "base_total": 226.3,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.1
@@ -2392,30 +2392,30 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_home": 3.16,
-      "ml_away": 1.38,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_home": 3.14,
+      "ml_away": 1.39,
       "spread_home": 6.5,
       "spread_home_price": 1.94,
       "spread_away": -6.5,
       "spread_away_price": 1.86,
-      "total": 225.5,
+      "total": 226.5,
       "over_price": 1.9,
-      "under_total": 225.5,
+      "under_total": 226.5,
       "under_price": 1.9
      }
     ],
     "spread_home": 6.5,
-    "total": 225.5,
-    "ml_home_prob": 0.304,
+    "total": 226.5,
+    "ml_home_prob": 0.3068,
     "best": {
      "ml_home": {
-      "price": 3.16,
+      "price": 3.14,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.38,
+      "price": 1.39,
       "book": "Sportsbet",
       "point": null
      },
@@ -2432,12 +2432,12 @@
      "over": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 225.5
+      "point": 226.5
      },
      "under": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 225.5
+      "point": 226.5
      }
     }
    },
@@ -2454,10 +2454,10 @@
      "strong": false
     },
     "total": {
-     "side": "Over",
-     "line": 225.5,
-     "edge_pts": 0.9,
-     "prob": 0.519,
+     "side": "Under",
+     "line": 226.5,
+     "edge_pts": 0.2,
+     "prob": 0.504,
      "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
@@ -2467,11 +2467,11 @@
      "side": "MIL",
      "side_is_home": true,
      "prob": 0.314,
-     "market_prob": 0.304,
-     "edge": 0.01,
-     "price": 3.16,
+     "market_prob": 0.307,
+     "edge": 0.007,
+     "price": 3.14,
      "book": "Sportsbet",
-     "ev": -0.008,
+     "ev": -0.013,
      "pick": false,
      "strong": false
     }
@@ -2551,7 +2551,7 @@
      {
       "headline": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
       "description": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
-      "published": "2026-12-09T22:47:50Z",
+      "published": "2026-12-10T12:27:21Z",
       "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers"
      },
      {
@@ -2601,7 +2601,7 @@
      {
       "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
       "description": "Kawhi Leonard was assigned to the Raptors' G League affiliate on Wednesday and there's optimism he could return to the court in the coming weeks.",
-      "published": "2026-12-09T22:06:37Z",
+      "published": "2026-12-09T22:25:51Z",
       "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step"
      },
      {
@@ -2657,14 +2657,14 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 108.9,
-    "away_pts": 111.8,
+    "home_pts": 108.8,
+    "away_pts": 111.7,
     "margin": -2.9,
-    "total": 220.7,
+    "total": 220.6,
     "home_win_prob": 0.42,
     "home_line": 2.9,
     "base_margin": -2.9,
-    "base_total": 220.7,
+    "base_total": 220.6,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.1
@@ -2675,9 +2675,9 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_away": 1.66,
-      "ml_home": 2.28,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 1.65,
+      "ml_home": 2.3,
       "spread_away": -2.5,
       "spread_away_price": 1.85,
       "spread_home": 2.5,
@@ -2690,15 +2690,15 @@
     ],
     "spread_home": 2.5,
     "total": 221.5,
-    "ml_home_prob": 0.4213,
+    "ml_home_prob": 0.4177,
     "best": {
      "ml_home": {
-      "price": 2.28,
+      "price": 2.3,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.66,
+      "price": 1.65,
       "book": "Sportsbet",
       "point": null
      },
@@ -2739,22 +2739,22 @@
     "total": {
      "side": "Under",
      "line": 221.5,
-     "edge_pts": 0.8,
-     "prob": 0.518,
+     "edge_pts": 0.9,
+     "prob": 0.52,
      "price": 1.86,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "ml": {
-     "side": "OKC",
-     "side_is_home": false,
-     "prob": 0.58,
-     "market_prob": 0.579,
-     "edge": 0.001,
-     "price": 1.66,
+     "side": "PHX",
+     "side_is_home": true,
+     "prob": 0.42,
+     "market_prob": 0.418,
+     "edge": 0.003,
+     "price": 2.3,
      "book": "Sportsbet",
-     "ev": -0.037,
+     "ev": -0.034,
      "pick": false,
      "strong": false
     }
@@ -2972,53 +2972,141 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 114.3,
-    "away_pts": 109.6,
-    "margin": 4.6,
-    "total": 223.9,
-    "home_win_prob": 0.626,
-    "home_line": -4.6,
+    "home_pts": 112.7,
+    "away_pts": 110.6,
+    "margin": 2.2,
+    "total": 223.3,
+    "home_win_prob": 0.559,
+    "home_line": -2.2,
     "base_margin": 6.8,
     "base_total": 224.3,
-    "injury_home": 2.16,
+    "injury_home": 4.61,
     "injury_away": 0.0,
     "hca": 1.1
    },
-   "market": null,
-   "edges": {},
+   "market": {
+    "source": "au",
+    "books": [
+     {
+      "key": "sportsbet",
+      "title": "Sportsbet",
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_home": 1.44,
+      "ml_away": 2.91,
+      "spread_home": -6.5,
+      "spread_home_price": 1.9,
+      "spread_away": 6.5,
+      "spread_away_price": 1.9,
+      "total": 222.5,
+      "over_price": 1.87,
+      "under_total": 222.5,
+      "under_price": 1.93
+     }
+    ],
+    "spread_home": -6.5,
+    "total": 222.5,
+    "ml_home_prob": 0.669,
+    "best": {
+     "ml_home": {
+      "price": 1.44,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "ml_away": {
+      "price": 2.91,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "spread_home": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": -6.5
+     },
+     "spread_away": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 6.5
+     },
+     "over": {
+      "price": 1.87,
+      "book": "Sportsbet",
+      "point": 222.5
+     },
+     "under": {
+      "price": 1.93,
+      "book": "Sportsbet",
+      "point": 222.5
+     }
+    }
+   },
+   "edges": {
+    "spread": {
+     "side": "UTAH",
+     "side_is_home": false,
+     "line": 6.5,
+     "edge_pts": 4.3,
+     "prob": 0.618,
+     "price": 1.9,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": false
+    },
+    "total": {
+     "side": "Over",
+     "line": 222.5,
+     "edge_pts": 0.8,
+     "prob": 0.518,
+     "price": 1.87,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "UTAH",
+     "side_is_home": false,
+     "prob": 0.441,
+     "market_prob": 0.331,
+     "edge": 0.11,
+     "price": 2.91,
+     "book": "Sportsbet",
+     "ev": 0.282,
+     "pick": true,
+     "strong": true
+    }
+   },
    "injuries": {
     "home": [
      {
       "name": "Luka Doncic",
       "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
-      "long": "With Doncic having played through the issue after taking a knee to the back of his right leg Sunday, his absence from practice is worth monitoring ahead of the Lakers' next game Thursday against Utah. The superstar guard is nursing a right calf bruise, so he could merely be having his reps managed.",
-      "date": "2026-12-08T20:48Z",
-      "return_date": "2026-12-10",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+      "long": "Doncic will miss his third outing of the season due to a right calf contusion. Austin Reaves (heel) is off the injury report for Thursday, however, so he'll be tasked with leading the offense in Doncic's absence. Quentin Grimes and Collin Sexton should also see a bump in opportunities, with the former the likely candidate to join the first unit.",
+      "date": "2026-12-10T01:16Z",
+      "return_date": "2026-12-14",
+      "prob_out": 1.0,
       "value": 4.61,
-      "impact": 1.61,
+      "impact": 4.61,
       "rotation": true,
       "recent_share": 1.0,
       "mpg": 36.7,
       "gs36": 24.1
      },
      {
-      "name": "Austin Reaves",
-      "pos": "G",
+      "name": "Adou Thiero",
+      "pos": "F",
       "status": "Day-To-Day",
-      "short": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
-      "long": "Reaves sat out Tuesday's practice due to heel soreness, so his status is worth monitoring after he previously missed time in November with a heel issue. Any potential absence would threaten the Lakers' backcourt depth and open more minutes for Quentin Grimes if Reaves is unable to ramp back up in time for Thursday's matchup with Utah.",
-      "date": "2026-12-08T20:43Z",
+      "short": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
+      "long": "Thiero is battling an illness, leaving his status for Thursday's home tilt up in the air. Luka Doncic (calf) has already been ruled out, so if Thiero is able to suit up, he could get more burn off the Lakers' bench. If he can't play, his next opportunity to do so will come Monday against the Pelicans.",
+      "date": "2026-12-10T01:28Z",
       "return_date": "2026-12-10",
       "prob_out": 0.35,
-      "value": 1.56,
-      "impact": 0.55,
-      "rotation": true,
-      "recent_share": 0.5,
-      "mpg": 36.6,
-      "gs36": 16.1
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 6.6,
+      "gs36": 7.6
      }
     ],
     "away": [
@@ -3026,10 +3114,10 @@
       "name": "Lauri Markkanen",
       "pos": "F",
       "status": "Out",
-      "short": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
-      "long": "Markkanen has been sidelined for nearly one month after being diagnosed with a non-displaced fracture in his right hand, but this marks a positive step in his recovery process. However, the Jazz are stopping short of providing a return timeline, so the star forward could still be several weeks away from returning to the court. Brice Sensabaugh remains worthy of streaming consideration in most fantasy leagues.",
-      "date": "2026-12-08T19:12Z",
-      "return_date": "2027-01-04",
+      "short": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+      "long": "Markkanen was a limited participant during practice this week, and Utah has upgraded him to questionable for Thursday's road tilt in Los Angeles as a result. He's missed a little over a month of action due to a fractured right hand, as the talented forward last played against Dallas on Nov. 6. Markkanen should still be considered a long shot to play, however, but the questionable designation is undoubtedly a step in the right direction following a lengthy 15-game absence. We'll have to wait for the Jazz to provide a formal update on his recovery and potential return.",
+      "date": "2026-12-10T01:57Z",
+      "return_date": "2026-12-10",
       "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
@@ -3037,6 +3125,22 @@
       "recent_share": 0.0,
       "mpg": 31.0,
       "gs36": 17.3
+     },
+     {
+      "name": "Svi Mykhailiuk",
+      "pos": "G",
+      "status": "Out",
+      "short": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+      "long": "This will be Mykhailiuk's fifth consecutive game on the inactive list. His next chance to suit up will come Saturday against the Nuggets.",
+      "date": "2026-12-10T01:34Z",
+      "return_date": "2026-12-12",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": true,
+      "recent_share": 0.6,
+      "mpg": 23.3,
+      "gs36": 11.1
      },
      {
       "name": "Jaren Jackson Jr.",
@@ -3053,22 +3157,6 @@
       "recent_share": 0.0,
       "mpg": 27.7,
       "gs36": 17.2
-     },
-     {
-      "name": "Svi Mykhailiuk",
-      "pos": "G",
-      "status": "Out",
-      "short": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-      "long": "Mykhailiuk is set to miss a fourth consecutive game due to his strained left calf. His next opportunity to play will come Thursday in Los Angeles versus the Lakers.",
-      "date": "2026-12-06T00:07Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 23.3,
-      "gs36": 11.1
      },
      {
       "name": "Josh Green",
@@ -3090,6 +3178,12 @@
    },
    "news": {
     "home": [
+     {
+      "headline": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+      "description": "Lakers star Luka Doncic will sit out Thursday's home game against the Jazz because of a right calf contusion.",
+      "published": "2026-12-10T02:21:15Z",
+      "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion"
+     },
      {
       "headline": "NBA Power Rankings: Where all 30 teams rank this week",
       "description": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams.",
@@ -3119,19 +3213,13 @@
       "description": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.",
       "published": "2026-12-08T14:17:08Z",
       "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant"
-     },
-     {
-      "headline": "Which NBA father-son duos have the most points?",
-      "description": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-      "published": "2026-12-08T04:06:39Z",
-      "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
      }
     ],
     "away": [
      {
       "headline": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
       "description": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
-      "published": "2026-12-09T17:58:05Z",
+      "published": "2026-12-09T21:24:21Z",
       "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25"
      },
      {
@@ -3202,17 +3290,105 @@
     "home_pts": 112.5,
     "away_pts": 111.4,
     "margin": 1.1,
-    "total": 224.0,
+    "total": 223.9,
     "home_win_prob": 0.531,
     "home_line": -1.1,
     "base_margin": 1.1,
-    "base_total": 224.0,
+    "base_total": 223.9,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.1
    },
-   "market": null,
-   "edges": {},
+   "market": {
+    "source": "au",
+    "books": [
+     {
+      "key": "sportsbet",
+      "title": "Sportsbet",
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 1.88,
+      "ml_home": 1.96,
+      "spread_away": -1.5,
+      "spread_away_price": 1.95,
+      "spread_home": 1.5,
+      "spread_home_price": 1.85,
+      "total": 231.5,
+      "over_price": 1.9,
+      "under_total": 231.5,
+      "under_price": 1.9
+     }
+    ],
+    "spread_home": 1.5,
+    "total": 231.5,
+    "ml_home_prob": 0.4896,
+    "best": {
+     "ml_home": {
+      "price": 1.96,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "ml_away": {
+      "price": 1.88,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "spread_home": {
+      "price": 1.85,
+      "book": "Sportsbet",
+      "point": 1.5
+     },
+     "spread_away": {
+      "price": 1.95,
+      "book": "Sportsbet",
+      "point": -1.5
+     },
+     "over": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 231.5
+     },
+     "under": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 231.5
+     }
+    }
+   },
+   "edges": {
+    "spread": {
+     "side": "GS",
+     "side_is_home": true,
+     "line": 1.5,
+     "edge_pts": 2.6,
+     "prob": 0.572,
+     "price": 1.85,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "total": {
+     "side": "Under",
+     "line": 231.5,
+     "edge_pts": 7.6,
+     "prob": 0.657,
+     "price": 1.9,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": true
+    },
+    "ml": {
+     "side": "GS",
+     "side_is_home": true,
+     "prob": 0.531,
+     "market_prob": 0.49,
+     "edge": 0.041,
+     "price": 1.96,
+     "book": "Sportsbet",
+     "ev": 0.04,
+     "pick": false,
+     "strong": false
+    }
+   },
    "injuries": {
     "home": [
      {
@@ -3391,7 +3567,7 @@
     "color": "#5a2d81",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
     "off": -4.9,
-    "def": -4.5,
+    "def": -4.4,
     "net": -9.4,
     "rest_days": 3,
     "b2b": false
@@ -3410,20 +3586,108 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 102.6,
-    "away_pts": 116.7,
-    "margin": -14.0,
-    "total": 219.3,
-    "home_win_prob": 0.165,
-    "home_line": 14.0,
+    "home_pts": 102.7,
+    "away_pts": 116.5,
+    "margin": -13.8,
+    "total": 219.2,
+    "home_win_prob": 0.169,
+    "home_line": 13.8,
     "base_margin": -14.3,
-    "base_total": 219.7,
+    "base_total": 219.6,
     "injury_home": 0.89,
-    "injury_away": 1.13,
+    "injury_away": 1.35,
     "hca": 1.1
    },
-   "market": null,
-   "edges": {},
+   "market": {
+    "source": "au",
+    "books": [
+     {
+      "key": "sportsbet",
+      "title": "Sportsbet",
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 1.27,
+      "ml_home": 3.95,
+      "spread_away": -9.5,
+      "spread_away_price": 1.9,
+      "spread_home": 9.5,
+      "spread_home_price": 1.9,
+      "total": 216.5,
+      "over_price": 1.95,
+      "under_total": 216.5,
+      "under_price": 1.86
+     }
+    ],
+    "spread_home": 9.5,
+    "total": 216.5,
+    "ml_home_prob": 0.2433,
+    "best": {
+     "ml_home": {
+      "price": 3.95,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "ml_away": {
+      "price": 1.27,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "spread_home": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 9.5
+     },
+     "spread_away": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": -9.5
+     },
+     "over": {
+      "price": 1.95,
+      "book": "Sportsbet",
+      "point": 216.5
+     },
+     "under": {
+      "price": 1.86,
+      "book": "Sportsbet",
+      "point": 216.5
+     }
+    }
+   },
+   "edges": {
+    "spread": {
+     "side": "MIN",
+     "side_is_home": false,
+     "line": -9.5,
+     "edge_pts": 4.3,
+     "prob": 0.617,
+     "price": 1.9,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": false
+    },
+    "total": {
+     "side": "Over",
+     "line": 216.5,
+     "edge_pts": 2.7,
+     "prob": 0.557,
+     "price": 1.95,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "MIN",
+     "side_is_home": false,
+     "prob": 0.831,
+     "market_prob": 0.757,
+     "edge": 0.074,
+     "price": 1.27,
+     "book": "Sportsbet",
+     "ev": 0.055,
+     "pick": true,
+     "strong": false
+    }
+   },
    "injuries": {
     "home": [
      {
@@ -3461,29 +3725,45 @@
     ],
     "away": [
      {
-      "name": "Jaden McDaniels",
+      "name": "Joan Beringer",
       "pos": "F",
       "status": "Day-To-Day",
-      "short": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-      "long": "McDaniels will miss his first game of the season after being a late addition to the injury report due to an illness. His next chance to play will come Thursday at Sacramento. With the 26-year-old forward sidelined, Trey Lyles, Cody Williams and Terrence Shannon could all see increased playing time.",
-      "date": "2026-12-07T03:11Z",
+      "short": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+      "long": "Beringer has yet to miss a contest this season, but a sore left knee is threatening to change that for the 20-year-old Frenchman. If he's unable to suit up, Trey Lyles and Johni Broome could see an uptick in minutes, with the former likely to absorb the majority of them.",
+      "date": "2026-12-10T01:43Z",
       "return_date": "2026-12-10",
       "prob_out": 0.35,
-      "value": 1.14,
-      "impact": 0.4,
+      "value": 1.02,
+      "impact": 0.36,
       "rotation": true,
-      "recent_share": 0.9,
-      "mpg": 33.5,
-      "gs36": 15.3
+      "recent_share": 1.0,
+      "mpg": 19.2,
+      "gs36": 17.1
+     },
+     {
+      "name": "Terrence Shannon Jr.",
+      "pos": "G",
+      "status": "Day-To-Day",
+      "short": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+      "long": "Shannon started the last five games with LaMelo Ball (ankle) sidelined, but the former is iffy to play in Sacramento due to a left knee contusion. Trey Lyles and Cody Williams could benefit from additional playing time if Shannon is forced to sit out. Over the five-game stretch as a starter, he's averaging 16.4 points, 3.0 rebounds, 3.2 assists, 1.0 steals and 1.8 triples in 31.0 minutes.",
+      "date": "2026-12-10T01:39Z",
+      "return_date": "2026-12-10",
+      "prob_out": 0.35,
+      "value": 0.76,
+      "impact": 0.27,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 26.8,
+      "gs36": 14.7
      },
      {
       "name": "LaMelo Ball",
       "pos": "G",
       "status": "Out",
-      "short": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-      "long": "Ball will miss a fifth consecutive contest due to a left ankle sprain, leaving additional minutes available for the likes of Terrence Shannon, Bones Hyland and Zyon Pullin. Ball's next opportunity to suit up will come Thursday at Sacramento.",
-      "date": "2026-12-05T22:10Z",
-      "return_date": "2026-12-10",
+      "short": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+      "long": "This will be Ball's sixth straight game on the sidelines, and for now, he should be considered questionable for Saturday's game in Phoenix. Terrence Shannon and Bones Hyland will continue to help pick up the slack in Ball's absence.",
+      "date": "2026-12-10T01:21Z",
+      "return_date": "2026-12-12",
       "prob_out": 1.0,
       "value": 0.73,
       "impact": 0.73,
@@ -3491,6 +3771,22 @@
       "recent_share": 0.5,
       "mpg": 29.6,
       "gs36": 14.4
+     },
+     {
+      "name": "Jaylen Clark",
+      "pos": "G",
+      "status": "Out",
+      "short": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+      "long": "Clark recently got in a practice with Minnesota's G League affiliate, but he's still not quite ready for game-time action. His next chance to play will come Saturday against the Suns.",
+      "date": "2026-12-10T01:23Z",
+      "return_date": "2026-12-12",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 14.1,
+      "gs36": 9.5
      },
      {
       "name": "Donte DiVincenzo",
@@ -3507,22 +3803,6 @@
       "recent_share": 0.0,
       "mpg": 24.9,
       "gs36": 11.6
-     },
-     {
-      "name": "Jaylen Clark",
-      "pos": "G",
-      "status": "Out",
-      "short": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-      "long": "With Clark just having been assigned to Iowa earlier Monday, the move suggests he's back with the NBA club as he continues working back from a right hamstring strain. He's ramping up his basketball activity and could be cleared to return for Thursday's tilt in Sacramento.",
-      "date": "2026-12-07T19:55Z",
-      "return_date": "2026-12-10",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 14.1,
-      "gs36": 9.5
      },
      {
       "name": "Anthony Edwards",
@@ -3583,6 +3863,12 @@
     ],
     "away": [
      {
+      "headline": "What Karl-Anthony Towns' past can tell us about his Knicks future",
+      "description": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out.",
+      "published": "2026-12-10T11:41:30Z",
+      "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset"
+     },
+     {
       "headline": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
       "description": "The NBA's top two favorites to win the NBA Finals this season will meet in Friday's NBA Cup championship.",
       "published": "2026-12-09T18:25:07Z",
@@ -3611,12 +3897,6 @@
       "description": "\u2014 Jonathan Kuminga scored on a driving dunk with 6.4 seconds left to cap a 21-point performance, and the short-handed Minnesota Timberwolves beat the Los Angeles Clippers 105-104 on Sunday night.",
       "published": "2026-12-07T03:08:32Z",
       "url": "http://www.espn.com/nba/recap?gameId=401937100"
-     },
-     {
-      "headline": "LA Clippers vs. Minnesota Timberwolves: Game Highlights",
-      "description": "LA Clippers vs. Minnesota Timberwolves: Game Highlights",
-      "published": "2026-12-07T03:26:54Z",
-      "url": "https://www.espn.com/video/clip/_/id/50710667/game-highlights"
      }
     ]
    }
@@ -3646,21 +3926,21 @@
     "short": "Rockets",
     "color": "#ce0e2d",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-    "off": 3.6,
-    "def": 3.1,
+    "off": 3.5,
+    "def": 3.0,
     "net": 6.6,
     "rest_days": 3,
     "b2b": false
    },
    "model": {
-    "home_pts": 106.1,
+    "home_pts": 106.0,
     "away_pts": 115.4,
     "margin": -9.4,
-    "total": 221.5,
+    "total": 221.4,
     "home_win_prob": 0.258,
     "home_line": 9.4,
     "base_margin": -9.4,
-    "base_total": 221.5,
+    "base_total": 221.4,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.1
@@ -3671,9 +3951,9 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-10T00:32:07Z",
-      "ml_away": 1.25,
-      "ml_home": 4.15,
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_away": 1.26,
+      "ml_home": 4.05,
       "spread_away": -9.5,
       "spread_away_price": 1.92,
       "spread_home": 9.5,
@@ -3686,15 +3966,15 @@
     ],
     "spread_home": 9.5,
     "total": 221.5,
-    "ml_home_prob": 0.2315,
+    "ml_home_prob": 0.2373,
     "best": {
      "ml_home": {
-      "price": 4.15,
+      "price": 4.05,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.25,
+      "price": 1.26,
       "book": "Sportsbet",
       "point": null
      },
@@ -3735,8 +4015,8 @@
     "total": {
      "side": "Under",
      "line": 221.5,
-     "edge_pts": 0.0,
-     "prob": 0.5,
+     "edge_pts": 0.1,
+     "prob": 0.502,
      "price": 1.86,
      "book": "Sportsbet",
      "pick": false,
@@ -3746,11 +4026,11 @@
      "side": "LAC",
      "side_is_home": true,
      "prob": 0.258,
-     "market_prob": 0.232,
-     "edge": 0.026,
-     "price": 4.15,
+     "market_prob": 0.237,
+     "edge": 0.021,
+     "price": 4.05,
      "book": "Sportsbet",
-     "ev": 0.07,
+     "ev": 0.045,
      "pick": false,
      "strong": false
     }
@@ -3761,9 +4041,9 @@
       "name": "Yanic Konan Niederhauser",
       "pos": "C",
       "status": "Out",
-      "short": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
-      "long": "Niederhauser is under the weather and managing toe soreness. Meanwhile, Isaiah Jackson should have the backup center spot behind Brook Lopez all to himself until Niederhauser is ready to suit back up.",
-      "date": "2026-12-04T20:51Z",
+      "short": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
+      "long": "Niederhauser has missed the past four games, but there's a chance he could get back out there for Thursday's contest. He's averaging 3.2 points and 2.8 rebounds per game this season.",
+      "date": "2026-12-10T01:26Z",
       "return_date": "2026-12-10",
       "prob_out": 1.0,
       "value": 0.0,
@@ -3883,6 +4163,304 @@
       "description": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.",
       "published": "2026-12-08T14:17:08Z",
       "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant"
+     }
+    ]
+   }
+  },
+  {
+   "id": 401909456,
+   "date_utc": "2026-12-12T01:00Z",
+   "status": "STATUS_SCHEDULED",
+   "neutral": true,
+   "home": {
+    "id": 2,
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "short": "Celtics",
+    "color": "#008348",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "off": -1.4,
+    "def": 7.8,
+    "net": 6.4,
+    "rest_days": 2,
+    "b2b": false
+   },
+   "away": {
+    "id": 24,
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "short": "Spurs",
+    "color": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "off": 4.0,
+    "def": 4.1,
+    "net": 8.1,
+    "rest_days": 2,
+    "b2b": false
+   },
+   "model": {
+    "home_pts": 105.5,
+    "away_pts": 106.4,
+    "margin": -0.9,
+    "total": 211.9,
+    "home_win_prob": 0.476,
+    "home_line": 0.9,
+    "base_margin": -1.7,
+    "base_total": 212.0,
+    "injury_home": 0.0,
+    "injury_away": 0.79,
+    "hca": 0
+   },
+   "market": {
+    "source": "au",
+    "books": [
+     {
+      "key": "sportsbet",
+      "title": "Sportsbet",
+      "updated": "2026-12-10T14:46:50Z",
+      "ml_home": 2.28,
+      "ml_away": 1.66,
+      "spread_home": 2.5,
+      "spread_home_price": 1.94,
+      "spread_away": -2.5,
+      "spread_away_price": 1.86,
+      "total": 211.5,
+      "over_price": 1.85,
+      "under_total": 211.5,
+      "under_price": 1.96
+     }
+    ],
+    "spread_home": 2.5,
+    "total": 211.5,
+    "ml_home_prob": 0.4213,
+    "best": {
+     "ml_home": {
+      "price": 2.28,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "ml_away": {
+      "price": 1.66,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "spread_home": {
+      "price": 1.94,
+      "book": "Sportsbet",
+      "point": 2.5
+     },
+     "spread_away": {
+      "price": 1.86,
+      "book": "Sportsbet",
+      "point": -2.5
+     },
+     "over": {
+      "price": 1.85,
+      "book": "Sportsbet",
+      "point": 211.5
+     },
+     "under": {
+      "price": 1.96,
+      "book": "Sportsbet",
+      "point": 211.5
+     }
+    }
+   },
+   "edges": {
+    "spread": {
+     "side": "BOS",
+     "side_is_home": true,
+     "line": 2.5,
+     "edge_pts": 1.6,
+     "prob": 0.545,
+     "price": 1.94,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "total": {
+     "side": "Over",
+     "line": 211.5,
+     "edge_pts": 0.4,
+     "prob": 0.508,
+     "price": 1.85,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "BOS",
+     "side_is_home": true,
+     "prob": 0.476,
+     "market_prob": 0.421,
+     "edge": 0.055,
+     "price": 2.28,
+     "book": "Sportsbet",
+     "ev": 0.085,
+     "pick": true,
+     "strong": false
+    }
+   },
+   "injuries": {
+    "home": [],
+    "away": [
+     {
+      "name": "Dylan Harper",
+      "pos": "G",
+      "status": "Day-To-Day",
+      "short": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+      "long": "Harper turned his right ankle in the opening quarter and slowly limped to the locker room. According to Richardson, the second-year guard had his ankle re-taped and switched shoes before testing his ankle out, though he ultimately was unable to return. With the 20-year-old sidelined, Julian Champagnie, Keldon Johnson and Jordan McLaughlin are all candidates to see a bump in minutes.",
+      "date": "2026-12-09T03:43Z",
+      "return_date": "2026-12-11",
+      "prob_out": 0.35,
+      "value": 2.18,
+      "impact": 0.76,
+      "rotation": true,
+      "recent_share": 0.5,
+      "mpg": 27.9,
+      "gs36": 19.5
+     },
+     {
+      "name": "Luke Kornet",
+      "pos": "C",
+      "status": "Day-To-Day",
+      "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+      "long": "San Antonio is losing its backup center for Tuesday's contest, leaving the frontcourt a bit thinner behind the starters. Tarris Reed should step into a larger role off the bench in Kornet's absence.",
+      "date": "2026-12-09T05:33Z",
+      "return_date": "2026-12-11",
+      "prob_out": 0.35,
+      "value": 0.07,
+      "impact": 0.03,
+      "rotation": true,
+      "recent_share": 0.9,
+      "mpg": 14.8,
+      "gs36": 12.5
+     },
+     {
+      "name": "Keldon Johnson",
+      "pos": "F",
+      "status": "Day-To-Day",
+      "short": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+      "long": "Johnson sustained a right hamstring injury early in the fourth quarter and won't return. If he's forced to miss additional time, Carter Bryant and Julian Champagnie would be candidates for increased burn.",
+      "date": "2026-12-09T05:03Z",
+      "return_date": "2026-12-11",
+      "prob_out": 0.35,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 21.8,
+      "gs36": 10.6
+     },
+     {
+      "name": "Tobias Harris",
+      "pos": "F",
+      "status": "Out",
+      "short": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+      "long": "Harris is still sidelined by the preseason calf strain that has delayed his Spurs debut. However, he was a full participant in Sunday's practice, so the veteran forward appears to be closing in on making his return to action. Meanwhile, Julian Champagnie remains worth holding in most fantasy leagues.",
+      "date": "2026-12-07T22:59Z",
+      "return_date": "2026-12-11",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 32.1,
+      "gs36": 13.2
+     },
+     {
+      "name": "Jayden Quaintance",
+      "pos": "F",
+      "status": "Out",
+      "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+      "long": "Quaintance underwent right knee surgery in mid-July and remains without a clear timetable to return. He can be considered week-to-week until the Spurs offer an update on his progress.",
+      "date": "2026-12-03T23:20Z",
+      "return_date": "2026-12-13",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": null,
+      "gs36": null
+     }
+    ]
+   },
+   "news": {
+    "home": [
+     {
+      "headline": "Spurs take on the Celtics, look for 4th straight win",
+      "description": "San Antonio Spurs (20-5, first in the Western Conference) vs. Boston Celtics (16-8, second in the Eastern Conference)",
+      "published": "2026-12-10T07:04:40Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401909456"
+     },
+     {
+      "headline": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
+      "description": "The NBA's top two favorites to win the NBA Finals this season will meet in Friday's NBA Cup championship.",
+      "published": "2026-12-09T18:25:07Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+     },
+     {
+      "headline": "Tatum makes season-high 7 3s as the Celtics beat the Hawks 111-97 to reach the NBA Cup final",
+      "description": "\u2014 Jayson Tatum scored 33 points, making a season-high seven 3-pointers, and the Boston Celtics beat the Atlanta Hawks 111-97 on Tuesday night to advance to the NBA Cup final.",
+      "published": "2026-12-09T12:09:37Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401937079"
+     },
+     {
+      "headline": "NBA Power Rankings: Where all 30 teams rank this week",
+      "description": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams.",
+      "published": "2026-12-09T12:07:27Z",
+      "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons"
+     },
+     {
+      "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+      "description": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
+      "published": "2026-12-09T07:12:17Z",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-semifinal-highlights-updates"
+     },
+     {
+      "headline": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
+      "description": "The San Antonio Spurs and Boston Celtics advanced after winning their respective NBA Cup semifinals on Tuesday.",
+      "published": "2026-12-09T13:10:36Z",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
+     }
+    ],
+    "away": [
+     {
+      "headline": "Spurs take on the Celtics, look for 4th straight win",
+      "description": "San Antonio Spurs (20-5, first in the Western Conference) vs. Boston Celtics (16-8, second in the Eastern Conference)",
+      "published": "2026-12-10T07:04:40Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401909456"
+     },
+     {
+      "headline": "Wemby headlines Big Perk's top players under 25",
+      "description": "Wemby headlines Big Perk's top players under 25",
+      "published": "2026-12-09T21:06:19Z",
+      "url": "https://www.espn.com/video/clip/_/id/50734414/wemby-headlines-big-perk-top-players-25"
+     },
+     {
+      "headline": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
+      "description": "The NBA's top two favorites to win the NBA Finals this season will meet in Friday's NBA Cup championship.",
+      "published": "2026-12-09T18:25:07Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+     },
+     {
+      "headline": "NBA 25 under 25: Ranking Wemby, Flagg, more young stars by future potential",
+      "description": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut.",
+      "published": "2026-12-09T21:24:21Z",
+      "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25"
+     },
+     {
+      "headline": "NBA Power Rankings: Where all 30 teams rank this week",
+      "description": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams.",
+      "published": "2026-12-09T12:07:27Z",
+      "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons"
+     },
+     {
+      "headline": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+      "description": "Victor Wembanyama scored 20 of his 35 points in the first quarter, and the Spurs reached the NBA Cup final with a wire-to-wire 109-91 win over the Grizzlies.",
+      "published": "2026-12-09T07:33:43Z",
+      "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final"
      }
     ]
    }
