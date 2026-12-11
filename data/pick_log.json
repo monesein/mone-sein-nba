@@ -2778,10 +2778,10 @@
   "model": {
    "home_pts": 106.8,
    "away_pts": 105.1,
-   "margin": 1.7,
+   "margin": 1.8,
    "total": 211.9,
    "home_win_prob": 0.548,
-   "home_line": -1.7,
+   "home_line": -1.8,
    "base_margin": -1.5,
    "base_total": 212.6,
    "injury_home": 0.0,
@@ -2793,9 +2793,9 @@
     "side": "BOS",
     "side_is_home": true,
     "line": 2.5,
-    "edge_pts": 4.2,
+    "edge_pts": 4.3,
     "prob": 0.616,
-    "price": 1.84,
+    "price": 1.85,
     "book": "Sportsbet",
     "pick": true,
     "strong": false
@@ -2805,7 +2805,7 @@
     "line": 213.5,
     "edge_pts": 1.6,
     "prob": 0.534,
-    "price": 1.93,
+    "price": 1.9,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -2814,17 +2814,17 @@
     "side": "BOS",
     "side_is_home": true,
     "prob": 0.548,
-    "market_prob": 0.464,
-    "edge": 0.085,
-    "price": 2.07,
+    "market_prob": 0.457,
+    "edge": 0.091,
+    "price": 2.1,
     "book": "Sportsbet",
-    "ev": 0.135,
+    "ev": 0.151,
     "pick": true,
     "strong": true
    }
   },
   "market_source": "au",
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910090": {
   "date_utc": "2026-12-12T22:00Z",
@@ -2843,9 +2843,43 @@
    "injury_away": 0.0,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "MEM",
+    "side_is_home": true,
+    "line": -9.5,
+    "edge_pts": 0.8,
+    "prob": 0.523,
+    "price": 1.92,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Over",
+    "line": 225.5,
+    "edge_pts": 0.7,
+    "prob": 0.514,
+    "price": 1.89,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "MEM",
+    "side_is_home": true,
+    "prob": 0.763,
+    "market_prob": 0.763,
+    "edge": 0.0,
+    "price": 1.26,
+    "book": "Sportsbet",
+    "ev": -0.039,
+    "pick": false,
+    "strong": false
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910091": {
   "date_utc": "2026-12-13T00:00Z",
@@ -2864,9 +2898,43 @@
    "injury_away": 0.0,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "WSH",
+    "side_is_home": true,
+    "line": 1.5,
+    "edge_pts": 2.9,
+    "prob": 0.579,
+    "price": 1.88,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Over",
+    "line": 217.5,
+    "edge_pts": 0.6,
+    "prob": 0.512,
+    "price": 1.9,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "WSH",
+    "side_is_home": true,
+    "prob": 0.538,
+    "market_prob": 0.495,
+    "edge": 0.043,
+    "price": 1.94,
+    "book": "Sportsbet",
+    "ev": 0.043,
+    "pick": false,
+    "strong": false
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910092": {
   "date_utc": "2026-12-13T00:30Z",
@@ -2874,7 +2942,7 @@
   "away": "ORL",
   "model": {
    "home_pts": 110.2,
-   "away_pts": 106.4,
+   "away_pts": 106.5,
    "margin": 3.7,
    "total": 216.6,
    "home_win_prob": 0.601,
@@ -2885,30 +2953,64 @@
    "injury_away": 0.0,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "ORL",
+    "side_is_home": false,
+    "line": 4.5,
+    "edge_pts": 0.8,
+    "prob": 0.522,
+    "price": 1.86,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Over",
+    "line": 215.5,
+    "edge_pts": 1.1,
+    "prob": 0.523,
+    "price": 1.85,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "PHI",
+    "side_is_home": true,
+    "prob": 0.601,
+    "market_prob": 0.598,
+    "edge": 0.004,
+    "price": 1.61,
+    "book": "Sportsbet",
+    "ev": -0.032,
+    "pick": false,
+    "strong": false
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910093": {
   "date_utc": "2026-12-13T01:00Z",
   "home": "CLE",
   "away": "GS",
   "model": {
-   "home_pts": 112.9,
-   "away_pts": 115.2,
-   "margin": -2.4,
-   "total": 228.1,
-   "home_win_prob": 0.434,
-   "home_line": 2.4,
+   "home_pts": 113.0,
+   "away_pts": 115.0,
+   "margin": -2.0,
+   "total": 228.0,
+   "home_win_prob": 0.445,
+   "home_line": 2.0,
    "base_margin": -2.2,
    "base_total": 228.1,
    "injury_home": 0.16,
-   "injury_away": 0.0,
+   "injury_away": 0.4,
    "hca": 1.4
   },
   "edges": {},
   "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910094": {
   "date_utc": "2026-12-13T01:30Z",
@@ -2927,9 +3029,43 @@
    "injury_away": 0.29,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "NY",
+    "side_is_home": false,
+    "line": 2.5,
+    "edge_pts": 1.9,
+    "prob": 0.552,
+    "price": 1.92,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Over",
+    "line": 224.5,
+    "edge_pts": 0.2,
+    "prob": 0.505,
+    "price": 1.9,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "NY",
+    "side_is_home": false,
+    "prob": 0.483,
+    "market_prob": 0.432,
+    "edge": 0.051,
+    "price": 2.22,
+    "book": "Sportsbet",
+    "ev": 0.073,
+    "pick": true,
+    "strong": false
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910095": {
   "date_utc": "2026-12-13T02:00Z",
@@ -2948,9 +3084,43 @@
    "injury_away": 1.08,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "MIN",
+    "side_is_home": false,
+    "line": -3.5,
+    "edge_pts": 1.7,
+    "prob": 0.546,
+    "price": 1.92,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Under",
+    "line": 221.5,
+    "edge_pts": 1.5,
+    "prob": 0.531,
+    "price": 1.86,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "MIN",
+    "side_is_home": false,
+    "prob": 0.64,
+    "market_prob": 0.569,
+    "edge": 0.071,
+    "price": 1.69,
+    "book": "Sportsbet",
+    "ev": 0.082,
+    "pick": true,
+    "strong": false
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910096": {
   "date_utc": "2026-12-13T02:30Z",
@@ -2969,9 +3139,43 @@
    "injury_away": 0.0,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "UTAH",
+    "side_is_home": true,
+    "line": 6.5,
+    "edge_pts": 7.5,
+    "prob": 0.698,
+    "price": 1.9,
+    "book": "Sportsbet",
+    "pick": true,
+    "strong": true
+   },
+   "total": {
+    "side": "Under",
+    "line": 230.5,
+    "edge_pts": 2.1,
+    "prob": 0.543,
+    "price": 1.91,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "UTAH",
+    "side_is_home": true,
+    "prob": 0.527,
+    "market_prob": 0.336,
+    "edge": 0.191,
+    "price": 2.87,
+    "book": "Sportsbet",
+    "ev": 0.512,
+    "pick": true,
+    "strong": true
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  },
  "401910097": {
   "date_utc": "2026-12-13T03:00Z",
@@ -2990,8 +3194,42 @@
    "injury_away": 0.0,
    "hca": 1.4
   },
-  "edges": {},
-  "market_source": null,
-  "logged_at": "2026-12-11T14:38:11.719922+00:00"
+  "edges": {
+   "spread": {
+    "side": "ATL",
+    "side_is_home": false,
+    "line": 2.5,
+    "edge_pts": 0.9,
+    "prob": 0.526,
+    "price": 1.9,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Under",
+    "line": 225.5,
+    "edge_pts": 4.0,
+    "prob": 0.584,
+    "price": 1.9,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "ATL",
+    "side_is_home": false,
+    "prob": 0.457,
+    "market_prob": 0.451,
+    "edge": 0.006,
+    "price": 2.13,
+    "book": "Sportsbet",
+    "ev": -0.027,
+    "pick": false,
+    "strong": false
+   }
+  },
+  "market_source": "au",
+  "logged_at": "2026-12-11T20:15:02.072990+00:00"
  }
 }
