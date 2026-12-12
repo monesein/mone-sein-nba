@@ -2,15 +2,20 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import LocalTime from "@/components/LocalTime";
 import { marketSpreadText, spreadText } from "@/components/GameCard";
-import { bookName, games, getGame, line, meta, pct, price, signed } from "@/lib/data";
-import type { Edge, Game, Injury, News, TeamSide } from "@/lib/types";
+import { ResultChips, ReviewBody } from "@/components/Review";
+import { bookName, games, getGame, getReview, line, meta, pct, price, reviews, signed } from "@/lib/data";
+import type { Edge, Game, GameReview, Injury, News, TeamSide } from "@/lib/types";
 
 export function generateStaticParams() {
-  return games.map((g) => ({ id: String(g.id) }));
+  const ids = new Set([...games.map((g) => String(g.id)), ...Object.keys(reviews)]);
+  return [...ids].map((id) => ({ id }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-  const g = getGame((await params).id);
+  const id = (await params).id;
+  const g = getGame(id);
+  const r = getReview(id);
+  if (!g && r) return { title: `${r.away.abbr} @ ${r.home.abbr} review · Court Edge` };
   return { title: g ? `${g.away.abbr} @ ${g.home.abbr} · Court Edge` : "Game · Court Edge" };
 }
 
@@ -104,8 +109,40 @@ function Books({ g }: { g: Game }) {
   );
 }
 
+function FinishedGame({ r }: { r: GameReview }) {
+  const res = r.result;
+  return (
+    <>
+      <Link href="/performance" className="small muted">← Performance</Link>
+      <div className="panel" style={{ marginTop: 12 }}>
+        <div className="hero">
+          {[{ t: r.away, s: res.away_score, p: r.model.away_pts }, { t: r.home, s: res.home_score, p: r.model.home_pts }].map(({ t, s, p }, i) => (
+            <div className="hero-team" key={t.abbr} style={i === 1 ? { order: 3 } : undefined}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {t.logo ? <img src={t.logo} alt="" /> : null}
+              <strong>{t.abbr}</strong>
+              <span className="hero-score num">{s}</span>
+              <span className="small muted">predicted {p.toFixed(0)}</span>
+            </div>
+          ))}
+          <div className="hero-mid" style={{ order: 2 }}>
+            <div className="small"><LocalTime iso={r.date_utc} /></div>
+            <div style={{ fontSize: 13, marginTop: 6 }}>Final</div>
+          </div>
+        </div>
+      </div>
+      <div style={{ marginTop: 12 }}><ResultChips row={r.review} /></div>
+      <h2>Post-match review</h2>
+      <div className="panel"><ReviewBody r={r} /></div>
+    </>
+  );
+}
+
 export default async function GamePage({ params }: { params: Promise<{ id: string }> }) {
-  const g = getGame((await params).id);
+  const id = (await params).id;
+  const g = getGame(id);
+  const rv = getReview(id);
+  if (!g && rv) return <FinishedGame r={rv} />;
   if (!g) notFound();
   const m = g.model;
   const e = g.edges || {};
@@ -138,6 +175,26 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
         <EdgeBox title={`Line · model ${spreadText(g)}`} e={e.spread} text={e.spread ? `${e.spread.side} ${line(e.spread.line)}` : ""} />
         <EdgeBox title={`Total · model ${m.total.toFixed(1)}`} e={e.total} text={e.total ? `${e.total.side} ${e.total.line}` : ""} />
       </div>
+
+      {rv?.review ? (
+        <>
+          <h2>Post-match review</h2>
+          <div className="panel"><ReviewBody r={rv} /></div>
+        </>
+      ) : null}
+
+      {g.why ? (
+        <>
+          <h2>Why these predictions</h2>
+          <div className="panel" style={{ padding: 0 }}>
+            <dl className="explain">
+              <dt>Winner</dt><dd>{g.why.winner}</dd>
+              <dt>Line</dt><dd>{g.why.line}</dd>
+              <dt>Total</dt><dd>{g.why.total}</dd>
+            </dl>
+          </div>
+        </>
+      ) : null}
 
       <h2>How the projection is built</h2>
       <div className="grid grid-split">

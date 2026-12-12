@@ -115,7 +115,38 @@ def market_report(preds: pd.DataFrame, odds: pd.DataFrame, params: dict) -> dict
                             "win_pct": round(wins / bets, 4) if bets else None,
                             "roi": round(profit / bets, 4) if bets else None})
         rep["moneyline_by_edge"] = ml_rows
+    rep["bands"] = bands(df, ml if len(ml) else None)
     return rep
+
+
+def bands(df: pd.DataFrame, ml: pd.DataFrame | None) -> dict:
+    """Records for three groups, matching the site's marks: every lean, ✓ only (gap at least the threshold but
+    below the star level) and ★ only (big gap). Line and total use a standard 1.91 price; winner uses real prices."""
+    from .config import EDGE_ML_PROB, EDGE_SPREAD_PTS, EDGE_TOTAL_PTS
+    out: dict = {}
+    for kind, pred, mkt, actual, thr, strong in (
+            ("spread", df.pred_margin, df.mkt_margin, df.margin, EDGE_SPREAD_PTS, 1.5 * EDGE_SPREAD_PTS),
+            ("total", df.pred_total, df.mkt_total, df.total, EDGE_TOTAL_PTS, 1.5 * EDGE_TOTAL_PTS)):
+        gap = (pred - mkt).abs()
+        res = np.sign(pred - mkt) * (actual - mkt)
+        groups = {"all": gap > 0, "check": (gap >= thr) & (gap < strong), "star": gap >= strong}
+        out[kind] = {g: _record(int(((res > 0) & sel).sum()), int(((res < 0) & sel).sum()), int(((res == 0) & sel).sum()))
+                     for g, sel in groups.items()}
+    if ml is not None:
+        gap = ml["p"] - ml["mkt_p"]
+        won = np.where(gap > 0, ml.margin > 0, ml.margin < 0)
+        price = np.where(gap > 0, ml.ml_home_dec, ml.ml_away_dec)
+        profit = np.where(won, price - 1, -1.0)
+        a = gap.abs()
+        groups = {"all": a > 0, "check": (a >= EDGE_ML_PROB) & (a < 1.6 * EDGE_ML_PROB), "star": a >= 1.6 * EDGE_ML_PROB}
+        out["ml"] = {}
+        for g, sel in groups.items():
+            n = int(sel.sum())
+            w = int(won[sel.to_numpy()].sum())
+            out["ml"][g] = {"bets": n, "wins": w, "losses": n - w, "pushes": 0,
+                            "win_pct": round(w / n, 4) if n else None,
+                            "roi": round(float(profit[sel.to_numpy()].sum()) / n, 4) if n else None}
+    return out
 
 
 def calibration(preds: pd.DataFrame, sigma: float) -> list[dict]:

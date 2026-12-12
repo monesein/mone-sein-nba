@@ -32,6 +32,10 @@ def api_key() -> str | None:
 
 
 def fetch() -> tuple[list[dict], dict]:
+    cached = DATA_DIR / "odds_au_latest.json"
+    if os.environ.get("ODDS_USE_CACHE") and cached.exists():  # local testing without spending credits
+        d = json.loads(cached.read_text(encoding="utf-8"))
+        return d["events"], {**d["meta"], "status": "cached"}
     key = api_key()
     if not key:
         return [], {"status": "no_key"}

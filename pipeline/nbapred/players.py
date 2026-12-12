@@ -32,6 +32,8 @@ class Tracker:
     players: dict[int, PState] = field(default_factory=dict)
     team_games: dict[int, list[int]] = field(default_factory=lambda: defaultdict(list))
     team_apps: dict[int, dict[int, deque]] = field(default_factory=lambda: defaultdict(dict))
+    # event_id -> {"home": [(player_id, raw_value)], "away": [...]}: regulars who sat out that game
+    missing: dict[int, dict[str, list[tuple[int, float]]]] = field(default_factory=dict)
 
     def gs36(self, p: PState) -> float:
         return 36.0 * p.gmsc / p.mins if p.mins > 1 else 0.0
@@ -92,9 +94,12 @@ def build(games: pd.DataFrame, player_games: pd.DataFrame, repl: float) -> tuple
         miss = {"home": 0.0, "away": 0.0}
         if g.event_id in have_box:
             box = pg.get_group(g.event_id)
+            sat = {}
             for side, tid in (("home", g.home_id), ("away", g.away_id)):
                 played = set(box[(box.team_id == tid) & box.played]["athlete_id"])
-                miss[side] = sum(v for pid, v, _ in tr.regulars(tid) if pid not in played)
+                sat[side] = [(pid, v) for pid, v, _ in tr.regulars(tid) if pid not in played]
+                miss[side] = sum(v for _, v in sat[side])
+            tr.missing[g.event_id] = sat
             for tid in (g.home_id, g.away_id):
                 tr.record(g.event_id, tid, box[box.team_id == tid])
         out.append({"event_id": g.event_id, "miss_home": miss["home"], "miss_away": miss["away"]})

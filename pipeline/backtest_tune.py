@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import pandas as pd  # noqa: E402
 
-from nbapred import backtest as bt, players  # noqa: E402
+from nbapred import backtest as bt, players, selfcheck  # noqa: E402
 from nbapred.collect import ODDS_CSV, PLAYER_GAMES_CSV, load_games  # noqa: E402
 from nbapred.config import CURRENT_SEASON, DATA_DIR, DEFAULT_PARAMS, WEB_DATA_DIR  # noqa: E402
 
@@ -104,18 +104,36 @@ def main() -> None:
         print(f"  {m}: {len(preds[-1])} games  " + " ".join(f"{k}={p[k]}" for k in TUNED_KEYS), flush=True)
     preds = pd.concat(preds, ignore_index=True)
     preds0 = pd.concat(preds0, ignore_index=True)
+
+    # ---- self-correction from its own misses: test it day by day using only earlier games
+    sc = selfcheck.apply_sequential(preds)
+    raw = bt.score(sc)
+    mae_m = float((sc.pred_margin + sc.corr_margin - sc.margin).abs().mean())
+    mae_t = float((sc.pred_total + sc.corr_total - sc.total).abs().mean())
+    use_m, use_t = mae_m <= raw["margin_mae"], mae_t <= raw["total_mae"]
+    self_report = {"margin_mae_without": round(raw["margin_mae"], 3), "margin_mae_with": round(mae_m, 3),
+                   "total_mae_without": round(raw["total_mae"], 3), "total_mae_with": round(mae_t, 3),
+                   "margin_on": bool(use_m), "total_on": bool(use_t),
+                   "window": selfcheck.WINDOW, "shrink": selfcheck.SHRINK}
+    print("self-correction:", self_report)
+    if use_m:
+        sc["pred_margin"] = sc.pred_margin + sc.corr_margin
+    if use_t:
+        sc["pred_total"] = sc.pred_total + sc.corr_total
+    preds = sc.drop(columns=["corr_margin", "corr_total"])
     ms, ts = bt.residual_sigma(preds)
 
     # ---- live settings: tuned on the 12 months before now
     now = pd.Timestamp(datetime.now(timezone.utc))
     params = tuner.tune(now, previous) or previous
     params["margin_sigma"], params["total_sigma"] = round(ms, 2), round(ts, 2)
+    params["self_correct_margin"], params["self_correct_total"] = bool(use_m), bool(use_t)
     print("live settings:", {k: params[k] for k in TUNED_KEYS})
 
     report = {"generated_at": now.isoformat(), "params": params,
               "tuned_on": "the 12 months of games before each month (re-tuned monthly)",
               "tested_on": " + ".join(season_label(s) + (" to date" if s == CURRENT_SEASON else "") for s in TEST),
-              "monthly_settings": monthly, "seasons": {}}
+              "monthly_settings": monthly, "self_correction": self_report, "seasons": {}}
     for s in TEST:
         ps = preds[preds.season == s]
         if len(ps):

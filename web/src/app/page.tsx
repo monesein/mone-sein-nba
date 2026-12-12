@@ -18,11 +18,13 @@ export default function Home() {
         Each card shows the model&apos;s projected score, win chance, line and total next to {au ? `${book}'s` : "the bookmaker"} odds.{" "}
         <strong>✓ green</strong> = the model disagrees with the odds by at least {t.spread} pts on the line, {t.total} pts on the total or{" "}
         {Math.round(t.ml * 100)}% on win chance. <strong>★ gold</strong> = a bigger gap ({s.spread} pts, {s.total} pts or {Math.round(s.ml * 100)}%).
-        A gap is not an edge: in testing, flagged bets of every size lost money overall. See Performance for the track record.
+        A gap is not an edge: in testing, flagged bets of every size lost money overall. Open &ldquo;Why these predictions&rdquo; on any
+        card for the reasoning, and see Performance for how every past prediction turned out.
       </div>
       <Slate
         games={games.map((g) => ({
           ...g,
+          comps: undefined,
           news: { home: [], away: [] },
           market: g.market ? { ...g.market, books: [] } : null,
           injuries: {

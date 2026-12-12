@@ -47,6 +47,8 @@ export default function How() {
             <li>The Odds API free tier: {bookName(meta)} odds (500 credits a month, about 3 per update)</li>
             <li>Refreshed automatically several times each morning (Australian time) before games tip off</li>
             <li>Every Monday the model re-tunes its settings on the last 12 months of games, so it keeps up as the league changes</li>
+            <li>Self-check: after each game the model logs its own miss. If its recent predictions lean one way on average (for
+              example totals too low), new predictions are shifted back. Each part stays on only if it improved the backtest</li>
           </ul>
         </div>
         <div className="panel">

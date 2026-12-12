@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import pandas as pd  # noqa: E402
 
 import update_data  # noqa: E402
-from nbapred import collect, odds_au, players  # noqa: E402
+from nbapred import collect, explain, odds_au, players, selfcheck  # noqa: E402
 from nbapred.backtest import prepare  # noqa: E402
 from nbapred.config import (CURRENT_SEASON, DATA_DIR, DEFAULT_PARAMS, EDGE_ML_PROB,  # noqa: E402
                             EDGE_SPREAD_PTS, EDGE_TOTAL_PTS, WEB_DATA_DIR)
@@ -106,12 +106,81 @@ def grade(entry: dict, hs: float, as_: float) -> dict:
     return res
 
 
+def _rec() -> dict:
+    return {"bets": 0, "wins": 0, "losses": 0, "pushes": 0, "profit": 0.0}
+
+
+def _add(rec: dict, result: str, price: float | None) -> None:
+    rec["bets"] += 1
+    if result == "win":
+        rec["wins"] += 1
+        rec["profit"] += (price or 1.91) - 1
+    elif result == "loss":
+        rec["losses"] += 1
+        rec["profit"] -= 1
+    else:
+        rec["pushes"] += 1
+
+
+def _finish(rec: dict) -> dict:
+    n = rec["wins"] + rec["losses"]
+    return {**rec, "profit": round(rec["profit"], 2),
+            "win_pct": round(rec["wins"] / n, 4) if n else None,
+            "roi": round(rec["profit"] / rec["bets"], 4) if rec["bets"] else None}
+
+
+def market_margin(entry: dict) -> float | None:
+    sp = (entry.get("edges") or {}).get("spread")
+    if not sp:
+        return None
+    spread_home = sp["line"] if sp["side_is_home"] else -sp["line"]
+    return -spread_home
+
+
+def live_record(graded: list[dict]) -> dict:
+    """Live results of logged pre-tip predictions, in three groups: every prediction, ✓ only and ★ only."""
+    secs = {"all": {"spread": _rec(), "total": _rec()},
+            "check": {"ml": _rec(), "spread": _rec(), "total": _rec()},
+            "star": {"ml": _rec(), "spread": _rec(), "total": _rec()}}
+    errs = {"m": [], "mm": [], "t": [], "mt": []}
+    correct = 0
+    for x in graded:
+        res, e, m = x["result"], x.get("edges") or {}, x["model"]
+        correct += bool(res["winner_correct"])
+        am, at = res["home_score"] - res["away_score"], res["home_score"] + res["away_score"]
+        errs["m"].append(abs(am - m["margin"]))
+        errs["t"].append(abs(at - m["total"]))
+        mm = market_margin(x)
+        if mm is not None:
+            errs["mm"].append(abs(am - mm))
+        if e.get("total"):
+            errs["mt"].append(abs(at - e["total"]["line"]))
+        for kind in ("ml", "spread", "total"):
+            ed, r = e.get(kind), res.get(kind)
+            if not ed or not r:
+                continue
+            band = "star" if ed.get("strong") else "check" if ed.get("pick") else None
+            if kind != "ml":
+                _add(secs["all"][kind], r, ed.get("price"))
+            if band:
+                _add(secs[band][kind], r, ed.get("price"))
+
+    def avg(v):
+        return round(sum(v) / len(v), 2) if v else None
+
+    return {"games": len(graded), "winner": {"correct": correct, "games": len(graded)},
+            "margin_mae": avg(errs["m"]), "market_margin_mae": avg(errs["mm"]),
+            "total_mae": avg(errs["t"]), "market_total_mae": avg(errs["mt"]),
+            "sections": {s: {k: _finish(v) for k, v in d.items()} for s, d in secs.items()}}
+
+
 def main() -> None:
     update_data.main()
     params = dict(DEFAULT_PARAMS)
     if (DATA_DIR / "params.json").exists():
         params.update(json.loads((DATA_DIR / "params.json").read_text()))
     teams = {t["id"]: t for t in json.loads((DATA_DIR / "teams.json").read_text())}
+    abbr_of = {tid: t["abbr"] for tid, t in teams.items()}
     games = collect.load_games()
     pg = pd.read_csv(collect.PLAYER_GAMES_CSV)
     names = pd.read_csv(collect.PLAYERS_CSV).set_index("athlete_id")["name"].to_dict()
@@ -120,6 +189,26 @@ def main() -> None:
     now = pd.Timestamp(datetime.now(timezone.utc))
     team_ids = sorted(teams)
     ratings = fit(g, now, params, team_ids, CURRENT_SEASON)
+    book = odds_au.BOOK_LABEL
+    thr = {"spread": EDGE_SPREAD_PTS, "total": EDGE_TOTAL_PTS, "ml": EDGE_ML_PROB}
+    thr_strong = {"spread": 1.5 * EDGE_SPREAD_PTS, "total": 1.5 * EDGE_TOTAL_PTS, "ml": 1.6 * EDGE_ML_PROB}
+
+    # ---- grade finished games in the log, then measure the model's own recent misses
+    log = json.loads(PICK_LOG.read_text()) if PICK_LOG.exists() else {}
+    finals = games[games["final"]].set_index("event_id")
+    for eid, entry in log.items():
+        if "result" not in entry and int(eid) in finals.index:
+            row = finals.loc[int(eid)]
+            entry["result"] = grade(entry, float(row.home_score), float(row.away_score))
+    graded = sorted((dict(v, event_id=k) for k, v in log.items() if "result" in v), key=lambda x: x["date_utc"])
+    rm = [x["result"]["home_score"] - x["result"]["away_score"] - x["model"].get("margin_raw", x["model"]["margin"]) for x in graded]
+    rt = [x["result"]["home_score"] + x["result"]["away_score"] - x["model"].get("total_raw", x["model"]["total"]) for x in graded]
+    sc = selfcheck.state(rm, rt)
+    corr_m = sc["margin_corr"] if params.get("self_correct_margin") else 0.0
+    corr_t = sc["total_corr"] if params.get("self_correct_total") else 0.0
+    sc = {**sc, "margin_on": bool(params.get("self_correct_margin")), "total_on": bool(params.get("self_correct_total")),
+          "margin_applied": corr_m, "total_applied": corr_t}
+    print("self-check:", sc)
 
     # ---- upcoming games: anything not final that starts within the next 40 hours (or is live)
     up = g[(~g["final"]) & (g["date"] > now - pd.Timedelta(hours=4)) & (g["date"] < now + pd.Timedelta(hours=40))]
@@ -151,7 +240,8 @@ def main() -> None:
             impact = v * params["injury_k"] * po
             total_miss += impact
             p = tracker.players.get(i["athlete_id"])
-            rows.append({"name": i["name"], "pos": i["pos"], "status": i["status"], "short": i["short"], "long": i["long"],
+            rows.append({"athlete_id": i["athlete_id"], "name": i["name"], "pos": i["pos"], "status": i["status"],
+                         "short": i["short"], "long": i["long"],
                          "date": i["date"], "return_date": i.get("return_date"), "prob_out": po,
                          "value": round(v * params["injury_k"], 2), "impact": round(impact, 2),
                          "rotation": i["athlete_id"] in regs, "recent_share": round(sh, 2),
@@ -165,7 +255,6 @@ def main() -> None:
                 "off": r1(ratings.off(tid)), "def": r1(ratings.deff(tid)), "net": r1(ratings.off(tid) + ratings.deff(tid)),
                 "rest_days": int(rest), "b2b": rest == 0}
 
-    log = json.loads(PICK_LOG.read_text()) if PICK_LOG.exists() else {}
     out_games = []
     for r in up.itertuples():
         home, away = teams[r.home_id], teams[r.away_id]
@@ -173,8 +262,12 @@ def main() -> None:
         inj_a, miss_a = team_injuries(r.away_id)
         po = r.season_type == 3
         base_h, base_a = ratings.predict_pts(r.home_id, r.away_id, bool(r.neutral), r.rest_home, r.rest_away, playoff=po)
-        hp, ap = ratings.predict_pts(r.home_id, r.away_id, bool(r.neutral), r.rest_home, r.rest_away, miss_h, miss_a, playoff=po)
-        margin, total = hp - ap, hp + ap
+        hp_raw, ap_raw = ratings.predict_pts(r.home_id, r.away_id, bool(r.neutral), r.rest_home, r.rest_away, miss_h, miss_a, playoff=po)
+        comps = explain.components(ratings, r.home_id, r.away_id, bool(r.neutral), r.rest_home, r.rest_away, miss_h, miss_a, po)
+        comps["margin"]["self_correction"], comps["total"]["self_correction"] = round(corr_m, 2), round(corr_t, 2)
+        margin, total = hp_raw - ap_raw + corr_m, hp_raw + ap_raw + corr_t
+        hp, ap = (total + margin) / 2, (total - margin) / 2
+        assert abs(sum(comps["margin"].values()) - margin) < 0.1 and abs(sum(comps["total"].values()) - total) < 0.1
         p_home = norm_cdf(margin / params["margin_sigma"])
         au = None
         if au_events:
@@ -184,30 +277,70 @@ def main() -> None:
         mkt = market_view(au, None if au_events else espn_up.get(r.event_id))
         e = edges(margin, total, p_home, mkt, params, home, away)
         f = ratings.fixed()
+        hb, ab = team_block(r.home_id, r.rest_home), team_block(r.away_id, r.rest_away)
+        why = explain.why(hb, ab, comps, margin, total, p_home, mkt, e, inj_h, inj_a,
+                          book if (mkt or {}).get("source") == "au" else "The market", thr, thr_strong)
         game = {
             "id": int(r.event_id), "date_utc": r.date_utc, "status": r.status, "neutral": bool(r.neutral),
-            "home": team_block(r.home_id, r.rest_home), "away": team_block(r.away_id, r.rest_away),
+            "home": hb, "away": ab,
             "model": {"home_pts": r1(hp), "away_pts": r1(ap), "margin": r1(margin), "total": r1(total),
+                      "margin_raw": r1(hp_raw - ap_raw), "total_raw": r1(hp_raw + ap_raw),
                       "home_win_prob": round(p_home, 3), "home_line": r1(-margin),
                       "base_margin": r1(base_h - base_a), "base_total": r1(base_h + base_a),
                       "injury_home": round(miss_h, 2), "injury_away": round(miss_a, 2),
                       "hca": 0 if r.neutral else r1(f["hca"])},
+            "comps": comps, "why": why,
             "market": mkt, "edges": e,
             "injuries": {"home": inj_h, "away": inj_a},
             "news": {"home": news.get(r.home_id, []), "away": news.get(r.away_id, [])},
         }
         out_games.append(game)
         if r.status == "STATUS_SCHEDULED":  # keep the latest pre-tip prediction for grading
+            assumed = [{"athlete_id": i["athlete_id"], "name": i["name"], "team": t["abbr"], "status": i["status"],
+                        "prob_out": i["prob_out"], "impact": i["impact"]}
+                       for t, rows in ((home, inj_h), (away, inj_a)) for i in rows if i["rotation"] and i["athlete_id"]]
             log[str(r.event_id)] = {"date_utc": r.date_utc, "home": home["abbr"], "away": away["abbr"],
-                                    "model": game["model"], "edges": e, "market_source": (mkt or {}).get("source"),
+                                    "model": game["model"], "comps": comps, "why": why, "edges": e,
+                                    "ratings": {"home": hb["net"], "away": ab["net"]},
+                                    "injuries": assumed, "market_source": (mkt or {}).get("source"),
                                     "logged_at": now.isoformat()}
 
-    # ---- grade finished games in the log
-    finals = games[games["final"]].set_index("event_id")
-    for eid, entry in log.items():
-        if "result" not in entry and int(eid) in finals.index:
-            row = finals.loc[int(eid)]
-            entry["result"] = grade(entry, float(row.home_score), float(row.away_score))
+    # ---- post-match reviews for graded games
+    todo = [k for k, v in log.items() if "result" in v and (v.get("review") or {}).get("v") != explain.REVIEW_VERSION
+            and int(k) in finals.index]
+    if todo:
+        pgd = pg.merge(games[["event_id", "date"]], on="event_id").sort_values("date")
+        pl = pgd[pgd["played"]].copy()
+        grp = pl.groupby("athlete_id")
+        pl["avg_pts"] = grp["pts"].transform(lambda s: s.shift(1).rolling(10, min_periods=3).mean())
+        pl["avg_min"] = grp["min"].transform(lambda s: s.shift(1).rolling(10, min_periods=3).mean())
+        avg = pl.set_index(["event_id", "athlete_id"])[["avg_pts", "avg_min"]]
+        box_by_game = pg.groupby("event_id")
+        for k in todo:
+            entry, row = log[k], finals.loc[int(k)]
+            eid = int(k)
+            box = []
+            if eid in box_by_game.groups:
+                for b in box_by_game.get_group(eid).itertuples():
+                    a = avg.loc[(eid, b.athlete_id)] if (eid, b.athlete_id) in avg.index else None
+                    box.append({"athlete_id": int(b.athlete_id), "name": names.get(b.athlete_id, str(b.athlete_id)),
+                                "team": abbr_of.get(int(b.team_id), ""), "played": bool(b.played), "min": float(b.min),
+                                "pts": float(b.pts),
+                                "avg_pts": None if a is None or pd.isna(a["avg_pts"]) else float(a["avg_pts"]),
+                                "avg_min": None if a is None or pd.isna(a["avg_min"]) else float(a["avg_min"])})
+            sat = {side: [(pid, v * params["injury_k"]) for pid, v in lst]
+                   for side, lst in tracker.missing.get(eid, {}).items()}
+            tip = row.date
+            rb = fit(g, tip - pd.Timedelta(minutes=1), params, team_ids, int(row.season))
+            ra = fit(g, tip + pd.Timedelta(hours=10), params, team_ids, int(row.season))
+
+            def net(rt, tid):
+                return round(rt.off(tid) + rt.deff(tid), 1)
+
+            rats = {"home": (net(rb, row.home_id), net(ra, row.home_id)), "away": (net(rb, row.away_id), net(ra, row.away_id))}
+            entry["review"] = explain.review(entry, float(row.home_score), float(row.away_score), params["margin_sigma"],
+                                             sat, entry.get("injuries"), box, rats, sc, names)
+        print(f"wrote {len(todo)} post-match reviews")
     PICK_LOG.write_text(json.dumps(log, indent=1), encoding="utf-8")
 
     # ---- season-to-date team table
@@ -230,35 +363,33 @@ def main() -> None:
     for i, t in enumerate(table):
         t["rank"] = i + 1
 
-    graded = [dict(v, event_id=k) for k, v in log.items() if "result" in v]
-    graded.sort(key=lambda x: x["date_utc"], reverse=True)
-
-    def tally(kind: str, picks_only: bool) -> dict:
-        w = l = p = 0
-        for x in graded:
-            e = (x.get("edges") or {}).get(kind)
-            res = x["result"].get(kind)
-            if not e or not res or (picks_only and not e.get("pick")):
-                continue
-            w += res == "win"; l += res == "loss"; p += res == "push"
-        return {"wins": w, "losses": l, "pushes": p}
-
-    results = {"winner": {"correct": sum(1 for x in graded if x["result"]["winner_correct"]), "games": len(graded)},
-               "picks": {k: tally(k, True) for k in ("spread", "total", "ml")},
-               "all_leans": {k: tally(k, False) for k in ("spread", "total", "ml")},
-               "recent": graded[:60]}
+    # ---- live record and review pages
+    graded = sorted((dict(v, event_id=k) for k, v in log.items() if "result" in v), key=lambda x: x["date_utc"], reverse=True)
+    logos = {t["abbr"]: t["logo"] for t in teams.values()}
+    rows, reviews = [], {}
+    for x in graded:
+        rv = x.get("review") or {}
+        res = x["result"]
+        rows.append({"id": int(x["event_id"]), "date_utc": x["date_utc"], "home": x["home"], "away": x["away"],
+                     "home_score": res["home_score"], "away_score": res["away_score"],
+                     "pred_home": x["model"]["home_pts"], "pred_away": x["model"]["away_pts"],
+                     "winner": rv.get("winner"), "line": rv.get("line"), "total": rv.get("total")})
+        reviews[str(x["event_id"])] = {"id": int(x["event_id"]), "date_utc": x["date_utc"],
+                                       "home": {"abbr": x["home"], "logo": logos.get(x["home"])},
+                                       "away": {"abbr": x["away"], "logo": logos.get(x["away"])},
+                                       "result": res, "model": x["model"], "why_before": x.get("why"),
+                                       "comps": x.get("comps"), "edges": x.get("edges"), "review": rv}
+    results = {"live": live_record(graded), "self_check": sc, "games": rows}
 
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
     meta = {"generated_at": now.isoformat(), "season": f"{CURRENT_SEASON-1}-{str(CURRENT_SEASON)[2:]}",
-            "odds_source": "au" if au_events else "espn", "odds_book": odds_au.BOOK_LABEL if au_events else None,
-            "odds_meta": au_meta, "params": params,
-            "thresholds": {"spread": EDGE_SPREAD_PTS, "total": EDGE_TOTAL_PTS, "ml": EDGE_ML_PROB},
-            "thresholds_strong": {"spread": 1.5 * EDGE_SPREAD_PTS, "total": 1.5 * EDGE_TOTAL_PTS, "ml": 1.6 * EDGE_ML_PROB},
+            "odds_source": "au" if au_events else "espn", "odds_book": book if au_events else None,
+            "odds_meta": au_meta, "params": params, "thresholds": thr, "thresholds_strong": thr_strong,
             "fixed_effects": {k: r1(v) for k, v in ratings.fixed().items()}}
     for name, obj in (("predictions", {"meta": meta, "games": out_games}), ("ratings", {"meta": meta, "teams": table}),
-                      ("results", {"meta": meta, **results})):
+                      ("results", {"meta": meta, **results}), ("reviews", reviews)):
         (WEB_DATA_DIR / f"{name}.json").write_text(json.dumps(obj, indent=1, default=str), encoding="utf-8")
-    print(f"wrote {len(out_games)} games -> {WEB_DATA_DIR}")
+    print(f"wrote {len(out_games)} games, {len(rows)} graded -> {WEB_DATA_DIR}")
 
 
 if __name__ == "__main__":

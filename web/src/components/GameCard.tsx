@@ -1,7 +1,14 @@
 import Link from "next/link";
 import LocalTime from "./LocalTime";
 import type { Edge, Game } from "@/lib/types";
-import { line, pct, price, signed } from "@/lib/data";
+import { line, pct, price, signed } from "@/lib/format";
+
+const SUFFIX = /^(jr\.?|sr\.?|ii|iii|iv|v)$/i;
+const lastName = (full: string) => {
+  const parts = full.split(" ");
+  while (parts.length > 1 && SUFFIX.test(parts[parts.length - 1])) parts.pop();
+  return parts[parts.length - 1];
+};
 
 function BetCell({ label, model, market, edge, pickText }: { label: string; model: string; market: string; edge?: Edge; pickText?: string }) {
   const cls = edge?.strong && edge.pick ? "bet strong" : edge?.pick ? "bet pick" : "bet";
@@ -40,7 +47,8 @@ export default function GameCard({ g }: { g: Game }) {
   const mktWin = g.market?.ml_home_prob;
 
   return (
-    <Link href={`/game/${g.id}`} className="card">
+    <div className="card">
+    <Link href={`/game/${g.id}`} className="card-link">
       <div className="card-top">
         <span><LocalTime iso={g.date_utc} /></span>
         <span className="row" style={{ gap: 6 }}>
@@ -88,11 +96,22 @@ export default function GameCard({ g }: { g: Game }) {
         <div className="card-foot">
           {keyInj.map((i) => (
             <span key={i.name} className={`inj-chip ${i.prob_out < 0.8 ? "q" : ""}`} title={i.short}>
-              {i.t} {i.name.split(" ").slice(-1)[0]} · {i.status}
+              {i.t} {lastName(i.name)} · {i.status}
             </span>
           ))}
         </div>
       ) : null}
     </Link>
+      {g.why ? (
+        <details className="why">
+          <summary>Why these predictions</summary>
+          <dl>
+            <dt>Winner</dt><dd>{g.why.winner}</dd>
+            <dt>Line</dt><dd>{g.why.line}</dd>
+            <dt>Total</dt><dd>{g.why.total}</dd>
+          </dl>
+        </details>
+      ) : null}
+    </div>
   );
 }
