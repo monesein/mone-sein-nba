@@ -1,4 +1,143 @@
 {
+ "401910098": {
+  "id": 401910098,
+  "date_utc": "2026-12-13T20:00Z",
+  "home": {
+   "abbr": "BKN",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+  },
+  "away": {
+   "abbr": "BOS",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+  },
+  "result": {
+   "home_score": 105.0,
+   "away_score": 115.0,
+   "winner_correct": true,
+   "spread": "win",
+   "total": "win",
+   "ml": "win"
+  },
+  "model": {
+   "home_pts": 102.2,
+   "away_pts": 112.6,
+   "margin": -10.5,
+   "total": 214.8,
+   "margin_raw": -10.5,
+   "total_raw": 214.2,
+   "home_win_prob": 0.235,
+   "home_line": 10.5,
+   "base_margin": -10.6,
+   "base_total": 214.5,
+   "injury_home": 0.56,
+   "injury_away": 0.71,
+   "hca": 1.4
+  },
+  "why_before": {
+   "winner": "Celtics rate +7.0 per game vs Nets -5.2, so BOS is 12.2 pts better on a neutral floor. Home court adds 1.4 for BKN. Injuries: BKN without Wagner (out), Nelson (out); BOS without George (out), Queta (out), Pritchard (out) - they roughly cancel out. Expected result: BOS by 10.5, which makes a 77% win chance. Sportsbet gives BOS 71%. The model rates BOS 6% higher than Sportsbet does (\u2713 gap), so its value side is BOS at 1.35.",
+   "line": "Model line BOS -10.5; Sportsbet BOS -7.5. The model expects Celtics to win by 3.0 more than Sportsbet's line, so its side is BOS -7.5 (it gives that 58% to cover). Small gap (3.0 pts), no mark: just a lean.",
+   "total": "Model 214.8 vs Sportsbet 214.5, so it leans Over by 0.3 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.2, offenses -3.4 (BKN offense -1.7, BOS offense -1.7), defenses -5.3 (BKN defense +3.5, BOS defense -8.7; a good defense lowers the total), recent league scoring trend -2.4, home/rest +1.4, injuries -0.2, self-correction +0.6 = 214.8."
+  },
+  "comps": {
+   "margin": {
+    "strength": -12.18,
+    "home_court": 1.38,
+    "rest": 0.18,
+    "injuries": 0.16,
+    "self_correction": 0.0
+   },
+   "total": {
+    "league": 224.22,
+    "trend": -2.43,
+    "offense": -3.41,
+    "defense": -5.26,
+    "home_court": 1.38,
+    "rest": 0.0,
+    "injuries": -0.25,
+    "playoff": 0.0,
+    "self_correction": 0.58
+   }
+  },
+  "edges": {
+   "spread": {
+    "side": "BOS",
+    "side_is_home": false,
+    "line": -7.5,
+    "edge_pts": 3.0,
+    "prob": 0.581,
+    "price": 1.9,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Over",
+    "line": 214.5,
+    "edge_pts": 0.3,
+    "prob": 0.507,
+    "price": 1.93,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "BOS",
+    "side_is_home": false,
+    "prob": 0.765,
+    "market_prob": 0.71,
+    "edge": 0.055,
+    "price": 1.35,
+    "book": "Sportsbet",
+    "ev": 0.033,
+    "pick": true,
+    "strong": false
+   }
+  },
+  "review": {
+   "v": 3,
+   "winner": {
+    "pick": "BOS",
+    "prob": 0.765,
+    "correct": true,
+    "text": "Picked BOS (76%). BOS won by 10. Value side BOS @ 1.35 (\u2713): won.",
+    "value_bet": {
+     "side": "BOS",
+     "price": 1.35,
+     "mark": "\u2713",
+     "result": "win"
+    }
+   },
+   "line": {
+    "side": "BOS",
+    "line": -7.5,
+    "mark": "",
+    "result": "win",
+    "by": 2.5,
+    "text": "Side BOS -7.5. BOS won by 10, so it covered by 2.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 214.5,
+    "mark": "",
+    "result": "win",
+    "by": 5.5,
+    "text": "Side Over 214.5. Final total 220, so it won by 5.5."
+   },
+   "why": [
+    "Predicted BKN 102.2-112.6 BOS; final BKN 105-115 BOS. The margin was off by 0.5 pts: very close to the prediction.",
+    "Surprise absence: Michael Porter Jr. (BKN) didn't play and wasn't listed as out (worth about 1.4 pts to BKN).",
+    "Jordan Poole (BKN) scored 3, 13 below his recent average of 16.",
+    "Jayson Tatum (BOS) scored 36, 11 above his recent average of 25."
+   ],
+   "adjust": [
+    "Team ratings after this game: BKN -5.2 -> -5.1, BOS +7.0 -> +6.9. Every result pulls the ratings toward what actually happened (recent games count most).",
+    "Absences that weren't on the injury report can't be priced in beforehand. From the next game the model uses the updated report and who actually played.",
+    "Unusual individual games nudge that player's value, which changes how much his future absences matter.",
+    "Self-check: this game's misses (+0.5 on the home margin, +5.8 on the total) go into the model's error log. If its recent predictions lean one way on average, new predictions are shifted back (see the self-check on the Performance page).",
+    "Every Monday the model also re-tunes its settings on the last 12 months of games, this one included."
+   ]
+  }
+ },
  "401910097": {
   "id": 401910097,
   "date_utc": "2026-12-13T03:00Z",
