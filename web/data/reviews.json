@@ -1,4 +1,136 @@
 {
+ "401910090": {
+  "id": 401910090,
+  "date_utc": "2026-12-12T22:00Z",
+  "home": {
+   "abbr": "MEM",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+  },
+  "away": {
+   "abbr": "MIL",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
+  },
+  "result": {
+   "home_score": 136.0,
+   "away_score": 103.0,
+   "winner_correct": true,
+   "spread": "win",
+   "total": "loss",
+   "ml": "win"
+  },
+  "model": {
+   "home_pts": 118.3,
+   "away_pts": 107.9,
+   "margin": 10.4,
+   "total": 226.1,
+   "margin_raw": 10.4,
+   "total_raw": 225.7,
+   "home_win_prob": 0.763,
+   "home_line": -10.4,
+   "base_margin": 11.6,
+   "base_total": 226.0,
+   "injury_home": 1.22,
+   "injury_away": 0.0,
+   "hca": 1.5
+  },
+  "why_before": {
+   "winner": "Grizzlies rate +3.6 per game vs Bucks -7.0, so MEM is 10.6 pts better on a neutral floor. Home court adds 1.5 for MEM. Extra rest is worth 0.5 to MIL. Injuries: MEM without Jerome (out); MIL without Trent (day-to-day), Kuzma (out), Turner (out) - net effect 1.2 pts to MIL. Expected result: MEM by 10.4, which makes a 76% win chance. Sportsbet gives MEM 75%.",
+   "line": "Model line MEM -10.4; Sportsbet MEM -8.5. The model expects Grizzlies to win by 1.9 more than Sportsbet's line, so its side is MEM -8.5 (it gives that 55% to cover). Small gap (1.9 pts), no mark: just a lean.",
+   "total": "Model 226.1 vs Sportsbet 226.5, so it leans Under by 0.4 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.1, offenses -0.1 (MEM offense +0.9, MIL offense -1.0), defenses +3.4 (MEM defense -2.6, MIL defense +6.0; a good defense lowers the total), recent league scoring trend -2.9, home/rest +1.5, injuries -0.2, self-correction +0.4 = 226.1."
+  },
+  "comps": {
+   "margin": {
+    "strength": 10.59,
+    "home_court": 1.48,
+    "rest": -0.49,
+    "injuries": -1.22,
+    "self_correction": 0.0
+   },
+   "total": {
+    "league": 224.08,
+    "trend": -2.88,
+    "offense": -0.07,
+    "defense": 3.38,
+    "home_court": 1.48,
+    "rest": 0.0,
+    "injuries": -0.24,
+    "playoff": 0.0,
+    "self_correction": 0.4
+   }
+  },
+  "edges": {
+   "spread": {
+    "side": "MEM",
+    "side_is_home": true,
+    "line": -8.5,
+    "edge_pts": 1.9,
+    "prob": 0.551,
+    "price": 1.92,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "total": {
+    "side": "Under",
+    "line": 226.5,
+    "edge_pts": 0.4,
+    "prob": 0.508,
+    "price": 1.91,
+    "book": "Sportsbet",
+    "pick": false,
+    "strong": false
+   },
+   "ml": {
+    "side": "MEM",
+    "side_is_home": true,
+    "prob": 0.763,
+    "market_prob": 0.75,
+    "edge": 0.013,
+    "price": 1.28,
+    "book": "Sportsbet",
+    "ev": -0.023,
+    "pick": false,
+    "strong": false
+   }
+  },
+  "review": {
+   "v": 3,
+   "winner": {
+    "pick": "MEM",
+    "prob": 0.763,
+    "correct": true,
+    "text": "Picked MEM (76%). MEM won by 33."
+   },
+   "line": {
+    "side": "MEM",
+    "line": -8.5,
+    "mark": "",
+    "result": "win",
+    "by": 24.5,
+    "text": "Side MEM -8.5. MEM won by 33, so it covered by 24.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 226.5,
+    "mark": "",
+    "result": "loss",
+    "by": 12.5,
+    "text": "Side Under 226.5. Final total 239, so it lost by 12.5."
+   },
+   "why": [
+    "Predicted MEM 118.3-107.9 MIL; final MEM 136-103 MIL. The margin was off by 22.6 pts: a big miss.",
+    "Most of the difference came from MEM scoring 136 vs 118 expected (+18); MIL was -5 vs expected.",
+    "Zach Edey (MEM) scored 19, 10 above his recent average of 9.",
+    "Jaime Jaquez Jr. (MIL) scored 22, 10 above his recent average of 12."
+   ],
+   "adjust": [
+    "Team ratings after this game: MEM +3.6 -> +4.4, MIL -7.0 -> -7.8. Every result pulls the ratings toward what actually happened (recent games count most).",
+    "Unusual individual games nudge that player's value, which changes how much his future absences matter.",
+    "Self-check: this game's misses (+22.6 on the home margin, +13.3 on the total) go into the model's error log. If its recent predictions lean one way on average, new predictions are shifted back (see the self-check on the Performance page).",
+    "Every Monday the model also re-tunes its settings on the last 12 months of games, this one included."
+   ]
+  }
+ },
  "401909456": {
   "id": 401909456,
   "date_utc": "2026-12-12T01:00Z",
