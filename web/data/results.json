@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T22:52:56.823621+00:00",
+  "generated_at": "2026-12-14T00:23:34.299323+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "347",
-   "used": "153",
-   "fetched_at": "2026-12-13T22:52:57.073358+00:00"
+   "remaining": "344",
+   "used": "156",
+   "fetched_at": "2026-12-14T00:23:34.489413+00:00"
   },
   "params": {
    "half_life_days": 60,
@@ -43,34 +43,34 @@
   }
  },
  "live": {
-  "games": 54,
+  "games": 55,
   "winner": {
-   "correct": 32,
-   "games": 54
+   "correct": 33,
+   "games": 55
   },
-  "margin_mae": 11.66,
-  "market_margin_mae": 11.44,
-  "total_mae": 15.11,
-  "market_total_mae": 14.48,
+  "margin_mae": 11.51,
+  "market_margin_mae": 11.28,
+  "total_mae": 14.9,
+  "market_total_mae": 14.3,
   "sections": {
    "all": {
     "spread": {
-     "bets": 54,
+     "bets": 55,
      "wins": 25,
-     "losses": 29,
+     "losses": 30,
      "pushes": 0,
-     "profit": -6.64,
-     "win_pct": 0.463,
-     "roi": -0.123
+     "profit": -7.64,
+     "win_pct": 0.4545,
+     "roi": -0.1389
     },
     "total": {
-     "bets": 54,
-     "wins": 23,
+     "bets": 55,
+     "wins": 24,
      "losses": 31,
      "pushes": 0,
-     "profit": -10.19,
-     "win_pct": 0.4259,
-     "roi": -0.1887
+     "profit": -9.3,
+     "win_pct": 0.4364,
+     "roi": -0.1691
     }
    },
    "check": {
@@ -134,17 +134,49 @@
   }
  },
  "self_check": {
-  "n": 54,
-  "margin_bias": -0.4,
-  "total_bias": 1.75,
-  "margin_corr": -0.14,
-  "total_corr": 0.61,
+  "n": 55,
+  "margin_bias": -0.34,
+  "total_bias": 1.79,
+  "margin_corr": -0.12,
+  "total_corr": 0.64,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.61
+  "total_applied": 0.64
  },
  "games": [
+  {
+   "id": 401910099,
+   "date_utc": "2026-12-13T20:30Z",
+   "home": "OKC",
+   "away": "TOR",
+   "home_score": 116.0,
+   "away_score": 110.0,
+   "pred_home": 112.7,
+   "pred_away": 110.0,
+   "winner": {
+    "pick": "OKC",
+    "prob": 0.576,
+    "correct": true,
+    "text": "Picked OKC (58%). OKC won by 6."
+   },
+   "line": {
+    "side": "TOR",
+    "line": 3.5,
+    "mark": "",
+    "result": "loss",
+    "by": 2.5,
+    "text": "Side TOR +3.5. OKC won by 6, so it missed by 2.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 221.5,
+    "mark": "",
+    "result": "win",
+    "by": 4.5,
+    "text": "Side Over 221.5. Final total 226, so it won by 4.5."
+   }
+  },
   {
    "id": 401910098,
    "date_utc": "2026-12-13T20:00Z",
