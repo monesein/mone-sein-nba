@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T14:45:17.989506+00:00",
+  "generated_at": "2026-12-14T20:05:28.928996+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "341",
-   "used": "159",
-   "fetched_at": "2026-12-14T14:45:18.165889+00:00"
+   "remaining": "338",
+   "used": "162",
+   "fetched_at": "2026-12-14T20:05:29.199746+00:00"
   },
   "params": {
-   "half_life_days": 60,
+   "half_life_days": 90,
    "ridge": 4,
-   "prior_season_weight": 1.0,
+   "prior_season_weight": 0.7,
    "injury_k": 0.5,
    "injury_repl": 12.0,
    "drift_half_life_days": 7,
-   "margin_sigma": 14.47,
-   "total_sigma": 18.82,
+   "margin_sigma": 14.46,
+   "total_sigma": 18.83,
    "self_correct_margin": false,
    "self_correct_total": true
   },
@@ -35,11 +35,11 @@
   "fixed_effects": {
    "mu": 110.9,
    "hca": 1.5,
-   "b2b_off": 0.2,
-   "b2b_def": 1.2,
-   "rest_adv": 0.2,
-   "playoff": -2.8,
-   "drift": -1.1
+   "b2b_off": 0.1,
+   "b2b_def": 1.1,
+   "rest_adv": 0.3,
+   "playoff": -3.2,
+   "drift": -1.5
   }
  },
  "teams": [
@@ -49,16 +49,15 @@
    "name": "San Antonio Spurs",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
    "color": "#000000",
-   "off": 2.8,
+   "off": 3.0,
    "def": 4.6,
-   "net": 7.4,
+   "net": 7.6,
    "wins": 21,
    "losses": 6,
    "last10": "7-3",
    "ppg": 116.0,
    "oppg": 106.3,
    "injured_out": [
-    "Dylan Harper",
     "De'Aaron Fox",
     "Keldon Johnson",
     "Jayden Quaintance"
@@ -80,9 +79,9 @@
    "ppg": 110.8,
    "oppg": 102.1,
    "injured_out": [
-    "Neemias Queta",
-    "Paul George",
-    "Payton Pritchard"
+    "Mitchell Robinson",
+    "Payton Pritchard",
+    "Jayson Tatum"
    ],
    "rank": 2
   },
@@ -92,15 +91,17 @@
    "name": "Houston Rockets",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
    "color": "#ce0e2d",
-   "off": 3.2,
-   "def": 2.8,
+   "off": 2.7,
+   "def": 3.2,
    "net": 6.0,
    "wins": 19,
    "losses": 6,
    "last10": "8-2",
    "ppg": 118.3,
    "oppg": 109.5,
-   "injured_out": [],
+   "injured_out": [
+    "Fred VanVleet"
+   ],
    "rank": 3
   },
   {
@@ -109,43 +110,22 @@
    "name": "Minnesota Timberwolves",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
    "color": "#266092",
-   "off": 2.0,
-   "def": 3.5,
-   "net": 5.5,
+   "off": 1.9,
+   "def": 3.4,
+   "net": 5.4,
    "wins": 19,
    "losses": 7,
    "last10": "8-2",
    "ppg": 115.8,
    "oppg": 106.9,
    "injured_out": [
-    "LaMelo Ball",
     "Jaylen Clark",
+    "Terrence Shannon Jr.",
+    "LaMelo Ball",
     "Donte DiVincenzo",
     "Anthony Edwards"
    ],
    "rank": 4
-  },
-  {
-   "id": 29,
-   "abbr": "MEM",
-   "name": "Memphis Grizzlies",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-   "color": "#5d76a9",
-   "off": 1.5,
-   "def": 2.9,
-   "net": 4.4,
-   "wins": 17,
-   "losses": 9,
-   "last10": "5-5",
-   "ppg": 115.6,
-   "oppg": 108.3,
-   "injured_out": [
-    "Ty Jerome",
-    "Cameron Boozer",
-    "GG Jackson",
-    "Richie Saunders"
-   ],
-   "rank": 5
   },
   {
    "id": 8,
@@ -153,20 +133,42 @@
    "name": "Detroit Pistons",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
    "color": "#1d428a",
-   "off": -1.1,
-   "def": 5.1,
-   "net": 4.0,
+   "off": -0.9,
+   "def": 5.3,
+   "net": 4.4,
    "wins": 15,
    "losses": 9,
    "last10": "5-5",
    "ppg": 110.9,
    "oppg": 106.2,
    "injured_out": [
-    "Paul Reed",
     "Javonte Green",
+    "Paul Reed",
     "Jalen Duren",
     "Cade Cunningham",
     "Taurean Prince"
+   ],
+   "rank": 5
+  },
+  {
+   "id": 25,
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+   "color": "#007ac1",
+   "off": 1.0,
+   "def": 2.7,
+   "net": 3.8,
+   "wins": 13,
+   "losses": 12,
+   "last10": "4-6",
+   "ppg": 113.2,
+   "oppg": 110.7,
+   "injured_out": [
+    "Jalen Williams",
+    "Thomas Sorber",
+    "Cason Wallace",
+    "Chet Holmgren"
    ],
    "rank": 6
   },
@@ -176,9 +178,9 @@
    "name": "Los Angeles Lakers",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
    "color": "#552583",
-   "off": 2.9,
-   "def": 0.8,
-   "net": 3.7,
+   "off": 2.8,
+   "def": 0.9,
+   "net": 3.6,
    "wins": 18,
    "losses": 6,
    "last10": "6-4",
@@ -190,14 +192,57 @@
    "rank": 7
   },
   {
+   "id": 29,
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+   "color": "#5d76a9",
+   "off": 1.4,
+   "def": 2.0,
+   "net": 3.5,
+   "wins": 17,
+   "losses": 9,
+   "last10": "5-5",
+   "ppg": 115.6,
+   "oppg": 108.3,
+   "injured_out": [
+    "Karim Lopez",
+    "Ty Jerome",
+    "Cameron Boozer",
+    "GG Jackson",
+    "Richie Saunders"
+   ],
+   "rank": 8
+  },
+  {
+   "id": 18,
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+   "color": "#1d428a",
+   "off": -2.6,
+   "def": 5.9,
+   "net": 3.3,
+   "wins": 13,
+   "losses": 12,
+   "last10": "4-6",
+   "ppg": 109.2,
+   "oppg": 106.2,
+   "injured_out": [
+    "Miles McBride",
+    "Jordan Clarkson"
+   ],
+   "rank": 9
+  },
+  {
    "id": 22,
    "abbr": "POR",
    "name": "Portland Trail Blazers",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
    "color": "#e03a3e",
-   "off": 0.9,
+   "off": 0.8,
    "def": 2.0,
-   "net": 2.9,
+   "net": 2.8,
    "wins": 15,
    "losses": 10,
    "last10": "5-5",
@@ -209,49 +254,6 @@
     "Vit Krejci",
     "Shaedon Sharpe"
    ],
-   "rank": 8
-  },
-  {
-   "id": 25,
-   "abbr": "OKC",
-   "name": "Oklahoma City Thunder",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-   "color": "#007ac1",
-   "off": 0.7,
-   "def": 2.1,
-   "net": 2.8,
-   "wins": 13,
-   "losses": 12,
-   "last10": "4-6",
-   "ppg": 113.2,
-   "oppg": 110.7,
-   "injured_out": [
-    "Isaiah Hartenstein",
-    "Jalen Williams",
-    "Thomas Sorber",
-    "Cason Wallace",
-    "Chet Holmgren"
-   ],
-   "rank": 9
-  },
-  {
-   "id": 18,
-   "abbr": "NY",
-   "name": "New York Knicks",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-   "color": "#1d428a",
-   "off": -3.0,
-   "def": 5.5,
-   "net": 2.5,
-   "wins": 13,
-   "losses": 12,
-   "last10": "4-6",
-   "ppg": 109.2,
-   "oppg": 106.2,
-   "injured_out": [
-    "Miles McBride",
-    "Jordan Clarkson"
-   ],
    "rank": 10
   },
   {
@@ -260,9 +262,9 @@
    "name": "Miami Heat",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
    "color": "#98002e",
-   "off": 5.1,
-   "def": -3.2,
-   "net": 1.9,
+   "off": 5.2,
+   "def": -3.4,
+   "net": 1.8,
    "wins": 16,
    "losses": 8,
    "last10": "8-2",
@@ -277,9 +279,9 @@
    "name": "Atlanta Hawks",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
    "color": "#c8102e",
-   "off": 1.3,
-   "def": 0.5,
-   "net": 1.8,
+   "off": 1.5,
+   "def": 0.2,
+   "net": 1.7,
    "wins": 15,
    "losses": 9,
    "last10": "7-3",
@@ -301,16 +303,16 @@
    "name": "Toronto Raptors",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
    "color": "#d91244",
-   "off": 1.1,
-   "def": 0.5,
-   "net": 1.6,
+   "off": 0.9,
+   "def": 0.8,
+   "net": 1.7,
    "wins": 10,
    "losses": 14,
    "last10": "5-5",
    "ppg": 113.2,
    "oppg": 112.0,
    "injured_out": [
-    "Collin Murray-Boyles",
+    "RJ Barrett",
     "Trayce Jackson-Davis"
    ],
    "rank": 13
@@ -321,9 +323,9 @@
    "name": "Golden State Warriors",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
    "color": "#fdb927",
-   "off": 0.2,
-   "def": 1.3,
-   "net": 1.5,
+   "off": 0.1,
+   "def": 1.2,
+   "net": 1.3,
    "wins": 14,
    "losses": 10,
    "last10": "6-4",
@@ -337,34 +339,13 @@
    "rank": 14
   },
   {
-   "id": 6,
-   "abbr": "DAL",
-   "name": "Dallas Mavericks",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-   "color": "#0064b1",
-   "off": 0.7,
-   "def": -0.1,
-   "net": 0.6,
-   "wins": 13,
-   "losses": 10,
-   "last10": "6-4",
-   "ppg": 112.7,
-   "oppg": 112.0,
-   "injured_out": [
-    "Sergio de Larrea",
-    "Dereck Lively II",
-    "Tarik Biberovic"
-   ],
-   "rank": 15
-  },
-  {
    "id": 20,
    "abbr": "PHI",
    "name": "Philadelphia 76ers",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
    "color": "#1d428a",
-   "off": -0.2,
-   "def": 0.6,
+   "off": -0.1,
+   "def": 0.5,
    "net": 0.4,
    "wins": 18,
    "losses": 8,
@@ -376,26 +357,45 @@
     "Dean Wade",
     "Ariel Hukporti"
    ],
+   "rank": 15
+  },
+  {
+   "id": 6,
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+   "color": "#0064b1",
+   "off": 0.5,
+   "def": -0.4,
+   "net": 0.1,
+   "wins": 13,
+   "losses": 10,
+   "last10": "6-4",
+   "ppg": 112.7,
+   "oppg": 112.0,
+   "injured_out": [
+    "Sergio de Larrea",
+    "Dereck Lively II",
+    "Tarik Biberovic"
+   ],
    "rank": 16
   },
   {
-   "id": 11,
-   "abbr": "IND",
-   "name": "Indiana Pacers",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-   "color": "#0c2340",
-   "off": 0.6,
-   "def": -0.8,
+   "id": 7,
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+   "color": "#0e2240",
+   "off": 2.9,
+   "def": -3.1,
    "net": -0.2,
-   "wins": 10,
-   "losses": 15,
+   "wins": 13,
+   "losses": 10,
    "last10": "5-5",
-   "ppg": 113.3,
-   "oppg": 114.1,
+   "ppg": 115.3,
+   "oppg": 116.1,
    "injured_out": [
-    "Tyrese Haliburton",
-    "Quenton Jackson",
-    "Ben Sheppard"
+    "Spencer Jones"
    ],
    "rank": 17
   },
@@ -405,9 +405,9 @@
    "name": "Orlando Magic",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "color": "#0150b5",
-   "off": -3.2,
-   "def": 2.7,
-   "net": -0.5,
+   "off": -3.0,
+   "def": 2.3,
+   "net": -0.7,
    "wins": 12,
    "losses": 11,
    "last10": "6-4",
@@ -423,43 +423,24 @@
    "rank": 18
   },
   {
-   "id": 7,
-   "abbr": "DEN",
-   "name": "Denver Nuggets",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-   "color": "#0e2240",
-   "off": 2.6,
-   "def": -3.3,
-   "net": -0.7,
-   "wins": 13,
-   "losses": 10,
+   "id": 11,
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+   "color": "#0c2340",
+   "off": 0.3,
+   "def": -1.2,
+   "net": -1.0,
+   "wins": 10,
+   "losses": 15,
    "last10": "5-5",
-   "ppg": 115.3,
-   "oppg": 116.1,
+   "ppg": 113.3,
+   "oppg": 114.1,
    "injured_out": [
-    "Spencer Jones"
+    "Quenton Jackson",
+    "Ben Sheppard"
    ],
    "rank": 19
-  },
-  {
-   "id": 26,
-   "abbr": "UTAH",
-   "name": "Utah Jazz",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-   "color": "#4e008e",
-   "off": -0.4,
-   "def": -1.9,
-   "net": -2.3,
-   "wins": 7,
-   "losses": 19,
-   "last10": "4-6",
-   "ppg": 110.4,
-   "oppg": 115.8,
-   "injured_out": [
-    "Jaren Jackson Jr.",
-    "Josh Green"
-   ],
-   "rank": 20
   },
   {
    "id": 5,
@@ -467,19 +448,18 @@
    "name": "Cleveland Cavaliers",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
    "color": "#860038",
-   "off": 1.3,
-   "def": -4.0,
-   "net": -2.7,
+   "off": 1.7,
+   "def": -3.5,
+   "net": -1.8,
    "wins": 10,
    "losses": 15,
    "last10": "2-8",
    "ppg": 114.9,
    "oppg": 117.9,
    "injured_out": [
-    "Norchad Omier",
     "Nae'Qwan Tomlin"
    ],
-   "rank": 21
+   "rank": 20
   },
   {
    "id": 21,
@@ -487,9 +467,9 @@
    "name": "Phoenix Suns",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
    "color": "#29127a",
-   "off": -1.0,
-   "def": -1.8,
-   "net": -2.8,
+   "off": -1.2,
+   "def": -1.3,
+   "net": -2.5,
    "wins": 10,
    "losses": 14,
    "last10": "3-7",
@@ -499,7 +479,47 @@
     "Luke Kennard",
     "Mark Williams"
    ],
+   "rank": 21
+  },
+  {
+   "id": 26,
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+   "color": "#4e008e",
+   "off": -0.3,
+   "def": -2.5,
+   "net": -2.8,
+   "wins": 7,
+   "losses": 19,
+   "last10": "4-6",
+   "ppg": 110.4,
+   "oppg": 115.8,
+   "injured_out": [
+    "Jaren Jackson Jr.",
+    "Josh Green"
+   ],
    "rank": 22
+  },
+  {
+   "id": 12,
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+   "color": "#12173f",
+   "off": -2.4,
+   "def": -1.0,
+   "net": -3.4,
+   "wins": 5,
+   "losses": 19,
+   "last10": "1-9",
+   "ppg": 109.3,
+   "oppg": 115.2,
+   "injured_out": [
+    "Bradley Beal",
+    "Jordan Miller"
+   ],
+   "rank": 23
   },
   {
    "id": 4,
@@ -508,40 +528,36 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
    "color": "#ce1141",
    "off": 1.9,
-   "def": -5.1,
-   "net": -3.3,
+   "def": -5.6,
+   "net": -3.6,
    "wins": 10,
    "losses": 14,
    "last10": "6-4",
    "ppg": 114.2,
    "oppg": 119.7,
    "injured_out": [
-    "Leonard Miller",
-    "Norman Powell",
     "Caleb Wilson"
    ],
-   "rank": 23
+   "rank": 24
   },
   {
-   "id": 12,
-   "abbr": "LAC",
-   "name": "LA Clippers",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-   "color": "#12173f",
-   "off": -2.5,
-   "def": -1.3,
-   "net": -3.8,
-   "wins": 5,
-   "losses": 19,
-   "last10": "1-9",
-   "ppg": 109.3,
-   "oppg": 115.2,
+   "id": 30,
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+   "color": "#008ca8",
+   "off": -6.8,
+   "def": 2.3,
+   "net": -4.5,
+   "wins": 6,
+   "losses": 17,
+   "last10": "2-8",
+   "ppg": 102.4,
+   "oppg": 109.9,
    "injured_out": [
-    "Yanic Konan Niederhauser",
-    "Bradley Beal",
-    "Jordan Miller"
+    "Kon Knueppel"
    ],
-   "rank": 24
+   "rank": 25
   },
   {
    "id": 3,
@@ -549,9 +565,9 @@
    "name": "New Orleans Pelicans",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
    "color": "#0a2240",
-   "off": 1.3,
+   "off": 1.2,
    "def": -6.2,
-   "net": -4.9,
+   "net": -5.0,
    "wins": 8,
    "losses": 18,
    "last10": "3-7",
@@ -561,7 +577,7 @@
     "Bennedict Mathurin",
     "Karlo Matkovic"
    ],
-   "rank": 25
+   "rank": 26
   },
   {
    "id": 17,
@@ -569,36 +585,18 @@
    "name": "Brooklyn Nets",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
    "color": "#000000",
-   "off": -1.5,
-   "def": -3.5,
-   "net": -5.0,
+   "off": -2.4,
+   "def": -3.3,
+   "net": -5.7,
    "wins": 8,
    "losses": 16,
    "last10": "5-5",
    "ppg": 111.0,
    "oppg": 116.8,
    "injured_out": [
+    "Trey Murphy III",
     "Moritz Wagner",
     "Nolan Traore"
-   ],
-   "rank": 26
-  },
-  {
-   "id": 30,
-   "abbr": "CHA",
-   "name": "Charlotte Hornets",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-   "color": "#008ca8",
-   "off": -7.1,
-   "def": 2.0,
-   "net": -5.1,
-   "wins": 6,
-   "losses": 17,
-   "last10": "2-8",
-   "ppg": 102.4,
-   "oppg": 109.9,
-   "injured_out": [
-    "Kon Knueppel"
    ],
    "rank": 27
   },
@@ -609,8 +607,8 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
    "color": "#e31837",
    "off": -2.1,
-   "def": -3.5,
-   "net": -5.5,
+   "def": -4.0,
+   "net": -6.1,
    "wins": 9,
    "losses": 16,
    "last10": "5-5",
@@ -629,8 +627,8 @@
    "name": "Milwaukee Bucks",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
    "color": "#00471b",
-   "off": -1.2,
-   "def": -6.6,
+   "off": -1.7,
+   "def": -6.2,
    "net": -7.9,
    "wins": 5,
    "losses": 21,
@@ -638,6 +636,8 @@
    "ppg": 110.2,
    "oppg": 120.7,
    "injured_out": [
+    "Kyle Kuzma",
+    "Jaime Jaquez Jr.",
     "Myles Turner"
    ],
    "rank": 29
@@ -648,16 +648,15 @@
    "name": "Sacramento Kings",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
    "color": "#5a2d81",
-   "off": -5.0,
-   "def": -4.2,
-   "net": -9.1,
+   "off": -4.9,
+   "def": -4.4,
+   "net": -9.3,
    "wins": 3,
    "losses": 21,
    "last10": "2-8",
    "ppg": 106.3,
    "oppg": 118.6,
    "injured_out": [
-    "Keegan Murray",
     "Ben Simmons"
    ],
    "rank": 30
