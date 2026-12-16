@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T22:58:44.356020+00:00",
+  "generated_at": "2026-12-16T00:34:25.175865+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "323",
-   "used": "177",
-   "fetched_at": "2026-12-15T22:58:44.689810+00:00"
+   "remaining": "320",
+   "used": "180",
+   "fetched_at": "2026-12-16T00:34:25.392869+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -75,18 +75,18 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 110.9,
-    "away_pts": 117.9,
-    "margin": -6.9,
-    "total": 228.8,
-    "margin_raw": -6.9,
-    "total_raw": 227.8,
-    "home_win_prob": 0.315,
-    "home_line": 6.9,
+    "home_pts": 111.4,
+    "away_pts": 117.2,
+    "margin": -5.8,
+    "total": 228.6,
+    "margin_raw": -5.8,
+    "total_raw": 227.5,
+    "home_win_prob": 0.343,
+    "home_line": 5.8,
     "base_margin": -7.5,
     "base_total": 227.9,
     "injury_home": 0.0,
-    "injury_away": 0.6,
+    "injury_away": 1.72,
     "hca": 1.7
    },
    "comps": {
@@ -94,7 +94,7 @@
      "strength": -9.56,
      "home_court": 1.71,
      "rest": 0.3,
-     "injuries": 0.6,
+     "injuries": 1.72,
      "self_correction": 0.0
     },
     "total": {
@@ -104,15 +104,15 @@
      "defense": -1.19,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": -0.12,
+     "injuries": -0.34,
      "playoff": 0.0,
      "self_correction": 1.01
     }
    },
    "why": {
-    "winner": "Spurs rate +7.7 per game vs Cavaliers -1.9, so SA is 9.6 pts better on a neutral floor. Home court adds 1.7 for CLE. Extra rest is worth 0.3 to CLE. Injuries: SA without Harper (day-to-day), Kornet (out), Fox (out), 1 more - net effect 0.6 pts to CLE. Expected result: SA by 6.9, which makes a 68% win chance. Sportsbet gives SA 67%.",
-    "line": "Model line SA -6.9; Sportsbet SA -5.5. The model expects Spurs to win by 1.4 more than Sportsbet's line, so its side is SA -5.5 (it gives that 54% to cover). Small gap (1.4 pts), no mark: just a lean.",
-    "total": "Model 228.8 vs Sportsbet 223.5, so it leans Over by 5.3 pts (61% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.8, offenses +4.6 (CLE offense +1.6, SA offense +3.0), defenses -1.2 (CLE defense +3.5, SA defense -4.7; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.1, self-correction +1.0 = 228.8."
+    "winner": "Spurs rate +7.7 per game vs Cavaliers -1.9, so SA is 9.6 pts better on a neutral floor. Home court adds 1.7 for CLE. Extra rest is worth 0.3 to CLE. Injuries: SA without Harper (out), Kornet (out), Fox (out), 1 more - net effect 1.7 pts to CLE. Expected result: SA by 5.8, which makes a 66% win chance. Sportsbet gives SA 62%.",
+    "line": "Model line SA -5.8; Sportsbet SA -4.5. The model expects Spurs to win by 1.3 more than Sportsbet's line, so its side is SA -4.5 (it gives that 54% to cover). Small gap (1.3 pts), no mark: just a lean.",
+    "total": "Model 228.6 vs Sportsbet 222.5, so it leans Over by 6.1 pts (63% by its numbers); \u2605 big gap (at least 6 pts). How it got there: League-average game 224.8, offenses +4.6 (CLE offense +1.6, SA offense +3.0), defenses -1.2 (CLE defense +3.5, SA defense -4.7; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.3, self-correction +1.0 = 228.6."
    },
    "market": {
     "source": "au",
@@ -120,52 +120,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-15T22:57:07Z",
-      "ml_home": 2.87,
-      "ml_away": 1.44,
-      "spread_home": 5.5,
-      "spread_home_price": 1.92,
-      "spread_away": -5.5,
-      "spread_away_price": 1.88,
-      "total": 223.5,
-      "over_price": 1.93,
-      "under_total": 223.5,
-      "under_price": 1.87
+      "updated": "2026-12-16T00:33:03Z",
+      "ml_home": 2.55,
+      "ml_away": 1.54,
+      "spread_home": 4.5,
+      "spread_home_price": 1.9,
+      "spread_away": -4.5,
+      "spread_away_price": 1.9,
+      "total": 222.5,
+      "over_price": 1.86,
+      "under_total": 222.5,
+      "under_price": 1.94
      }
     ],
-    "spread_home": 5.5,
-    "total": 223.5,
-    "ml_home_prob": 0.3341,
+    "spread_home": 4.5,
+    "total": 222.5,
+    "ml_home_prob": 0.3765,
     "best": {
      "ml_home": {
-      "price": 2.87,
+      "price": 2.55,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.44,
+      "price": 1.54,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.92,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 5.5
+      "point": 4.5
      },
      "spread_away": {
-      "price": 1.88,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": -5.5
+      "point": -4.5
      },
      "over": {
-      "price": 1.93,
+      "price": 1.86,
       "book": "Sportsbet",
-      "point": 223.5
+      "point": 222.5
      },
      "under": {
-      "price": 1.87,
+      "price": 1.94,
       "book": "Sportsbet",
-      "point": 223.5
+      "point": 222.5
      }
     }
    },
@@ -173,33 +173,33 @@
     "spread": {
      "side": "SA",
      "side_is_home": false,
-     "line": -5.5,
-     "edge_pts": 1.4,
-     "prob": 0.54,
-     "price": 1.88,
+     "line": -4.5,
+     "edge_pts": 1.3,
+     "prob": 0.537,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 223.5,
-     "edge_pts": 5.3,
-     "prob": 0.61,
-     "price": 1.93,
+     "line": 222.5,
+     "edge_pts": 6.1,
+     "prob": 0.626,
+     "price": 1.86,
      "book": "Sportsbet",
      "pick": true,
-     "strong": false
+     "strong": true
     },
     "ml": {
      "side": "SA",
      "side_is_home": false,
-     "prob": 0.685,
-     "market_prob": 0.666,
-     "edge": 0.019,
-     "price": 1.44,
+     "prob": 0.657,
+     "market_prob": 0.623,
+     "edge": 0.033,
+     "price": 1.54,
      "book": "Sportsbet",
-     "ev": -0.014,
+     "ev": 0.011,
      "pick": false,
      "strong": false
     }
@@ -246,14 +246,14 @@
       "athlete_id": 5037871,
       "name": "Dylan Harper",
       "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-      "long": "Harper sustained an ankle injury in the 109-91 win over Memphis on Tuesday. It didn't keep him off the floor for the NBA Cup championship versus Boston on Friday, though he sat out Sunday's 111-106 victory over the Clippers. With De'Aaron Fox (hamstring) sidelined, Ja'Kobi Gillespie, Jordan McLaughlin and Carter Bryant are candidates for more minutes if Harper can't suit up.",
-      "date": "2026-12-14T22:32Z",
-      "return_date": "2026-12-15",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+      "long": "Harper will miss his second consecutive game due to right ankle soreness. De'Aaron Fox remains sidelined due to a hamstring injury, so Stephon Castle and Jordan McLaughlin should continue working as the lead ballhandlers versus Cleveland. Ja'Kobi Gillespie, a second-round pick in the 2026 Draft, played 24 minutes off the bench during Sunday's overtime win, and he could see more opportunities Tuesday as a result.",
+      "date": "2026-12-15T23:38Z",
+      "return_date": "2026-12-16",
+      "prob_out": 1.0,
       "value": 1.72,
-      "impact": 0.6,
+      "impact": 1.72,
       "rotation": true,
       "recent_share": 0.6,
       "mpg": 28.4,
@@ -334,7 +334,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -372,13 +372,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:42:28Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -476,7 +476,7 @@
    },
    "why": {
     "winner": "Trail Blazers rate +2.8 per game vs Nuggets -0.1, so POR is 2.9 pts better on a neutral floor. Home court adds 1.7 for POR. Injuries: POR without Lillard (out), Holiday (out), Camara (day-to-day); DEN without Jones (out) - net effect 2.2 pts to DEN. Expected result: POR by 2.5, which makes a 57% win chance. Sportsbet gives POR 46%. The model rates POR 11% higher than Sportsbet does (\u2605 big gap), so its value side is POR at 2.09.",
-    "line": "Model line POR -2.5; Sportsbet DEN -1.5. The model has Nuggets losing, 4.0 pts away from Sportsbet's line, so its side is POR +1.5 (it gives that 61% to cover). \u2713 gap (at least 3 pts).",
+    "line": "Model line POR -2.5; Sportsbet DEN -2.5. The model has Nuggets losing, 5.0 pts away from Sportsbet's line, so its side is POR +2.5 (it gives that 64% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
     "total": "Model 229.6 vs Sportsbet 234.5, so it leans Under by 4.9 pts (60% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.8, offenses +3.6 (POR offense +0.8, DEN offense +2.8), defenses +0.9 (POR defense -2.0, DEN defense +3.0; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.4, self-correction +1.0 = 229.6."
    },
    "market": {
@@ -485,20 +485,20 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-15T22:57:07Z",
+      "updated": "2026-12-16T00:33:03Z",
       "ml_away": 1.78,
       "ml_home": 2.09,
-      "spread_away": -1.5,
-      "spread_away_price": 1.85,
-      "spread_home": 1.5,
-      "spread_home_price": 1.95,
+      "spread_away": -2.5,
+      "spread_away_price": 1.92,
+      "spread_home": 2.5,
+      "spread_home_price": 1.88,
       "total": 234.5,
-      "over_price": 1.87,
+      "over_price": 1.9,
       "under_total": 234.5,
-      "under_price": 1.93
+      "under_price": 1.9
      }
     ],
-    "spread_home": 1.5,
+    "spread_home": 2.5,
     "total": 234.5,
     "ml_home_prob": 0.4599,
     "best": {
@@ -513,22 +513,22 @@
       "point": null
      },
      "spread_home": {
-      "price": 1.95,
+      "price": 1.88,
       "book": "Sportsbet",
-      "point": 1.5
+      "point": 2.5
      },
      "spread_away": {
-      "price": 1.85,
+      "price": 1.92,
       "book": "Sportsbet",
-      "point": -1.5
+      "point": -2.5
      },
      "over": {
-      "price": 1.87,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 234.5
      },
      "under": {
-      "price": 1.93,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 234.5
      }
@@ -538,20 +538,20 @@
     "spread": {
      "side": "POR",
      "side_is_home": true,
-     "line": 1.5,
-     "edge_pts": 4.0,
-     "prob": 0.608,
-     "price": 1.95,
+     "line": 2.5,
+     "edge_pts": 5.0,
+     "prob": 0.635,
+     "price": 1.88,
      "book": "Sportsbet",
      "pick": true,
-     "strong": false
+     "strong": true
     },
     "total": {
      "side": "Under",
      "line": 234.5,
      "edge_pts": 4.9,
      "prob": 0.602,
-     "price": 1.93,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": true,
      "strong": false
@@ -697,6 +697,12 @@
    "news": {
     "home": [
      {
+      "headline": "Damian Lillard's second bout with blood clots: Answering the biggest questions",
+      "description": "Here's what our insiders are hearing about Lillard's condition, what it means for the Blazers and how it might impact the rest of the future Hall of Famer's career.",
+      "published": "2026-12-16T00:05:18Z",
+      "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next"
+     },
+     {
       "headline": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
       "description": "Two Chilean men have pleaded guilty to the 2024 home burglaries of Bengals QB Joe Burrow and ex-Grizzlies guard Ja Morant.",
       "published": "2026-12-15T22:15:07Z",
@@ -717,7 +723,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -725,12 +731,6 @@
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
       "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
-     },
-     {
-      "headline": "NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in",
-      "description": "Which offseason additions are making the biggest impact? Ben Golliver breaks down his top 20 through the first two months of 2026-27.",
-      "published": "2026-12-14T15:34:47Z",
-      "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
      }
     ],
     "away": [
@@ -743,7 +743,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -850,7 +850,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-15T22:57:07Z",
+      "updated": "2026-12-16T00:33:03Z",
       "ml_home": 1.16,
       "ml_away": 5.6,
       "spread_home": -11.5,
@@ -1047,7 +1047,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:09:10Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -1065,7 +1065,7 @@
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -1085,7 +1085,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -1188,12 +1188,100 @@
     }
    },
    "why": {
-    "winner": "Warriors rate +1.3 per game vs Pacers -1.1, so GS is 2.4 pts better on a neutral floor. Home court adds 1.7 for IND. Extra rest is worth 0.3 to IND. Injuries: IND without Haliburton (day-to-day), Jackson (out); GS without Green (day-to-day) - net effect 1.5 pts to GS. Expected result: GS by 1.9, which makes a 55% win chance.",
-    "line": "Model line GS -1.9. The market has not posted a line yet.",
-    "total": "Model total 226.8. The market has not posted a total yet. League-average game 224.8, offenses +0.9 (IND offense +0.2, GS offense +0.8), defenses +0.7 (IND defense +1.3, GS defense -0.5; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.3, self-correction +1.0 = 226.8."
+    "winner": "Warriors rate +1.3 per game vs Pacers -1.1, so GS is 2.4 pts better on a neutral floor. Home court adds 1.7 for IND. Extra rest is worth 0.3 to IND. Injuries: IND without Haliburton (day-to-day), Jackson (out); GS without Green (day-to-day) - net effect 1.5 pts to GS. Expected result: GS by 1.9, which makes a 55% win chance. Sportsbet gives GS 49%. The model rates GS 6% higher than Sportsbet does (\u2713 gap), so its value side is GS at 1.94.",
+    "line": "Model line GS -1.9; Sportsbet IND -1.5. The model has Pacers losing, 3.4 pts away from Sportsbet's line, so its side is GS +1.5 (it gives that 59% to cover). \u2713 gap (at least 3 pts).",
+    "total": "Model 226.8 vs Sportsbet 233.5, so it leans Under by 6.7 pts (64% by its numbers); \u2605 big gap (at least 6 pts). How it got there: League-average game 224.8, offenses +0.9 (IND offense +0.2, GS offense +0.8), defenses +0.7 (IND defense +1.3, GS defense -0.5; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.3, self-correction +1.0 = 226.8."
    },
-   "market": null,
-   "edges": {},
+   "market": {
+    "source": "au",
+    "books": [
+     {
+      "key": "sportsbet",
+      "title": "Sportsbet",
+      "updated": "2026-12-16T00:33:03Z",
+      "ml_away": 1.94,
+      "ml_home": 1.9,
+      "spread_away": 1.5,
+      "spread_away_price": 1.86,
+      "spread_home": -1.5,
+      "spread_home_price": 1.94,
+      "total": 233.5,
+      "over_price": 1.9,
+      "under_total": 233.5,
+      "under_price": 1.9
+     }
+    ],
+    "spread_home": -1.5,
+    "total": 233.5,
+    "ml_home_prob": 0.5052,
+    "best": {
+     "ml_home": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "ml_away": {
+      "price": 1.94,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "spread_home": {
+      "price": 1.94,
+      "book": "Sportsbet",
+      "point": -1.5
+     },
+     "spread_away": {
+      "price": 1.86,
+      "book": "Sportsbet",
+      "point": 1.5
+     },
+     "over": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 233.5
+     },
+     "under": {
+      "price": 1.9,
+      "book": "Sportsbet",
+      "point": 233.5
+     }
+    }
+   },
+   "edges": {
+    "spread": {
+     "side": "GS",
+     "side_is_home": false,
+     "line": 1.5,
+     "edge_pts": 3.4,
+     "prob": 0.593,
+     "price": 1.86,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": false
+    },
+    "total": {
+     "side": "Under",
+     "line": 233.5,
+     "edge_pts": 6.7,
+     "prob": 0.638,
+     "price": 1.9,
+     "book": "Sportsbet",
+     "pick": true,
+     "strong": true
+    },
+    "ml": {
+     "side": "GS",
+     "side_is_home": false,
+     "prob": 0.552,
+     "market_prob": 0.495,
+     "edge": 0.058,
+     "price": 1.94,
+     "book": "Sportsbet",
+     "ev": 0.072,
+     "pick": true,
+     "strong": false
+    }
+   },
    "injuries": {
     "home": [
      {
@@ -1347,7 +1435,7 @@
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -1379,13 +1467,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:42:28Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -1482,9 +1570,9 @@
     }
    },
    "why": {
-    "winner": "Pistons rate +3.9 per game vs Suns -1.8, so DET is 5.7 pts better on a neutral floor. Home court adds 1.7 for DET. Injuries: DET without Reed (out), Green (out); PHX without Gillespie (out), Kennard (out) - net effect 0.6 pts to PHX. Expected result: DET by 6.9, which makes a 68% win chance. Sportsbet gives DET 62%. The model rates DET 6% higher than Sportsbet does (\u2713 gap), so its value side is DET at 1.54.",
+    "winner": "Pistons rate +3.9 per game vs Suns -1.8, so DET is 5.7 pts better on a neutral floor. Home court adds 1.7 for DET. Injuries: DET without Reed (out), Green (out); PHX without Gillespie (out), Kennard (out) - net effect 0.6 pts to PHX. Expected result: DET by 6.9, which makes a 68% win chance. Sportsbet gives DET 62%. The model rates DET 6% higher than Sportsbet does (\u2713 gap), so its value side is DET at 1.55.",
     "line": "Model line DET -6.9; Sportsbet DET -4.5. The model expects Pistons to win by 2.4 more than Sportsbet's line, so its side is DET -4.5 (it gives that 57% to cover). Small gap (2.4 pts), no mark: just a lean.",
-    "total": "Model 218.7 vs Sportsbet 215.5, so it leans Over by 3.2 pts (57% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -2.2 (DET offense -1.3, PHX offense -0.9), defenses -4.3 (DET defense -5.2, PHX defense +1.0; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.3, self-correction +1.0 = 218.7."
+    "total": "Model 218.7 vs Sportsbet 216.5, so it leans Over by 2.2 pts (55% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -2.2 (DET offense -1.3, PHX offense -0.9), defenses -4.3 (DET defense -5.2, PHX defense +1.0; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.3, self-correction +1.0 = 218.7."
    },
    "market": {
     "source": "au",
@@ -1492,30 +1580,30 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-15T22:57:07Z",
-      "ml_home": 1.54,
-      "ml_away": 2.56,
+      "updated": "2026-12-16T00:33:03Z",
+      "ml_home": 1.55,
+      "ml_away": 2.54,
       "spread_home": -4.5,
       "spread_home_price": 1.9,
       "spread_away": 4.5,
       "spread_away_price": 1.9,
-      "total": 215.5,
-      "over_price": 1.91,
-      "under_total": 215.5,
-      "under_price": 1.89
+      "total": 216.5,
+      "over_price": 1.9,
+      "under_total": 216.5,
+      "under_price": 1.9
      }
     ],
     "spread_home": -4.5,
-    "total": 215.5,
-    "ml_home_prob": 0.6244,
+    "total": 216.5,
+    "ml_home_prob": 0.621,
     "best": {
      "ml_home": {
-      "price": 1.54,
+      "price": 1.55,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.56,
+      "price": 2.54,
       "book": "Sportsbet",
       "point": null
      },
@@ -1530,14 +1618,14 @@
       "point": 4.5
      },
      "over": {
-      "price": 1.91,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 215.5
+      "point": 216.5
      },
      "under": {
-      "price": 1.89,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 215.5
+      "point": 216.5
      }
     }
    },
@@ -1555,10 +1643,10 @@
     },
     "total": {
      "side": "Over",
-     "line": 215.5,
-     "edge_pts": 3.2,
-     "prob": 0.568,
-     "price": 1.91,
+     "line": 216.5,
+     "edge_pts": 2.2,
+     "prob": 0.547,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -1567,11 +1655,11 @@
      "side": "DET",
      "side_is_home": true,
      "prob": 0.683,
-     "market_prob": 0.624,
-     "edge": 0.059,
-     "price": 1.54,
+     "market_prob": 0.621,
+     "edge": 0.062,
+     "price": 1.55,
      "book": "Sportsbet",
-     "ev": 0.052,
+     "ev": 0.059,
      "pick": true,
      "strong": false
     }
@@ -1689,7 +1777,7 @@
       "status": "Out",
       "short": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
       "long": "With Kennard coming off multiple missed games due to a back issue, another likely absence would keep Phoenix without one of its reserve backcourt shooting options. His next chance to play is set to come Friday in Milwaukee, while Jordan Goodwin has a chance to maintain a larger role Wednesday.",
-      "date": "2026-12-15T22:49Z",
+      "date": "2026-12-16T00:01Z",
       "return_date": "2026-12-16",
       "prob_out": 1.0,
       "value": 0.0,
@@ -1740,13 +1828,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:38:10Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -1778,7 +1866,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -2055,7 +2143,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -2168,7 +2256,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-15T22:57:07Z",
+      "updated": "2026-12-16T00:33:03Z",
       "ml_home": 1.68,
       "ml_away": 2.25,
       "spread_home": -3.5,
@@ -2331,7 +2419,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -2369,7 +2457,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -2437,17 +2525,17 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 111.7,
-    "away_pts": 114.8,
-    "margin": -3.1,
-    "total": 226.5,
-    "margin_raw": -3.1,
-    "total_raw": 225.5,
-    "home_win_prob": 0.414,
-    "home_line": 3.1,
+    "home_pts": 111.4,
+    "away_pts": 115.0,
+    "margin": -3.5,
+    "total": 226.4,
+    "margin_raw": -3.5,
+    "total_raw": 225.4,
+    "home_win_prob": 0.404,
+    "home_line": 3.5,
     "base_margin": -3.7,
     "base_total": 225.6,
-    "injury_home": 0.0,
+    "injury_home": 0.4,
     "injury_away": 0.62,
     "hca": 1.7
    },
@@ -2456,7 +2544,7 @@
      "strength": -5.46,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": 0.62,
+     "injuries": 0.22,
      "self_correction": 0.0
     },
     "total": {
@@ -2466,20 +2554,37 @@
      "defense": 2.96,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": -0.12,
+     "injuries": -0.2,
      "playoff": 0.0,
      "self_correction": 1.01
     }
    },
    "why": {
-    "winner": "Mavericks rate +0.3 per game vs Nets -5.1, so DAL is 5.4 pts better on a neutral floor. Home court adds 1.7 for BKN. Injuries: DAL without Irving (day-to-day), Washington (day-to-day) - net effect 0.6 pts to BKN. Expected result: DAL by 3.1, which makes a 59% win chance.",
-    "line": "Model line DAL -3.1. The market has not posted a line yet.",
-    "total": "Model total 226.5. The market has not posted a total yet. League-average game 224.8, offenses -1.8 (BKN offense -2.3, DAL offense +0.4), defenses +3.0 (BKN defense +2.9, DAL defense +0.1; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.1, self-correction +1.0 = 226.5."
+    "winner": "Mavericks rate +0.3 per game vs Nets -5.1, so DAL is 5.4 pts better on a neutral floor. Home court adds 1.7 for BKN. Injuries: BKN without Sharpe (day-to-day); DAL without Irving (day-to-day), Washington (day-to-day) - they roughly cancel out. Expected result: DAL by 3.5, which makes a 60% win chance.",
+    "line": "Model line DAL -3.5. The market has not posted a line yet.",
+    "total": "Model total 226.4. The market has not posted a total yet. League-average game 224.8, offenses -1.8 (BKN offense -2.3, DAL offense +0.4), defenses +3.0 (BKN defense +2.9, DAL defense +0.1; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.2, self-correction +1.0 = 226.4."
    },
    "market": null,
    "edges": {},
    "injuries": {
     "home": [
+     {
+      "athlete_id": 4432194,
+      "name": "Day'Ron Sharpe",
+      "pos": "C",
+      "status": "Day-To-Day",
+      "short": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
+      "long": "Sharpe is dealing with some pain in his left knee, but it's not expected to keep him out of Wednesday's game. Sharpe is averaging 9.0 points, 7.8 rebounds, 3.9 assists, 1.2 steals and 1.2 blocks per contest this season.",
+      "date": "2026-12-15T23:58Z",
+      "return_date": "2026-12-16",
+      "prob_out": 0.35,
+      "value": 1.14,
+      "impact": 0.4,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 26.8,
+      "gs36": 16.1
+     },
      {
       "athlete_id": 3150844,
       "name": "Moritz Wagner",
@@ -2625,7 +2730,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -2661,9 +2766,15 @@
     ],
     "away": [
      {
+      "headline": "NBA trade deadline: Every player who can and cannot be dealt",
+      "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
+      "published": "2026-12-15T23:12:29Z",
+      "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
+     },
+     {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -2689,12 +2800,6 @@
       "description": "Milwaukee Bucks vs. Dallas Mavericks: Game Highlights",
       "published": "2026-12-15T03:33:10Z",
       "url": "https://www.espn.com/video/clip/_/id/50785638/game-highlights"
-     },
-     {
-      "headline": "Milwaukee plays Dallas on 3-game road skid",
-      "description": "Milwaukee Bucks (5-21, 15th in the Eastern Conference) vs. Dallas Mavericks (13-10, eighth in the Western Conference)",
-      "published": "2026-12-13T07:02:38Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910109"
      }
     ]
    }
@@ -2731,18 +2836,18 @@
     "b2b": true
    },
    "model": {
-    "home_pts": 110.7,
-    "away_pts": 113.7,
-    "margin": -2.9,
-    "total": 224.4,
-    "margin_raw": -2.9,
-    "total_raw": 223.4,
-    "home_win_prob": 0.42,
-    "home_line": 2.9,
+    "home_pts": 111.2,
+    "away_pts": 113.0,
+    "margin": -1.8,
+    "total": 224.2,
+    "margin_raw": -1.8,
+    "total_raw": 223.2,
+    "home_win_prob": 0.45,
+    "home_line": 1.8,
     "base_margin": -3.3,
     "base_total": 223.5,
     "injury_home": 0.2,
-    "injury_away": 0.6,
+    "injury_away": 1.72,
     "hca": 1.7
    },
    "comps": {
@@ -2750,7 +2855,7 @@
      "strength": -6.36,
      "home_court": 1.71,
      "rest": 1.32,
-     "injuries": 0.41,
+     "injuries": 1.52,
      "self_correction": 0.0
     },
     "total": {
@@ -2760,15 +2865,15 @@
      "defense": -5.44,
      "home_court": 1.71,
      "rest": 0.97,
-     "injuries": -0.16,
+     "injuries": -0.38,
      "playoff": 0.0,
      "self_correction": 1.01
     }
    },
    "why": {
-    "winner": "Spurs rate +7.7 per game vs Raptors +1.3, so SA is 6.4 pts better on a neutral floor. Home court adds 1.7 for TOR. SA on a back-to-back: rest is worth 1.3 to TOR. Injuries: TOR without Murray-Boyles (day-to-day); SA without Harper (day-to-day), Kornet (out), Fox (out), 1 more - they roughly cancel out. Expected result: SA by 2.9, which makes a 58% win chance.",
-    "line": "Model line SA -2.9. The market has not posted a line yet.",
-    "total": "Model total 224.4. The market has not posted a total yet. League-average game 224.8, offenses +3.5 (TOR offense +0.5, SA offense +3.0), defenses -5.4 (TOR defense -0.8, SA defense -4.7; a good defense lowers the total), recent league scoring trend -2.0, home/rest +2.7, injuries -0.2, self-correction +1.0 = 224.4."
+    "winner": "Spurs rate +7.7 per game vs Raptors +1.3, so SA is 6.4 pts better on a neutral floor. Home court adds 1.7 for TOR. SA on a back-to-back: rest is worth 1.3 to TOR. Injuries: TOR without Murray-Boyles (day-to-day); SA without Harper (out), Kornet (out), Fox (out), 1 more - net effect 1.5 pts to TOR. Expected result: SA by 1.8, which makes a 55% win chance.",
+    "line": "Model line SA -1.8. The market has not posted a line yet.",
+    "total": "Model total 224.2. The market has not posted a total yet. League-average game 224.8, offenses +3.5 (TOR offense +0.5, SA offense +3.0), defenses -5.4 (TOR defense -0.8, SA defense -4.7; a good defense lowers the total), recent league scoring trend -2.0, home/rest +2.7, injuries -0.4, self-correction +1.0 = 224.2."
    },
    "market": null,
    "edges": {},
@@ -2831,14 +2936,14 @@
       "athlete_id": 5037871,
       "name": "Dylan Harper",
       "pos": "G",
-      "status": "Day-To-Day",
-      "short": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-      "long": "Harper sustained an ankle injury in the 109-91 win over Memphis on Tuesday. It didn't keep him off the floor for the NBA Cup championship versus Boston on Friday, though he sat out Sunday's 111-106 victory over the Clippers. With De'Aaron Fox (hamstring) sidelined, Ja'Kobi Gillespie, Jordan McLaughlin and Carter Bryant are candidates for more minutes if Harper can't suit up.",
-      "date": "2026-12-14T22:32Z",
-      "return_date": "2026-12-15",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+      "long": "Harper will miss his second consecutive game due to right ankle soreness. De'Aaron Fox remains sidelined due to a hamstring injury, so Stephon Castle and Jordan McLaughlin should continue working as the lead ballhandlers versus Cleveland. Ja'Kobi Gillespie, a second-round pick in the 2026 Draft, played 24 minutes off the bench during Sunday's overtime win, and he could see more opportunities Tuesday as a result.",
+      "date": "2026-12-15T23:38Z",
+      "return_date": "2026-12-16",
+      "prob_out": 1.0,
       "value": 1.72,
-      "impact": 0.6,
+      "impact": 1.72,
       "rotation": true,
       "recent_share": 0.6,
       "mpg": 28.4,
@@ -2919,13 +3024,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:09:10Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -2957,13 +3062,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:42:28Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -3041,7 +3146,7 @@
    },
    "comps": {
     "margin": {
-     "strength": -1.03,
+     "strength": -1.02,
      "home_court": 1.71,
      "rest": 0.0,
      "injuries": 0.05,
@@ -3144,8 +3249,8 @@
     "home": [
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
-      "description": "With NBA trade season underway, here's a look at every player that can and cannot be moved.",
-      "published": "2026-12-15T20:08:57Z",
+      "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -3157,7 +3262,7 @@
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -3183,7 +3288,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -3299,9 +3404,9 @@
       "name": "Isaiah Hartenstein",
       "pos": "C",
       "status": "Day-To-Day",
-      "short": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
-      "long": "Hartenstein will miss his first outing of the season due to lower-back spasms. He didn't have a designation prior to being ruled out, and he'll now have a couple days off before the Thunder take the court against the Kings on Wednesday. Aday Mara and Jaylin Williams, who's returning from an eight-game absence versus Toronto, should both see a major bump in minutes.",
-      "date": "2026-12-14T15:11Z",
+      "short": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
+      "long": "Hartenstein was sidelined for Oklahoma City's win over Toronto on Sunday due to lower-back spasms, marking the center's first absence this season. He's still iffy to suit up at home versus the Kings, and if Hartenstein is ruled out again, his next chance to play will arrive Friday in Charlotte.",
+      "date": "2026-12-15T23:18Z",
       "return_date": "2026-12-16",
       "prob_out": 0.35,
       "value": 0.07,
@@ -3422,7 +3527,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -3460,7 +3565,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -3563,40 +3668,111 @@
     }
    },
    "why": {
-    "winner": "Knicks rate +3.3 per game vs Pelicans -5.0, so NY is 8.3 pts better on a neutral floor. Home court adds 1.7 for NO. Injuries: NO without Matkovic (out); NY without McBride (out) - they roughly cancel out. Expected result: NY by 6.6, which makes a 68% win chance.",
-    "line": "Model line NY -6.6. The market has not posted a line yet.",
-    "total": "Model total 223.6. The market has not posted a total yet. League-average game 224.8, offenses -1.8 (NO offense +0.8, NY offense -2.6), defenses -0.1 (NO defense +5.8, NY defense -5.9; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, self-correction +1.0 = 223.6."
+    "winner": "Knicks rate +3.3 per game vs Pelicans -5.0, so NY is 8.3 pts better on a neutral floor. Home court adds 1.7 for NO. Injuries: NO without Matkovic (out); NY without McBride (out) - they roughly cancel out. Expected result: NY by 6.6, which makes a 68% win chance. Sportsbet gives NY 68%.",
+    "line": "Model line NY -6.6; Sportsbet NY -6.5. The model expects Knicks to win by 0.1 more than Sportsbet's line, so its side is NY -6.5 (it gives that 50% to cover). Small gap (0.1 pts), no mark: just a lean.",
+    "total": "Model 223.6 vs Sportsbet 220.5, so it leans Over by 3.1 pts (56% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -1.8 (NO offense +0.8, NY offense -2.6), defenses -0.1 (NO defense +5.8, NY defense -5.9; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, self-correction +1.0 = 223.6."
    },
-   "market": null,
-   "edges": {},
+   "market": {
+    "source": "au",
+    "books": [
+     {
+      "key": "sportsbet",
+      "title": "Sportsbet",
+      "updated": "2026-12-16T00:33:03Z",
+      "ml_home": 3.03,
+      "ml_away": 1.41,
+      "spread_home": 6.5,
+      "spread_home_price": 1.92,
+      "spread_away": -6.5,
+      "spread_away_price": 1.88,
+      "total": 220.5,
+      "over_price": 1.85,
+      "under_total": 220.5,
+      "under_price": 1.96
+     }
+    ],
+    "spread_home": 6.5,
+    "total": 220.5,
+    "ml_home_prob": 0.3176,
+    "best": {
+     "ml_home": {
+      "price": 3.03,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "ml_away": {
+      "price": 1.41,
+      "book": "Sportsbet",
+      "point": null
+     },
+     "spread_home": {
+      "price": 1.92,
+      "book": "Sportsbet",
+      "point": 6.5
+     },
+     "spread_away": {
+      "price": 1.88,
+      "book": "Sportsbet",
+      "point": -6.5
+     },
+     "over": {
+      "price": 1.85,
+      "book": "Sportsbet",
+      "point": 220.5
+     },
+     "under": {
+      "price": 1.96,
+      "book": "Sportsbet",
+      "point": 220.5
+     }
+    }
+   },
+   "edges": {
+    "spread": {
+     "side": "NY",
+     "side_is_home": false,
+     "line": -6.5,
+     "edge_pts": 0.1,
+     "prob": 0.502,
+     "price": 1.88,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "total": {
+     "side": "Over",
+     "line": 220.5,
+     "edge_pts": 3.1,
+     "prob": 0.565,
+     "price": 1.85,
+     "book": "Sportsbet",
+     "pick": false,
+     "strong": false
+    },
+    "ml": {
+     "side": "NO",
+     "side_is_home": true,
+     "prob": 0.325,
+     "market_prob": 0.318,
+     "edge": 0.007,
+     "price": 3.03,
+     "book": "Sportsbet",
+     "ev": -0.017,
+     "pick": false,
+     "strong": false
+    }
+   },
    "injuries": {
     "home": [
-     {
-      "athlete_id": 4683634,
-      "name": "Bennedict Mathurin",
-      "pos": "G",
-      "status": "Out",
-      "short": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
-      "long": "Mathurin will remain on the inactive list for a fifth consecutive contest due to plantar fasciitis. His next chance to play will come Wednesday against New York, though his absence shouldn't cause any significant waves in the rotation.",
-      "date": "2026-12-14T20:51Z",
-      "return_date": "2026-12-16",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 15.7,
-      "gs36": 8.2
-     },
      {
       "athlete_id": 4997538,
       "name": "Karlo Matkovic",
       "pos": "F",
       "status": "Out",
-      "short": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
-      "long": "Matkovic hasn't seen game action since Nov. 30. During his absence, the backup big man has popped up on the injury report as probable a few times, but he ultimately doesn't get clearance. Even when he's available, Matkovic isn't guaranteed a major role.",
-      "date": "2026-12-14T20:48Z",
-      "return_date": "2026-12-16",
+      "short": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
+      "long": "Matkovic will miss a sixth consecutive outing due to left Achilles tendinitis. His next opportunity to take the court will arrive Friday against the Kings.",
+      "date": "2026-12-15T23:14Z",
+      "return_date": "2026-12-18",
       "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
@@ -3604,6 +3780,23 @@
       "recent_share": 0.4,
       "mpg": 13.9,
       "gs36": 6.7
+     },
+     {
+      "athlete_id": 4683634,
+      "name": "Bennedict Mathurin",
+      "pos": "G",
+      "status": "Out",
+      "short": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
+      "long": "Mathurin is set to miss a sixth consecutive game due to plantar fasciitis in his left foot. He's played a total of six minutes over the Pelicans' previous 14 games, and his next chance to suit up will come against the Kings on Friday.",
+      "date": "2026-12-15T23:11Z",
+      "return_date": "2026-12-18",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 15.7,
+      "gs36": 8.2
      }
     ],
     "away": [
@@ -3612,9 +3805,9 @@
       "name": "Mohamed Diawara",
       "pos": "F",
       "status": "Out",
-      "short": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes.",
-      "long": "It's unclear as to when Diawara suffered the injury, but he won't be available for the final quarter of Monday's action. Landry Shamet could be asked to eat up a few minutes in the frontcourt with Diawara sidelined.",
-      "date": "2026-12-15T22:49Z",
+      "short": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+      "long": "Diawara left Monday's win over the Rockets due to a left calf strain after eight minutes of play. He's now been ruled out a full day in advance, which typically is not a great sign. Landry Shamet should absorb some of Diawara's vacated minutes, while Pacome Dadiet could earn more opportunities off the bench.",
+      "date": "2026-12-15T22:52Z",
       "return_date": "2026-12-18",
       "prob_out": 1.0,
       "value": 0.0,
@@ -3703,7 +3896,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:42:28Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -3715,7 +3908,7 @@
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -3771,18 +3964,18 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 118.4,
-    "away_pts": 116.0,
-    "margin": 2.4,
+    "home_pts": 118.5,
+    "away_pts": 115.9,
+    "margin": 2.5,
     "total": 234.4,
-    "margin_raw": 2.4,
+    "margin_raw": 2.5,
     "total_raw": 233.4,
-    "home_win_prob": 0.566,
-    "home_line": -2.4,
+    "home_win_prob": 0.57,
+    "home_line": -2.5,
     "base_margin": 3.6,
     "base_total": 233.6,
     "injury_home": 1.22,
-    "injury_away": 0.0,
+    "injury_away": 0.15,
     "hca": 1.7
    },
    "comps": {
@@ -3790,7 +3983,7 @@
      "strength": 1.89,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": -1.22,
+     "injuries": -1.07,
      "self_correction": 0.0
     },
     "total": {
@@ -3800,15 +3993,15 @@
      "defense": 1.96,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": -0.24,
+     "injuries": -0.27,
      "playoff": 0.0,
      "self_correction": 1.01
     }
    },
    "why": {
-    "winner": "Grizzlies rate +3.6 per game vs Heat +1.7, so MEM is 1.9 pts better on a neutral floor. Home court adds 1.7 for MEM. Injuries: MEM without Jerome (out), Lovering (day-to-day) - net effect 1.2 pts to MIA. Expected result: MEM by 2.4, which makes a 57% win chance. Sportsbet gives MEM 45%. The model rates MEM 11% higher than Sportsbet does (\u2605 big gap), so its value side is MEM at 2.12.",
-    "line": "Model line MEM -2.4; Sportsbet MIA -2.5. The model has Heat losing, 4.9 pts away from Sportsbet's line, so its side is MEM +2.5 (it gives that 63% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
-    "total": "Model 234.4 vs Sportsbet 231.5, so it leans Over by 2.9 pts (56% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses +7.2 (MEM offense +2.1, MIA offense +5.1), defenses +2.0 (MEM defense -1.5, MIA defense +3.4; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.2, self-correction +1.0 = 234.4."
+    "winner": "Grizzlies rate +3.6 per game vs Heat +1.7, so MEM is 1.9 pts better on a neutral floor. Home court adds 1.7 for MEM. Injuries: MEM without Jerome (out), Lovering (day-to-day); MIA without Jovic (day-to-day) - net effect 1.1 pts to MIA. Expected result: MEM by 2.5, which makes a 57% win chance. Sportsbet gives MEM 45%. The model rates MEM 12% higher than Sportsbet does (\u2605 big gap), so its value side is MEM at 2.12.",
+    "line": "Model line MEM -2.5; Sportsbet MIA -2.5. The model has Heat losing, 5.0 pts away from Sportsbet's line, so its side is MEM +2.5 (it gives that 64% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
+    "total": "Model 234.4 vs Sportsbet 231.5, so it leans Over by 2.9 pts (56% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses +7.2 (MEM offense +2.1, MIA offense +5.1), defenses +2.0 (MEM defense -1.5, MIA defense +3.4; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.3, self-correction +1.0 = 234.4."
    },
    "market": {
     "source": "au",
@@ -3816,7 +4009,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-15T22:57:07Z",
+      "updated": "2026-12-16T00:33:03Z",
       "ml_home": 2.12,
       "ml_away": 1.75,
       "spread_home": 2.5,
@@ -3870,8 +4063,8 @@
      "side": "MEM",
      "side_is_home": true,
      "line": 2.5,
-     "edge_pts": 4.9,
-     "prob": 0.632,
+     "edge_pts": 5.0,
+     "prob": 0.636,
      "price": 1.88,
      "book": "Sportsbet",
      "pick": true,
@@ -3890,12 +4083,12 @@
     "ml": {
      "side": "MEM",
      "side_is_home": true,
-     "prob": 0.566,
+     "prob": 0.57,
      "market_prob": 0.452,
-     "edge": 0.113,
+     "edge": 0.117,
      "price": 2.12,
      "book": "Sportsbet",
-     "ev": 0.199,
+     "ev": 0.207,
      "pick": true,
      "strong": true
     }
@@ -3920,6 +4113,23 @@
       "gs36": 16.2
      },
      {
+      "athlete_id": 5231919,
+      "name": "Karim Lopez",
+      "pos": "F",
+      "status": "Out",
+      "short": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+      "long": "Lopez remains on the shelf with a hamstring strain. The rookie guard can be considered out indefinitely until Memphis suggests otherwise.",
+      "date": "2026-12-15T23:20Z",
+      "return_date": "2026-12-21",
+      "prob_out": 1.0,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 3.1,
+      "gs36": 7.6
+     },
+     {
       "athlete_id": 4596528,
       "name": "Lawson Lovering",
       "pos": "C",
@@ -3935,23 +4145,6 @@
       "recent_share": 0.62,
       "mpg": 12.5,
       "gs36": 5.0
-     },
-     {
-      "athlete_id": 5231919,
-      "name": "Karim Lopez",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
-      "long": "Lopez will miss a second consecutive contest due to a right hamstring strain. His next chance to play will come Wednesday against the Heat.",
-      "date": "2026-12-15T03:46Z",
-      "return_date": "2026-12-16",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 3.1,
-      "gs36": 7.6
      },
      {
       "athlete_id": 5041935,
@@ -4005,7 +4198,25 @@
       "gs36": null
      }
     ],
-    "away": []
+    "away": [
+     {
+      "athlete_id": 4997528,
+      "name": "Nikola Jovic",
+      "pos": "F",
+      "status": "Day-To-Day",
+      "short": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
+      "long": "Jovic popped up on the injury report due to left elbow soreness. He's played well over his last four games, averaging 10.3 points, 3.3 rebounds, 3.3 assists and 2.5 three-pointers in 18.0 minutes during that stretch. If Jovic is sidelined, Pelle Larsson and Andrew Wiggins would likely divvy up the vacated minutes.",
+      "date": "2026-12-15T23:08Z",
+      "return_date": "2026-12-16",
+      "prob_out": 0.35,
+      "value": 0.43,
+      "impact": 0.15,
+      "rotation": true,
+      "recent_share": 0.7,
+      "mpg": 14.4,
+      "gs36": 14.8
+     }
+    ]
    },
    "news": {
     "home": [
@@ -4018,7 +4229,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -4050,7 +4261,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -4100,7 +4311,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
     "off": 2.6,
     "def": 3.1,
-    "net": 5.8,
+    "net": 5.7,
     "rest_days": 1,
     "b2b": false
    },
@@ -4119,16 +4330,16 @@
    },
    "model": {
     "home_pts": 121.9,
-    "away_pts": 106.9,
-    "margin": 15.0,
-    "total": 228.7,
-    "margin_raw": 15.0,
+    "away_pts": 106.8,
+    "margin": 15.1,
+    "total": 228.8,
+    "margin_raw": 15.1,
     "total_raw": 227.7,
-    "home_win_prob": 0.851,
-    "home_line": -15.0,
+    "home_win_prob": 0.852,
+    "home_line": -15.1,
     "base_margin": 15.5,
     "base_total": 228.2,
-    "injury_home": 1.31,
+    "injury_home": 1.23,
     "injury_away": 0.79,
     "hca": 1.7
    },
@@ -4137,7 +4348,7 @@
      "strength": 13.83,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": -0.52,
+     "injuries": -0.44,
      "self_correction": 0.0
     },
     "total": {
@@ -4147,15 +4358,15 @@
      "defense": 3.0,
      "home_court": 1.71,
      "rest": 0.0,
-     "injuries": -0.42,
+     "injuries": -0.4,
      "playoff": 0.0,
      "self_correction": 1.01
     }
    },
    "why": {
-    "winner": "Rockets rate +5.8 per game vs Bucks -8.1, so HOU is 13.9 pts better on a neutral floor. Home court adds 1.7 for HOU. Injuries: HOU without Sengun (day-to-day), VanVleet (day-to-day); MIL without Jaquez (out), Ament (day-to-day), Kuzma (day-to-day), 1 more - net effect 0.5 pts to MIL. Expected result: HOU by 15.0, which makes a 85% win chance.",
-    "line": "Model line HOU -15.0. The market has not posted a line yet.",
-    "total": "Model total 228.7. The market has not posted a total yet. League-average game 224.8, offenses +0.7 (HOU offense +2.6, MIL offense -2.0), defenses +3.0 (HOU defense -3.1, MIL defense +6.1; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.4, self-correction +1.0 = 228.7."
+    "winner": "Rockets rate +5.7 per game vs Bucks -8.1, so HOU is 13.8 pts better on a neutral floor. Home court adds 1.7 for HOU. Injuries: HOU without Sengun (day-to-day); MIL without Jaquez (out), Ament (day-to-day), Kuzma (day-to-day), 1 more - they roughly cancel out. Expected result: HOU by 15.1, which makes a 85% win chance.",
+    "line": "Model line HOU -15.1. The market has not posted a line yet.",
+    "total": "Model total 228.8. The market has not posted a total yet. League-average game 224.8, offenses +0.7 (HOU offense +2.6, MIL offense -2.0), defenses +3.0 (HOU defense -3.1, MIL defense +6.1; a good defense lowers the total), recent league scoring trend -2.0, home/rest +1.7, injuries -0.4, self-correction +1.0 = 228.8."
    },
    "market": null,
    "edges": {},
@@ -4166,9 +4377,9 @@
       "name": "Alperen Sengun",
       "pos": "C",
       "status": "Day-To-Day",
-      "short": "Sengun (illness) is listed as out for Monday's game against New York.",
-      "long": "Sengun hasn't missed a game in over a month, but he won't play Monday versus the Knicks due to an illness. His next opportunity to get on the court will come Wednesday against Milwaukee. In the meantime, Jabari Smith, Clint Capela and Steven Adams are expected to see work at the five.",
-      "date": "2026-12-15T04:03Z",
+      "short": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
+      "long": "Sengun missed Monday's loss to the Knicks due to an illness, and the same ailment will leave his status for Wednesday's home game up in the air. If Sengun remains sidelined, his next chance to suit up will come against the Grizzlies on Friday.",
+      "date": "2026-12-15T23:21Z",
       "return_date": "2026-12-16",
       "prob_out": 0.35,
       "value": 3.53,
@@ -4177,23 +4388,6 @@
       "recent_share": 0.9,
       "mpg": 33.5,
       "gs36": 22.1
-     },
-     {
-      "athlete_id": 2991230,
-      "name": "Fred VanVleet",
-      "pos": "G",
-      "status": "Day-To-Day",
-      "short": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
-      "long": "VanVleet will sit out the second leg of Houston's back-to-back for right knee injury management. Reed Sheppard should see increased playing time and ball-handling responsibilities in his absence. VanVleet's next opportunity to return will come Wednesday against Milwaukee.",
-      "date": "2026-12-15T04:03Z",
-      "return_date": "2026-12-16",
-      "prob_out": 0.35,
-      "value": 0.21,
-      "impact": 0.07,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 30.3,
-      "gs36": 12.7
      }
     ],
     "away": [
@@ -4272,7 +4466,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -4310,13 +4504,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T22:39:30Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -4426,9 +4620,9 @@
       "name": "Joan Beringer",
       "pos": "F",
       "status": "Day-To-Day",
-      "short": "Beringer won't return to Monday's game against Utah due to a left knee sprain. He totaled three rebounds and one steal in eight minutes prior to exiting.",
-      "long": "Beringer was listed as questionable due to a left knee sprain leading up to Monday's tipoff, so it appears he's aggravated an existing injury. Trey Lyles could pick up more changes the rest of the way Monday as a result. Beringer can be considered day-to-day until the team has another update to share.",
-      "date": "2026-12-15T03:32Z",
+      "short": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+      "long": "Beringer left early Monday versus Utah and was diagnosed with a left knee sprain. Trey Lyles would likely step into a bigger role in the frontcourt is Beringer is unavailable.",
+      "date": "2026-12-15T23:08Z",
       "return_date": "2026-12-16",
       "prob_out": 0.35,
       "value": 0.79,
@@ -4443,9 +4637,9 @@
       "name": "Terrence Shannon Jr.",
       "pos": "G",
       "status": "Day-To-Day",
-      "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
-      "long": "Shannon will miss a second consecutive contest due to a left wrist contusion, and his next chance to play will come Wednesday against the Lakers. With Jaylen Clark (hamstring) also out, Zyon Pullin, Bones Hyland and Cody Williams are all candidates for increased playing time, especially if LaMelo Ball (ankle) is downgraded from questionable to out.",
-      "date": "2026-12-15T04:31Z",
+      "short": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
+      "long": "Shannon has sat out the past two games due to a bruised left wrist, but perhaps he'll be able to get back out there for Wednesday's game. If Shannon is cleared to return, Bones Hyland's minutes will dip.",
+      "date": "2026-12-15T23:12Z",
       "return_date": "2026-12-16",
       "prob_out": 0.35,
       "value": 0.49,
@@ -4460,9 +4654,9 @@
       "name": "Jaylen Clark",
       "pos": "G",
       "status": "Out",
-      "short": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
-      "long": "Clark appears to be progressing toward a return to action, though he'll still miss a 14th consecutive contest due to a right hamstring strain. He can be considered questionable for Wednesday's game against the Lakers until the Timberwolves offer an update on his status.",
-      "date": "2026-12-14T18:48Z",
+      "short": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
+      "long": "Clark is attempting to return from an extended absence with a hamstring strain. Minnesota is likely to re-evaluate him closer to tipoff Wednesday.",
+      "date": "2026-12-15T23:10Z",
       "return_date": "2026-12-16",
       "prob_out": 1.0,
       "value": 0.0,
@@ -4513,9 +4707,9 @@
       "name": "Luka Doncic",
       "pos": "G",
       "status": "Day-To-Day",
-      "short": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
-      "long": "Doncic has already been ruled out Monday, though his return from a bruised right calf appears to be on the horizon. If he gets through Tuesday's workout without issue, he could return as soon as Wednesday in Minnesota.",
-      "date": "2026-12-15T05:39Z",
+      "short": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
+      "long": "Doncic has missed the past two games due to a bruised right calf, but it looks like there's a chance he'll be able to get back out there for Wednesday's match. If Doncic is cleared to return, Quentin Grimes would likely head back to the second unit and there would be fewer minutes available for Collin Sexton.",
+      "date": "2026-12-15T23:08Z",
       "return_date": "2026-12-16",
       "prob_out": 0.35,
       "value": 4.61,
@@ -4529,12 +4723,12 @@
       "athlete_id": 4683774,
       "name": "Bronny James",
       "pos": "G",
-      "status": "Day-To-Day",
-      "short": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
-      "long": "James was a late addition to the injury report, though his absence shouldn't impact the rotation. His next chance to suit up will come Wednesday at Minnesota.",
-      "date": "2026-12-15T05:39Z",
-      "return_date": "2026-12-16",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "James (illness) is out for Wednesday's game in Minnesota.",
+      "long": "This will be James' second straight game on the sidelines due to an illness. His next chance to suit up will come in a rematch with the Timberwolves on Friday.",
+      "date": "2026-12-15T23:09Z",
+      "return_date": "2026-12-18",
+      "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
       "rotation": false,
@@ -4549,13 +4743,13 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:09:10Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
@@ -4587,7 +4781,7 @@
      {
       "headline": "NBA trade deadline: Every player who can and cannot be dealt",
       "description": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
-      "published": "2026-12-15T21:09:10Z",
+      "published": "2026-12-15T23:12:29Z",
       "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
      },
      {
@@ -4599,7 +4793,7 @@
      {
       "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
       "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "published": "2026-12-15T19:04:36Z",
+      "published": "2026-12-15T22:42:15Z",
       "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
      },
      {
