@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T16:37:49.699537+00:00",
+ "generated_at": "2026-12-21T15:52:11.772570+00:00",
  "params": {
   "half_life_days": 90,
   "ridge": 4,
   "prior_season_weight": 0.7,
-  "injury_k": 0.5,
-  "injury_repl": 12.0,
-  "drift_half_life_days": 7,
-  "margin_sigma": 14.46,
-  "total_sigma": 18.83,
+  "injury_k": 0.35,
+  "injury_repl": 10.0,
+  "drift_half_life_days": 14,
+  "margin_sigma": 14.41,
+  "total_sigma": 18.77,
   "self_correct_margin": false,
   "self_correct_total": true
  },
@@ -127,7 +127,7 @@
   },
   {
    "month": "2026-12",
-   "games": 74,
+   "games": 129,
    "half_life_days": 90,
    "ridge": 4,
    "prior_season_weight": 0.7,
@@ -137,10 +137,10 @@
   }
  ],
  "self_correction": {
-  "margin_mae_without": 11.379,
-  "margin_mae_with": 11.393,
-  "total_mae_without": 14.984,
-  "total_mae_with": 14.973,
+  "margin_mae_without": 11.32,
+  "margin_mae_with": 11.334,
+  "total_mae_without": 14.93,
+  "total_mae_with": 14.921,
   "margin_on": false,
   "total_on": true,
   "window": 200,
@@ -155,43 +155,43 @@
    "market_total_mae": 14.5,
    "model_winner_acc": 0.6854,
    "market_winner_acc": 0.6847,
-   "model_logloss": 0.5949,
+   "model_logloss": 0.5948,
    "spread_by_edge": [
     {
      "min_edge": 0,
-     "bets": 1113,
-     "wins": 535,
-     "losses": 578,
+     "bets": 1111,
+     "wins": 534,
+     "losses": 577,
      "pushes": 0,
-     "win_pct": 0.4807,
-     "roi": -0.0819
+     "win_pct": 0.4806,
+     "roi": -0.082
     },
     {
      "min_edge": 1,
-     "bets": 938,
-     "wins": 448,
+     "bets": 937,
+     "wins": 447,
      "losses": 490,
      "pushes": 0,
-     "win_pct": 0.4776,
-     "roi": -0.0878
+     "win_pct": 0.4771,
+     "roi": -0.0888
     },
     {
      "min_edge": 2,
-     "bets": 649,
-     "wins": 313,
-     "losses": 336,
+     "bets": 651,
+     "wins": 314,
+     "losses": 337,
      "pushes": 0,
      "win_pct": 0.4823,
-     "roi": -0.0788
+     "roi": -0.0787
     },
     {
      "min_edge": 3,
-     "bets": 406,
+     "bets": 407,
      "wins": 184,
-     "losses": 222,
+     "losses": 223,
      "pushes": 0,
-     "win_pct": 0.4532,
-     "roi": -0.1344
+     "win_pct": 0.4521,
+     "roi": -0.1365
     },
     {
      "min_edge": 4,
@@ -213,100 +213,100 @@
     },
     {
      "min_edge": 6,
-     "bets": 102,
+     "bets": 101,
      "wins": 51,
-     "losses": 51,
+     "losses": 50,
      "pushes": 0,
-     "win_pct": 0.5,
-     "roi": -0.045
+     "win_pct": 0.505,
+     "roi": -0.0355
     }
    ],
    "total_by_edge": [
     {
      "min_edge": 0,
-     "bets": 1191,
-     "wins": 605,
-     "losses": 586,
+     "bets": 1193,
+     "wins": 606,
+     "losses": 587,
      "pushes": 0,
      "win_pct": 0.508,
      "roi": -0.0298
     },
     {
      "min_edge": 1,
-     "bets": 1067,
-     "wins": 541,
+     "bets": 1069,
+     "wins": 543,
      "losses": 526,
      "pushes": 0,
-     "win_pct": 0.507,
-     "roi": -0.0316
+     "win_pct": 0.508,
+     "roi": -0.0298
     },
     {
      "min_edge": 2,
-     "bets": 832,
-     "wins": 421,
-     "losses": 411,
+     "bets": 829,
+     "wins": 420,
+     "losses": 409,
      "pushes": 0,
-     "win_pct": 0.506,
-     "roi": -0.0335
+     "win_pct": 0.5066,
+     "roi": -0.0323
     },
     {
      "min_edge": 3,
-     "bets": 644,
-     "wins": 319,
-     "losses": 325,
+     "bets": 647,
+     "wins": 321,
+     "losses": 326,
      "pushes": 0,
-     "win_pct": 0.4953,
-     "roi": -0.0539
+     "win_pct": 0.4961,
+     "roi": -0.0524
     },
     {
      "min_edge": 4,
      "bets": 488,
-     "wins": 238,
-     "losses": 250,
+     "wins": 240,
+     "losses": 248,
      "pushes": 0,
-     "win_pct": 0.4877,
-     "roi": -0.0685
+     "win_pct": 0.4918,
+     "roi": -0.0607
     },
     {
      "min_edge": 5,
      "bets": 363,
-     "wins": 175,
-     "losses": 188,
+     "wins": 176,
+     "losses": 187,
      "pushes": 0,
-     "win_pct": 0.4821,
-     "roi": -0.0792
+     "win_pct": 0.4848,
+     "roi": -0.0739
     },
     {
      "min_edge": 6,
      "bets": 251,
-     "wins": 117,
-     "losses": 134,
+     "wins": 118,
+     "losses": 133,
      "pushes": 0,
-     "win_pct": 0.4661,
-     "roi": -0.1097
+     "win_pct": 0.4701,
+     "roi": -0.1021
     }
    ],
    "moneyline_by_edge": [
     {
      "min_edge": 0.03,
-     "bets": 908,
+     "bets": 904,
      "wins": 297,
-     "win_pct": 0.3271,
-     "roi": -0.111
+     "win_pct": 0.3285,
+     "roi": -0.1071
     },
     {
      "min_edge": 0.05,
-     "bets": 674,
-     "wins": 221,
-     "win_pct": 0.3279,
-     "roi": -0.0843
+     "bets": 675,
+     "wins": 223,
+     "win_pct": 0.3304,
+     "roi": -0.0809
     },
     {
      "min_edge": 0.08,
-     "bets": 422,
-     "wins": 129,
-     "win_pct": 0.3057,
-     "roi": -0.0972
+     "bets": 421,
+     "wins": 127,
+     "win_pct": 0.3017,
+     "roi": -0.1168
     }
    ],
    "bands": {
@@ -320,12 +320,12 @@
       "roi": -0.0726
      },
      "check": {
-      "bets": 201,
+      "bets": 202,
       "wins": 86,
-      "losses": 115,
+      "losses": 116,
       "pushes": 0,
-      "win_pct": 0.4279,
-      "roi": -0.1828
+      "win_pct": 0.4257,
+      "roi": -0.1868
      },
      "star": {
       "bets": 205,
@@ -339,542 +339,542 @@
     "total": {
      "all": {
       "bets": 1316,
-      "wins": 666,
-      "losses": 650,
+      "wins": 664,
+      "losses": 652,
       "pushes": 0,
-      "win_pct": 0.5061,
-      "roi": -0.0334
+      "win_pct": 0.5046,
+      "roi": -0.0363
      },
      "check": {
       "bets": 237,
-      "wins": 121,
-      "losses": 116,
+      "wins": 122,
+      "losses": 115,
       "pushes": 0,
-      "win_pct": 0.5105,
-      "roi": -0.0249
+      "win_pct": 0.5148,
+      "roi": -0.0168
      },
      "star": {
       "bets": 251,
-      "wins": 117,
-      "losses": 134,
+      "wins": 118,
+      "losses": 133,
       "pushes": 0,
-      "win_pct": 0.4661,
-      "roi": -0.1097
+      "win_pct": 0.4701,
+      "roi": -0.1021
      }
     },
     "ml": {
      "all": {
       "bets": 1315,
-      "wins": 491,
-      "losses": 824,
+      "wins": 492,
+      "losses": 823,
       "pushes": 0,
-      "win_pct": 0.3734,
-      "roi": -0.0827
+      "win_pct": 0.3741,
+      "roi": -0.0822
      },
      "check": {
-      "bets": 252,
-      "wins": 92,
-      "losses": 160,
+      "bets": 254,
+      "wins": 96,
+      "losses": 158,
       "pushes": 0,
-      "win_pct": 0.3651,
-      "roi": -0.0625
+      "win_pct": 0.378,
+      "roi": -0.0214
      },
      "star": {
-      "bets": 422,
-      "wins": 129,
-      "losses": 293,
+      "bets": 421,
+      "wins": 127,
+      "losses": 294,
       "pushes": 0,
-      "win_pct": 0.3057,
-      "roi": -0.0972
+      "win_pct": 0.3017,
+      "roi": -0.1168
      }
     }
    },
    "no_injury_margin_mae": 11.49
   },
   "2026-27": {
-   "games": 370,
-   "model_margin_mae": 11.32,
-   "market_margin_mae": 10.84,
-   "model_total_mae": 14.97,
-   "market_total_mae": 14.16,
-   "model_winner_acc": 0.6324,
-   "market_winner_acc": 0.6595,
-   "model_logloss": 0.6319,
+   "games": 425,
+   "model_margin_mae": 11.09,
+   "market_margin_mae": 10.67,
+   "model_total_mae": 14.77,
+   "market_total_mae": 14.0,
+   "model_winner_acc": 0.6353,
+   "market_winner_acc": 0.6612,
+   "model_logloss": 0.6321,
    "spread_by_edge": [
     {
      "min_edge": 0,
-     "bets": 316,
-     "wins": 154,
-     "losses": 162,
+     "bets": 366,
+     "wins": 180,
+     "losses": 186,
      "pushes": 0,
-     "win_pct": 0.4873,
-     "roi": -0.0692
+     "win_pct": 0.4918,
+     "roi": -0.0607
     },
     {
      "min_edge": 1,
-     "bets": 263,
-     "wins": 126,
-     "losses": 137,
+     "bets": 305,
+     "wins": 147,
+     "losses": 158,
      "pushes": 0,
-     "win_pct": 0.4791,
-     "roi": -0.0849
+     "win_pct": 0.482,
+     "roi": -0.0794
     },
     {
      "min_edge": 2,
-     "bets": 197,
-     "wins": 89,
-     "losses": 108,
+     "bets": 223,
+     "wins": 104,
+     "losses": 119,
      "pushes": 0,
-     "win_pct": 0.4518,
-     "roi": -0.1371
+     "win_pct": 0.4664,
+     "roi": -0.1092
     },
     {
      "min_edge": 3,
-     "bets": 126,
-     "wins": 60,
-     "losses": 66,
+     "bets": 142,
+     "wins": 68,
+     "losses": 74,
      "pushes": 0,
-     "win_pct": 0.4762,
-     "roi": -0.0905
+     "win_pct": 0.4789,
+     "roi": -0.0854
     },
     {
      "min_edge": 4,
-     "bets": 76,
-     "wins": 33,
-     "losses": 43,
+     "bets": 83,
+     "wins": 36,
+     "losses": 47,
      "pushes": 0,
-     "win_pct": 0.4342,
-     "roi": -0.1707
+     "win_pct": 0.4337,
+     "roi": -0.1716
     },
     {
      "min_edge": 5,
-     "bets": 47,
-     "wins": 19,
-     "losses": 28,
+     "bets": 49,
+     "wins": 20,
+     "losses": 29,
      "pushes": 0,
-     "win_pct": 0.4043,
-     "roi": -0.2279
+     "win_pct": 0.4082,
+     "roi": -0.2204
     },
     {
      "min_edge": 6,
-     "bets": 20,
-     "wins": 7,
-     "losses": 13,
+     "bets": 22,
+     "wins": 8,
+     "losses": 14,
      "pushes": 0,
-     "win_pct": 0.35,
-     "roi": -0.3315
+     "win_pct": 0.3636,
+     "roi": -0.3055
     }
    ],
    "total_by_edge": [
     {
      "min_edge": 0,
-     "bets": 334,
-     "wins": 146,
-     "losses": 188,
+     "bets": 384,
+     "wins": 174,
+     "losses": 210,
      "pushes": 0,
-     "win_pct": 0.4371,
-     "roi": -0.1651
+     "win_pct": 0.4531,
+     "roi": -0.1345
     },
     {
      "min_edge": 1,
-     "bets": 300,
-     "wins": 129,
-     "losses": 171,
+     "bets": 345,
+     "wins": 152,
+     "losses": 193,
      "pushes": 0,
-     "win_pct": 0.43,
-     "roi": -0.1787
+     "win_pct": 0.4406,
+     "roi": -0.1585
     },
     {
      "min_edge": 2,
-     "bets": 222,
-     "wins": 95,
-     "losses": 127,
+     "bets": 266,
+     "wins": 118,
+     "losses": 148,
      "pushes": 0,
-     "win_pct": 0.4279,
-     "roi": -0.1827
+     "win_pct": 0.4436,
+     "roi": -0.1527
     },
     {
      "min_edge": 3,
-     "bets": 155,
-     "wins": 62,
-     "losses": 93,
+     "bets": 185,
+     "wins": 77,
+     "losses": 108,
      "pushes": 0,
-     "win_pct": 0.4,
-     "roi": -0.236
+     "win_pct": 0.4162,
+     "roi": -0.205
     },
     {
      "min_edge": 4,
-     "bets": 109,
-     "wins": 41,
-     "losses": 68,
+     "bets": 131,
+     "wins": 51,
+     "losses": 80,
      "pushes": 0,
-     "win_pct": 0.3761,
-     "roi": -0.2816
+     "win_pct": 0.3893,
+     "roi": -0.2564
     },
     {
      "min_edge": 5,
-     "bets": 67,
-     "wins": 24,
-     "losses": 43,
+     "bets": 77,
+     "wins": 30,
+     "losses": 47,
      "pushes": 0,
-     "win_pct": 0.3582,
-     "roi": -0.3158
+     "win_pct": 0.3896,
+     "roi": -0.2558
     },
     {
      "min_edge": 6,
-     "bets": 34,
-     "wins": 12,
-     "losses": 22,
+     "bets": 38,
+     "wins": 14,
+     "losses": 24,
      "pushes": 0,
-     "win_pct": 0.3529,
-     "roi": -0.3259
+     "win_pct": 0.3684,
+     "roi": -0.2963
     }
    ],
    "moneyline_by_edge": [
     {
      "min_edge": 0.03,
-     "bets": 254,
-     "wins": 104,
-     "win_pct": 0.4094,
-     "roi": -0.1194
+     "bets": 301,
+     "wins": 124,
+     "win_pct": 0.412,
+     "roi": -0.111
     },
     {
      "min_edge": 0.05,
-     "bets": 188,
-     "wins": 80,
-     "win_pct": 0.4255,
-     "roi": -0.0671
+     "bets": 215,
+     "wins": 92,
+     "win_pct": 0.4279,
+     "roi": -0.0754
     },
     {
      "min_edge": 0.08,
-     "bets": 110,
-     "wins": 41,
-     "win_pct": 0.3727,
-     "roi": -0.1867
+     "bets": 123,
+     "wins": 44,
+     "win_pct": 0.3577,
+     "roi": -0.2151
     }
    ],
    "bands": {
     "spread": {
      "all": {
-      "bets": 370,
-      "wins": 187,
-      "losses": 183,
+      "bets": 425,
+      "wins": 216,
+      "losses": 209,
       "pushes": 0,
-      "win_pct": 0.5054,
-      "roi": -0.0347
+      "win_pct": 0.5082,
+      "roi": -0.0293
      },
      "check": {
-      "bets": 67,
-      "wins": 34,
-      "losses": 33,
+      "bets": 81,
+      "wins": 41,
+      "losses": 40,
       "pushes": 0,
-      "win_pct": 0.5075,
-      "roi": -0.0307
+      "win_pct": 0.5062,
+      "roi": -0.0332
      },
      "star": {
-      "bets": 59,
-      "wins": 26,
-      "losses": 33,
+      "bets": 61,
+      "wins": 27,
+      "losses": 34,
       "pushes": 0,
-      "win_pct": 0.4407,
-      "roi": -0.1583
+      "win_pct": 0.4426,
+      "roi": -0.1546
      }
     },
     "total": {
      "all": {
-      "bets": 370,
-      "wins": 158,
-      "losses": 212,
+      "bets": 425,
+      "wins": 187,
+      "losses": 238,
       "pushes": 0,
-      "win_pct": 0.427,
-      "roi": -0.1844
+      "win_pct": 0.44,
+      "roi": -0.1596
      },
      "check": {
-      "bets": 75,
-      "wins": 29,
-      "losses": 46,
+      "bets": 93,
+      "wins": 37,
+      "losses": 56,
       "pushes": 0,
-      "win_pct": 0.3867,
-      "roi": -0.2615
+      "win_pct": 0.3978,
+      "roi": -0.2401
      },
      "star": {
-      "bets": 34,
-      "wins": 12,
-      "losses": 22,
+      "bets": 38,
+      "wins": 14,
+      "losses": 24,
       "pushes": 0,
-      "win_pct": 0.3529,
-      "roi": -0.3259
+      "win_pct": 0.3684,
+      "roi": -0.2963
      }
     },
     "ml": {
      "all": {
-      "bets": 370,
-      "wins": 161,
-      "losses": 209,
+      "bets": 425,
+      "wins": 184,
+      "losses": 241,
       "pushes": 0,
-      "win_pct": 0.4351,
-      "roi": -0.1342
+      "win_pct": 0.4329,
+      "roi": -0.1317
      },
      "check": {
-      "bets": 78,
-      "wins": 39,
-      "losses": 39,
+      "bets": 92,
+      "wins": 48,
+      "losses": 44,
       "pushes": 0,
-      "win_pct": 0.5,
-      "roi": 0.1017
+      "win_pct": 0.5217,
+      "roi": 0.1113
      },
      "star": {
-      "bets": 110,
-      "wins": 41,
-      "losses": 69,
+      "bets": 123,
+      "wins": 44,
+      "losses": 79,
       "pushes": 0,
-      "win_pct": 0.3727,
-      "roi": -0.1867
+      "win_pct": 0.3577,
+      "roi": -0.2151
      }
     }
    },
-   "no_injury_margin_mae": 11.38
+   "no_injury_margin_mae": 11.14
   }
  },
  "all": {
-  "games": 1686,
-  "model_margin_mae": 11.38,
-  "market_margin_mae": 10.96,
-  "model_total_mae": 14.97,
-  "market_total_mae": 14.43,
-  "model_winner_acc": 0.6738,
-  "market_winner_acc": 0.6791,
-  "model_logloss": 0.603,
+  "games": 1741,
+  "model_margin_mae": 11.32,
+  "market_margin_mae": 10.92,
+  "model_total_mae": 14.92,
+  "market_total_mae": 14.38,
+  "model_winner_acc": 0.6732,
+  "market_winner_acc": 0.6789,
+  "model_logloss": 0.6039,
   "spread_by_edge": [
    {
     "min_edge": 0,
-    "bets": 1429,
-    "wins": 689,
-    "losses": 740,
+    "bets": 1477,
+    "wins": 714,
+    "losses": 763,
     "pushes": 0,
-    "win_pct": 0.4822,
-    "roi": -0.0791
+    "win_pct": 0.4834,
+    "roi": -0.0767
    },
    {
     "min_edge": 1,
-    "bets": 1201,
-    "wins": 574,
-    "losses": 627,
+    "bets": 1242,
+    "wins": 594,
+    "losses": 648,
     "pushes": 0,
-    "win_pct": 0.4779,
-    "roi": -0.0871
+    "win_pct": 0.4783,
+    "roi": -0.0865
    },
    {
     "min_edge": 2,
-    "bets": 846,
-    "wins": 402,
-    "losses": 444,
+    "bets": 874,
+    "wins": 418,
+    "losses": 456,
     "pushes": 0,
-    "win_pct": 0.4752,
-    "roi": -0.0924
+    "win_pct": 0.4783,
+    "roi": -0.0865
    },
    {
     "min_edge": 3,
-    "bets": 532,
-    "wins": 244,
-    "losses": 288,
+    "bets": 549,
+    "wins": 252,
+    "losses": 297,
     "pushes": 0,
-    "win_pct": 0.4586,
-    "roi": -0.124
+    "win_pct": 0.459,
+    "roi": -0.1233
    },
    {
     "min_edge": 4,
-    "bets": 332,
-    "wins": 153,
-    "losses": 179,
+    "bets": 339,
+    "wins": 156,
+    "losses": 183,
     "pushes": 0,
-    "win_pct": 0.4608,
-    "roi": -0.1198
+    "win_pct": 0.4602,
+    "roi": -0.1211
    },
    {
     "min_edge": 5,
-    "bets": 207,
-    "wins": 100,
-    "losses": 107,
+    "bets": 209,
+    "wins": 101,
+    "losses": 108,
     "pushes": 0,
-    "win_pct": 0.4831,
-    "roi": -0.0773
+    "win_pct": 0.4833,
+    "roi": -0.077
    },
    {
     "min_edge": 6,
-    "bets": 122,
-    "wins": 58,
+    "bets": 123,
+    "wins": 59,
     "losses": 64,
     "pushes": 0,
-    "win_pct": 0.4754,
-    "roi": -0.092
+    "win_pct": 0.4797,
+    "roi": -0.0838
    }
   ],
   "total_by_edge": [
    {
     "min_edge": 0,
-    "bets": 1525,
-    "wins": 751,
-    "losses": 774,
+    "bets": 1577,
+    "wins": 780,
+    "losses": 797,
     "pushes": 0,
-    "win_pct": 0.4925,
-    "roi": -0.0594
+    "win_pct": 0.4946,
+    "roi": -0.0553
    },
    {
     "min_edge": 1,
-    "bets": 1367,
-    "wins": 670,
-    "losses": 697,
+    "bets": 1414,
+    "wins": 695,
+    "losses": 719,
     "pushes": 0,
-    "win_pct": 0.4901,
-    "roi": -0.0639
+    "win_pct": 0.4915,
+    "roi": -0.0612
    },
    {
     "min_edge": 2,
-    "bets": 1054,
-    "wins": 516,
-    "losses": 538,
+    "bets": 1095,
+    "wins": 538,
+    "losses": 557,
     "pushes": 0,
-    "win_pct": 0.4896,
-    "roi": -0.0649
+    "win_pct": 0.4913,
+    "roi": -0.0616
    },
    {
     "min_edge": 3,
-    "bets": 799,
-    "wins": 381,
-    "losses": 418,
+    "bets": 832,
+    "wins": 398,
+    "losses": 434,
     "pushes": 0,
-    "win_pct": 0.4768,
-    "roi": -0.0892
+    "win_pct": 0.4784,
+    "roi": -0.0863
    },
    {
     "min_edge": 4,
-    "bets": 597,
-    "wins": 279,
-    "losses": 318,
+    "bets": 619,
+    "wins": 291,
+    "losses": 328,
     "pushes": 0,
-    "win_pct": 0.4673,
-    "roi": -0.1074
+    "win_pct": 0.4701,
+    "roi": -0.1021
    },
    {
     "min_edge": 5,
-    "bets": 430,
-    "wins": 199,
-    "losses": 231,
+    "bets": 440,
+    "wins": 206,
+    "losses": 234,
     "pushes": 0,
-    "win_pct": 0.4628,
-    "roi": -0.1161
+    "win_pct": 0.4682,
+    "roi": -0.1058
    },
    {
     "min_edge": 6,
-    "bets": 285,
-    "wins": 129,
-    "losses": 156,
+    "bets": 289,
+    "wins": 132,
+    "losses": 157,
     "pushes": 0,
-    "win_pct": 0.4526,
-    "roi": -0.1355
+    "win_pct": 0.4567,
+    "roi": -0.1276
    }
   ],
   "moneyline_by_edge": [
    {
     "min_edge": 0.03,
-    "bets": 1162,
-    "wins": 401,
-    "win_pct": 0.3451,
-    "roi": -0.1128
+    "bets": 1205,
+    "wins": 421,
+    "win_pct": 0.3494,
+    "roi": -0.1081
    },
    {
     "min_edge": 0.05,
-    "bets": 862,
-    "wins": 301,
-    "win_pct": 0.3492,
-    "roi": -0.0805
+    "bets": 890,
+    "wins": 315,
+    "win_pct": 0.3539,
+    "roi": -0.0796
    },
    {
     "min_edge": 0.08,
-    "bets": 532,
-    "wins": 170,
-    "win_pct": 0.3195,
-    "roi": -0.1157
+    "bets": 544,
+    "wins": 171,
+    "win_pct": 0.3143,
+    "roi": -0.1391
    }
   ],
   "bands": {
    "spread": {
     "all": {
-     "bets": 1686,
-     "wins": 826,
-     "losses": 860,
+     "bets": 1741,
+     "wins": 855,
+     "losses": 886,
      "pushes": 0,
-     "win_pct": 0.4899,
-     "roi": -0.0643
+     "win_pct": 0.4911,
+     "roi": -0.062
     },
     "check": {
-     "bets": 268,
-     "wins": 120,
-     "losses": 148,
+     "bets": 283,
+     "wins": 127,
+     "losses": 156,
      "pushes": 0,
-     "win_pct": 0.4478,
-     "roi": -0.1448
+     "win_pct": 0.4488,
+     "roi": -0.1429
     },
     "star": {
-     "bets": 264,
-     "wins": 124,
-     "losses": 140,
+     "bets": 266,
+     "wins": 125,
+     "losses": 141,
      "pushes": 0,
-     "win_pct": 0.4697,
-     "roi": -0.1029
+     "win_pct": 0.4699,
+     "roi": -0.1024
     }
    },
    "total": {
     "all": {
-     "bets": 1686,
-     "wins": 824,
-     "losses": 862,
+     "bets": 1741,
+     "wins": 851,
+     "losses": 890,
      "pushes": 0,
-     "win_pct": 0.4887,
-     "roi": -0.0665
+     "win_pct": 0.4888,
+     "roi": -0.0664
     },
     "check": {
-     "bets": 312,
-     "wins": 150,
-     "losses": 162,
+     "bets": 330,
+     "wins": 159,
+     "losses": 171,
      "pushes": 0,
-     "win_pct": 0.4808,
-     "roi": -0.0817
+     "win_pct": 0.4818,
+     "roi": -0.0797
     },
     "star": {
-     "bets": 285,
-     "wins": 129,
-     "losses": 156,
+     "bets": 289,
+     "wins": 132,
+     "losses": 157,
      "pushes": 0,
-     "win_pct": 0.4526,
-     "roi": -0.1355
+     "win_pct": 0.4567,
+     "roi": -0.1276
     }
    },
    "ml": {
     "all": {
-     "bets": 1685,
-     "wins": 652,
-     "losses": 1033,
+     "bets": 1740,
+     "wins": 676,
+     "losses": 1064,
      "pushes": 0,
-     "win_pct": 0.3869,
-     "roi": -0.094
+     "win_pct": 0.3885,
+     "roi": -0.0943
     },
     "check": {
-     "bets": 330,
-     "wins": 131,
-     "losses": 199,
+     "bets": 346,
+     "wins": 144,
+     "losses": 202,
      "pushes": 0,
-     "win_pct": 0.397,
-     "roi": -0.0237
+     "win_pct": 0.4162,
+     "roi": 0.0139
     },
     "star": {
-     "bets": 532,
-     "wins": 170,
-     "losses": 362,
+     "bets": 544,
+     "wins": 171,
+     "losses": 373,
      "pushes": 0,
-     "win_pct": 0.3195,
-     "roi": -0.1157
+     "win_pct": 0.3143,
+     "roi": -0.1391
     }
    }
   }
@@ -883,50 +883,50 @@
   {
    "bucket": "10-20%",
    "games": 38,
-   "predicted": 0.156,
+   "predicted": 0.155,
    "actual": 0.184
   },
   {
    "bucket": "20-30%",
-   "games": 130,
+   "games": 135,
    "predicted": 0.255,
-   "actual": 0.208
+   "actual": 0.215
   },
   {
    "bucket": "30-40%",
-   "games": 214,
+   "games": 221,
    "predicted": 0.356,
-   "actual": 0.336
+   "actual": 0.33
   },
   {
    "bucket": "40-50%",
-   "games": 308,
+   "games": 318,
    "predicted": 0.451,
-   "actual": 0.435
+   "actual": 0.434
   },
   {
    "bucket": "50-60%",
-   "games": 313,
+   "games": 324,
    "predicted": 0.554,
-   "actual": 0.559
+   "actual": 0.552
   },
   {
    "bucket": "60-70%",
-   "games": 312,
+   "games": 321,
    "predicted": 0.648,
-   "actual": 0.651
+   "actual": 0.654
   },
   {
    "bucket": "70-80%",
-   "games": 224,
-   "predicted": 0.748,
-   "actual": 0.786
+   "games": 233,
+   "predicted": 0.749,
+   "actual": 0.781
   },
   {
    "bucket": "80-90%",
-   "games": 130,
-   "predicted": 0.84,
-   "actual": 0.892
+   "games": 134,
+   "predicted": 0.841,
+   "actual": 0.896
   }
  ]
 }
