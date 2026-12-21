@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T00:05:33.469112+00:00",
+  "generated_at": "2026-12-21T13:50:01.359108+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "260",
-   "used": "240",
-   "fetched_at": "2026-12-21T00:05:33.780588+00:00"
+   "remaining": "257",
+   "used": "243",
+   "fetched_at": "2026-12-21T13:50:01.595155+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -33,64 +33,64 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 111.5,
-   "hca": 1.6,
-   "b2b_off": -0.1,
+   "mu": 111.7,
+   "hca": 1.5,
+   "b2b_off": -0.2,
    "b2b_def": 0.7,
-   "rest_adv": 0.3,
-   "playoff": -3.4,
-   "drift": -0.9
+   "rest_adv": 0.4,
+   "playoff": -3.3,
+   "drift": -0.8
   }
  },
  "live": {
-  "games": 107,
+  "games": 114,
   "winner": {
-   "correct": 64,
-   "games": 107
+   "correct": 70,
+   "games": 114
   },
-  "margin_mae": 11.1,
-  "market_margin_mae": 10.79,
-  "total_mae": 13.71,
-  "market_total_mae": 13.13,
+  "margin_mae": 10.7,
+  "market_margin_mae": 10.42,
+  "total_mae": 13.8,
+  "market_total_mae": 13.17,
   "sections": {
    "all": {
     "spread": {
-     "bets": 107,
-     "wins": 48,
-     "losses": 59,
+     "bets": 114,
+     "wins": 52,
+     "losses": 62,
      "pushes": 0,
-     "profit": -16.07,
-     "win_pct": 0.4486,
-     "roi": -0.1502
+     "profit": -15.38,
+     "win_pct": 0.4561,
+     "roi": -0.1349
     },
     "total": {
-     "bets": 107,
-     "wins": 51,
-     "losses": 56,
+     "bets": 114,
+     "wins": 54,
+     "losses": 60,
      "pushes": 0,
-     "profit": -9.83,
-     "win_pct": 0.4766,
-     "roi": -0.0919
+     "profit": -11.13,
+     "win_pct": 0.4737,
+     "roi": -0.0976
     }
    },
    "check": {
     "ml": {
-     "bets": 27,
+     "bets": 29,
      "wins": 13,
-     "losses": 14,
+     "losses": 16,
      "pushes": 0,
-     "profit": -4.1,
-     "win_pct": 0.4815,
-     "roi": -0.1519
+     "profit": -6.1,
+     "win_pct": 0.4483,
+     "roi": -0.2103
     },
     "spread": {
-     "bets": 27,
-     "wins": 15,
+     "bets": 28,
+     "wins": 16,
      "losses": 12,
      "pushes": 0,
-     "profit": 1.33,
-     "win_pct": 0.5556,
-     "roi": 0.0493
+     "profit": 2.28,
+     "win_pct": 0.5714,
+     "roi": 0.0814
     },
     "total": {
      "bets": 21,
@@ -104,20 +104,20 @@
    },
    "star": {
     "ml": {
-     "bets": 26,
+     "bets": 29,
      "wins": 12,
-     "losses": 14,
+     "losses": 17,
      "pushes": 0,
-     "profit": 3.67,
-     "win_pct": 0.4615,
-     "roi": 0.1412
+     "profit": 0.67,
+     "win_pct": 0.4138,
+     "roi": 0.0231
     },
     "spread": {
-     "bets": 4,
+     "bets": 5,
      "wins": 0,
-     "losses": 4,
+     "losses": 5,
      "pushes": 0,
-     "profit": -4.0,
+     "profit": -5.0,
      "win_pct": 0.0,
      "roi": -1.0
     },
@@ -134,17 +134,271 @@
   }
  },
  "self_check": {
-  "n": 107,
-  "margin_bias": 0.32,
-  "total_bias": 1.57,
-  "margin_corr": 0.16,
-  "total_corr": 0.81,
+  "n": 114,
+  "margin_bias": 0.02,
+  "total_bias": 1.63,
+  "margin_corr": 0.01,
+  "total_corr": 0.87,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.81
+  "total_applied": 0.87
  },
  "games": [
+  {
+   "id": 401910158,
+   "date_utc": "2026-12-21T03:00Z",
+   "home": "LAC",
+   "away": "IND",
+   "home_score": 124.0,
+   "away_score": 132.0,
+   "pred_home": 111.9,
+   "pred_away": 111.5,
+   "winner": {
+    "pick": "LAC",
+    "prob": 0.51,
+    "correct": false,
+    "text": "Picked LAC (51%). IND won by 8. Value side LAC @ 2.51 (\u2605): lost.",
+    "value_bet": {
+     "side": "LAC",
+     "price": 2.51,
+     "mark": "\u2605",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "LAC",
+    "line": 4.5,
+    "mark": "\u2605",
+    "result": "loss",
+    "by": 3.5,
+    "text": "Side LAC +4.5 (\u2605). IND won by 8, so it missed by 3.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 225.5,
+    "mark": "",
+    "result": "loss",
+    "by": 30.5,
+    "text": "Side Under 225.5. Final total 256, so it lost by 30.5."
+   }
+  },
+  {
+   "id": 401910157,
+   "date_utc": "2026-12-21T01:00Z",
+   "home": "MIL",
+   "away": "GS",
+   "home_score": 101.0,
+   "away_score": 116.0,
+   "pred_home": 112.1,
+   "pred_away": 117.8,
+   "winner": {
+    "pick": "GS",
+    "prob": 0.654,
+    "correct": true,
+    "text": "Picked GS (65%). GS won by 15. Value side MIL @ 3.39 (\u2713): lost.",
+    "value_bet": {
+     "side": "MIL",
+     "price": 3.39,
+     "mark": "\u2713",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "MIL",
+    "line": 7.5,
+    "mark": "",
+    "result": "loss",
+    "by": 7.5,
+    "text": "Side MIL +7.5. GS won by 15, so it missed by 7.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 231.5,
+    "mark": "",
+    "result": "win",
+    "by": 14.5,
+    "text": "Side Under 231.5. Final total 217, so it won by 14.5."
+   }
+  },
+  {
+   "id": 401910156,
+   "date_utc": "2026-12-21T01:00Z",
+   "home": "BOS",
+   "away": "DET",
+   "home_score": 118.0,
+   "away_score": 115.0,
+   "pred_home": 108.7,
+   "pred_away": 103.1,
+   "winner": {
+    "pick": "BOS",
+    "prob": 0.65,
+    "correct": true,
+    "text": "Picked BOS (65%). BOS won by 3. Value side DET @ 4.05 (\u2605): lost.",
+    "value_bet": {
+     "side": "DET",
+     "price": 4.05,
+     "mark": "\u2605",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "DET",
+    "line": 8.5,
+    "mark": "",
+    "result": "win",
+    "by": 5.5,
+    "text": "Side DET +8.5. BOS won by 3, so it covered by 5.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 214.5,
+    "mark": "",
+    "result": "loss",
+    "by": 18.5,
+    "text": "Side Under 214.5. Final total 233, so it lost by 18.5."
+   }
+  },
+  {
+   "id": 401910154,
+   "date_utc": "2026-12-21T00:00Z",
+   "home": "ATL",
+   "away": "OKC",
+   "home_score": 110.0,
+   "away_score": 120.0,
+   "pred_home": 111.6,
+   "pred_away": 113.0,
+   "winner": {
+    "pick": "OKC",
+    "prob": 0.537,
+    "correct": true,
+    "text": "Picked OKC (54%). OKC won by 10."
+   },
+   "line": {
+    "side": "ATL",
+    "line": 1.5,
+    "mark": "",
+    "result": "loss",
+    "by": 8.5,
+    "text": "Side ATL +1.5. OKC won by 10, so it missed by 8.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 228.5,
+    "mark": "",
+    "result": "loss",
+    "by": 1.5,
+    "text": "Side Under 228.5. Final total 230, so it lost by 1.5."
+   }
+  },
+  {
+   "id": 401910155,
+   "date_utc": "2026-12-21T00:00Z",
+   "home": "NO",
+   "away": "SA",
+   "home_score": 96.0,
+   "away_score": 109.0,
+   "pred_home": 109.3,
+   "pred_away": 120.0,
+   "winner": {
+    "pick": "SA",
+    "prob": 0.772,
+    "correct": true,
+    "text": "Picked SA (77%). SA won by 13."
+   },
+   "line": {
+    "side": "SA",
+    "line": -10.5,
+    "mark": "",
+    "result": "win",
+    "by": 2.5,
+    "text": "Side SA -10.5. SA won by 13, so it covered by 2.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 225.5,
+    "mark": "",
+    "result": "loss",
+    "by": 20.5,
+    "text": "Side Over 225.5. Final total 205, so it lost by 20.5."
+   }
+  },
+  {
+   "id": 401910152,
+   "date_utc": "2026-12-20T23:00Z",
+   "home": "CLE",
+   "away": "UTAH",
+   "home_score": 119.0,
+   "away_score": 115.0,
+   "pred_home": 120.3,
+   "pred_away": 116.0,
+   "winner": {
+    "pick": "CLE",
+    "prob": 0.616,
+    "correct": true,
+    "text": "Picked CLE (62%). CLE won by 4. Value side UTAH @ 3.60 (\u2605): lost.",
+    "value_bet": {
+     "side": "UTAH",
+     "price": 3.6,
+     "mark": "\u2605",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "UTAH",
+    "line": 7.5,
+    "mark": "\u2713",
+    "result": "win",
+    "by": 3.5,
+    "text": "Side UTAH +7.5 (\u2713). CLE won by 4, so it covered by 3.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 237.5,
+    "mark": "",
+    "result": "win",
+    "by": 3.5,
+    "text": "Side Under 237.5. Final total 234, so it won by 3.5."
+   }
+  },
+  {
+   "id": 401910153,
+   "date_utc": "2026-12-20T23:00Z",
+   "home": "MIA",
+   "away": "SAC",
+   "home_score": 119.0,
+   "away_score": 107.0,
+   "pred_home": 122.7,
+   "pred_away": 110.6,
+   "winner": {
+    "pick": "MIA",
+    "prob": 0.798,
+    "correct": true,
+    "text": "Picked MIA (80%). MIA won by 12. Value side SAC @ 6.80 (\u2713): lost.",
+    "value_bet": {
+     "side": "SAC",
+     "price": 6.8,
+     "mark": "\u2713",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "SAC",
+    "line": 14.5,
+    "mark": "",
+    "result": "win",
+    "by": 2.5,
+    "text": "Side SAC +14.5. MIA won by 12, so it covered by 2.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 233.5,
+    "mark": "",
+    "result": "win",
+    "by": 7.5,
+    "text": "Side Under 233.5. Final total 226, so it won by 7.5."
+   }
+  },
   {
    "id": 401910151,
    "date_utc": "2026-12-20T21:00Z",
