@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T23:59:25.109866+00:00",
+  "generated_at": "2026-12-23T13:47:57.475891+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "236",
-   "used": "264",
-   "fetched_at": "2026-12-22T23:59:25.410937+00:00"
+   "remaining": "233",
+   "used": "267",
+   "fetched_at": "2026-12-23T13:47:57.963766+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -33,44 +33,44 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 111.5,
+   "mu": 111.6,
    "hca": 1.5,
-   "b2b_off": -0.7,
-   "b2b_def": 0.6,
-   "rest_adv": -0.0,
-   "playoff": -3.3,
-   "drift": -1.0
+   "b2b_off": -0.8,
+   "b2b_def": 0.5,
+   "rest_adv": 0.0,
+   "playoff": -3.5,
+   "drift": -0.9
   }
  },
  "live": {
-  "games": 124,
+  "games": 127,
   "winner": {
-   "correct": 77,
-   "games": 124
+   "correct": 79,
+   "games": 127
   },
-  "margin_mae": 10.96,
-  "market_margin_mae": 10.6,
-  "total_mae": 13.94,
-  "market_total_mae": 13.34,
+  "margin_mae": 10.9,
+  "market_margin_mae": 10.57,
+  "total_mae": 14.09,
+  "market_total_mae": 13.5,
   "sections": {
    "all": {
     "spread": {
-     "bets": 124,
-     "wins": 57,
-     "losses": 67,
+     "bets": 127,
+     "wins": 59,
+     "losses": 68,
      "pushes": 0,
-     "profit": -15.86,
-     "win_pct": 0.4597,
-     "roi": -0.1279
+     "profit": -15.11,
+     "win_pct": 0.4646,
+     "roi": -0.119
     },
     "total": {
-     "bets": 124,
-     "wins": 57,
-     "losses": 67,
+     "bets": 127,
+     "wins": 59,
+     "losses": 68,
      "pushes": 0,
-     "profit": -15.46,
-     "win_pct": 0.4597,
-     "roi": -0.1247
+     "profit": -14.64,
+     "win_pct": 0.4646,
+     "roi": -0.1153
     }
    },
    "check": {
@@ -134,17 +134,113 @@
   }
  },
  "self_check": {
-  "n": 124,
-  "margin_bias": 0.12,
-  "total_bias": 0.92,
-  "margin_corr": 0.07,
-  "total_corr": 0.51,
+  "n": 127,
+  "margin_bias": 0.05,
+  "total_bias": 1.16,
+  "margin_corr": 0.03,
+  "total_corr": 0.65,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.51
+  "total_applied": 0.65
  },
  "games": [
+  {
+   "id": 401910171,
+   "date_utc": "2026-12-23T03:30Z",
+   "home": "GS",
+   "away": "DAL",
+   "home_score": 118.0,
+   "away_score": 128.0,
+   "pred_home": 111.5,
+   "pred_away": 113.6,
+   "winner": {
+    "pick": "DAL",
+    "prob": 0.557,
+    "correct": true,
+    "text": "Picked DAL (56%). DAL won by 10."
+   },
+   "line": {
+    "side": "GS",
+    "line": 2.5,
+    "mark": "",
+    "result": "loss",
+    "by": 7.5,
+    "text": "Side GS +2.5. DAL won by 10, so it missed by 7.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 221.5,
+    "mark": "",
+    "result": "win",
+    "by": 24.5,
+    "text": "Side Over 221.5. Final total 246, so it won by 24.5."
+   }
+  },
+  {
+   "id": 401910170,
+   "date_utc": "2026-12-23T01:00Z",
+   "home": "OKC",
+   "away": "DET",
+   "home_score": 117.0,
+   "away_score": 127.0,
+   "pred_home": 109.2,
+   "pred_away": 109.6,
+   "winner": {
+    "pick": "DET",
+    "prob": 0.513,
+    "correct": true,
+    "text": "Picked DET (51%). DET won by 10."
+   },
+   "line": {
+    "side": "DET",
+    "line": 1.5,
+    "mark": "",
+    "result": "win",
+    "by": 11.5,
+    "text": "Side DET +1.5. DET won by 10, so it covered by 11.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 218.5,
+    "mark": "",
+    "result": "win",
+    "by": 25.5,
+    "text": "Side Over 218.5. Final total 244, so it won by 25.5."
+   }
+  },
+  {
+   "id": 401910169,
+   "date_utc": "2026-12-23T00:00Z",
+   "home": "WSH",
+   "away": "TOR",
+   "home_score": 109.0,
+   "away_score": 102.0,
+   "pred_home": 112.1,
+   "pred_away": 113.2,
+   "winner": {
+    "pick": "TOR",
+    "prob": 0.532,
+    "correct": false,
+    "text": "Picked TOR (53%). WSH won by 7."
+   },
+   "line": {
+    "side": "WSH",
+    "line": 1.5,
+    "mark": "",
+    "result": "win",
+    "by": 8.5,
+    "text": "Side WSH +1.5. WSH won by 7, so it covered by 8.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 221.5,
+    "mark": "",
+    "result": "loss",
+    "by": 10.5,
+    "text": "Side Over 221.5. Final total 211, so it lost by 10.5."
+   }
+  },
   {
    "id": 401910168,
    "date_utc": "2026-12-22T03:30Z",
