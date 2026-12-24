@@ -20415,7 +20415,7 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-24T22:27:12.192031+00:00"
+  "logged_at": "2026-12-24T23:59:31.555860+00:00"
  },
  "401909098": {
   "date_utc": "2026-12-25T19:30Z",
@@ -20502,7 +20502,7 @@
   },
   "injuries": [],
   "market_source": "au",
-  "logged_at": "2026-12-24T22:27:12.192031+00:00"
+  "logged_at": "2026-12-24T23:59:31.555860+00:00"
  },
  "401909099": {
   "date_utc": "2026-12-25T22:00Z",
@@ -20565,7 +20565,7 @@
     "line": 223.5,
     "edge_pts": 1.7,
     "prob": 0.535,
-    "price": 1.9,
+    "price": 1.91,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -20614,24 +20614,24 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-24T22:27:12.192031+00:00"
+  "logged_at": "2026-12-24T23:59:31.555860+00:00"
  },
  "401909100": {
   "date_utc": "2026-12-26T01:00Z",
   "home": "MIN",
   "away": "OKC",
   "model": {
-   "home_pts": 112.8,
-   "away_pts": 110.8,
-   "margin": 2.1,
-   "total": 223.6,
-   "margin_raw": 2.1,
-   "total_raw": 223.0,
-   "home_win_prob": 0.558,
-   "home_line": -2.1,
+   "home_pts": 111.5,
+   "away_pts": 111.6,
+   "margin": -0.1,
+   "total": 223.1,
+   "margin_raw": -0.1,
+   "total_raw": 222.5,
+   "home_win_prob": 0.496,
+   "home_line": 0.1,
    "base_margin": 2.0,
    "base_total": 223.4,
-   "injury_home": 1.06,
+   "injury_home": 3.28,
    "injury_away": 1.13,
    "hca": 1.3
   },
@@ -20640,7 +20640,7 @@
     "strength": 0.74,
     "home_court": 1.28,
     "rest": 0.0,
-    "injuries": 0.06,
+    "injuries": -2.16,
     "self_correction": 0.0
    },
    "total": {
@@ -20650,34 +20650,34 @@
     "defense": -4.12,
     "home_court": 1.28,
     "rest": -0.0,
-    "injuries": -0.44,
+    "injuries": -0.88,
     "playoff": 0.0,
     "self_correction": 0.6
    }
   },
   "why": {
-   "winner": "Timberwolves rate +3.9 per game vs Thunder +3.1, so MIN is 0.8 pts better on a neutral floor. Home court adds 1.3 for MIN. Injuries: MIN without Beringer (out), Shannon (day-to-day); OKC without Mitchell (out), Williams (out) - they roughly cancel out. Expected result: MIN by 2.1, which makes a 56% win chance. Sportsbet gives MIN 65%. The model rates OKC 10% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 2.77.",
-   "line": "Model line MIN -2.1; Sportsbet MIN -4.5. The model expects Timberwolves to win by 2.4 less than Sportsbet's line, so its side is OKC +4.5 (it gives that 57% to cover). Small gap (2.4 pts), no mark: just a lean.",
-   "total": "Model 223.6 vs Sportsbet 224.5, so it leans Under by 0.9 pts (52% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 225.2, offenses +2.8 (MIN offense +1.6, OKC offense +1.2), defenses -4.1 (MIN defense -2.2, OKC defense -1.9; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.4, self-correction +0.6 = 223.6."
+   "winner": "Timberwolves rate +3.9 per game vs Thunder +3.1, so MIN is 0.8 pts better on a neutral floor. Home court adds 1.3 for MIN. Injuries: MIN without Hyland (out), Beringer (out), Shannon (out), 1 more; OKC without Mitchell (out), Williams (out) - net effect 2.2 pts to OKC. Expected result: OKC by 0.1, which makes a 50% win chance. Sportsbet gives OKC 35%. The model rates OKC 15% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 2.75.",
+   "line": "Model line OKC -0.1; Sportsbet MIN -4.5. The model has Timberwolves losing, 4.6 pts away from Sportsbet's line, so its side is OKC +4.5 (it gives that 63% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
+   "total": "Model 223.1 vs Sportsbet 223.5, so it leans Under by 0.4 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 225.2, offenses +2.8 (MIN offense +1.6, OKC offense +1.2), defenses -4.1 (MIN defense -2.2, OKC defense -1.9; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.9, self-correction +0.6 = 223.1."
   },
   "edges": {
    "spread": {
     "side": "OKC",
     "side_is_home": false,
     "line": 4.5,
-    "edge_pts": 2.4,
-    "prob": 0.567,
+    "edge_pts": 4.6,
+    "prob": 0.626,
     "price": 2.0,
     "book": "Sportsbet",
-    "pick": false,
-    "strong": false
+    "pick": true,
+    "strong": true
    },
    "total": {
     "side": "Under",
-    "line": 224.5,
-    "edge_pts": 0.9,
-    "prob": 0.519,
-    "price": 1.93,
+    "line": 223.5,
+    "edge_pts": 0.4,
+    "prob": 0.508,
+    "price": 1.91,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -20685,12 +20685,12 @@
    "ml": {
     "side": "OKC",
     "side_is_home": false,
-    "prob": 0.442,
-    "market_prob": 0.347,
-    "edge": 0.096,
-    "price": 2.77,
+    "prob": 0.504,
+    "market_prob": 0.35,
+    "edge": 0.154,
+    "price": 2.75,
     "book": "Sportsbet",
-    "ev": 0.226,
+    "ev": 0.385,
     "pick": true,
     "strong": true
    }
@@ -20700,6 +20700,14 @@
    "away": 3.1
   },
   "injuries": [
+   {
+    "athlete_id": 4592492,
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "status": "Out",
+    "prob_out": 1.0,
+    "impact": 1.62
+   },
    {
     "athlete_id": 5279133,
     "name": "Joan Beringer",
@@ -20712,9 +20720,17 @@
     "athlete_id": 4432847,
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
+    "status": "Out",
+    "prob_out": 1.0,
+    "impact": 0.71
+   },
+   {
+    "athlete_id": 4433247,
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
     "status": "Day-To-Day",
     "prob_out": 0.35,
-    "impact": 0.25
+    "impact": 0.13
    },
    {
     "athlete_id": 4900671,
@@ -20734,25 +20750,25 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-24T22:27:12.192031+00:00"
+  "logged_at": "2026-12-24T23:59:31.555860+00:00"
  },
  "401909101": {
   "date_utc": "2026-12-26T03:30Z",
   "home": "GS",
   "away": "DEN",
   "model": {
-   "home_pts": 115.5,
-   "away_pts": 116.0,
-   "margin": -0.4,
-   "total": 231.5,
-   "margin_raw": -0.4,
-   "total_raw": 230.9,
-   "home_win_prob": 0.488,
-   "home_line": 0.4,
+   "home_pts": 115.8,
+   "away_pts": 115.6,
+   "margin": 0.1,
+   "total": 231.4,
+   "margin_raw": 0.1,
+   "total_raw": 230.8,
+   "home_win_prob": 0.503,
+   "home_line": -0.1,
    "base_margin": -0.1,
    "base_total": 231.1,
    "injury_home": 0.63,
-   "injury_away": 0.28,
+   "injury_away": 0.82,
    "hca": 1.3
   },
   "comps": {
@@ -20760,7 +20776,7 @@
     "strength": -1.35,
     "home_court": 1.28,
     "rest": 0.0,
-    "injuries": -0.35,
+    "injuries": 0.19,
     "self_correction": 0.0
    },
    "total": {
@@ -20770,23 +20786,23 @@
     "defense": 2.71,
     "home_court": 1.28,
     "rest": -0.0,
-    "injuries": -0.18,
+    "injuries": -0.29,
     "playoff": 0.0,
     "self_correction": 0.6
    }
   },
   "why": {
-   "winner": "Nuggets rate +1.2 per game vs Warriors -0.2, so DEN is 1.4 pts better on a neutral floor. Home court adds 1.3 for GS. Injuries: GS without Melton (out); DEN without Brazile (out) - they roughly cancel out. Expected result: DEN by 0.4, which makes a 51% win chance. Sportsbet gives DEN 58%. The model rates GS 7% higher than Sportsbet does (\u2713 gap), so its value side is GS at 2.29.",
-   "line": "Model line DEN -0.4; Sportsbet DEN -3.5. The model expects Nuggets to win by 3.1 less than Sportsbet's line, so its side is GS +3.5 (it gives that 58% to cover). \u2713 gap (at least 3 pts).",
-   "total": "Model 231.5 vs Sportsbet 235.5, so it leans Under by 4.0 pts (58% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 225.2, offenses +3.7 (GS offense +0.4, DEN offense +3.2), defenses +2.7 (GS defense +0.6, DEN defense +2.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.6 = 231.5."
+   "winner": "Nuggets rate +1.2 per game vs Warriors -0.2, so DEN is 1.4 pts better on a neutral floor. Home court adds 1.3 for GS. Injuries: GS without Melton (out); DEN without DeRozan (out), Brazile (out) - they roughly cancel out. Expected result: GS by 0.1, which makes a 50% win chance. Sportsbet gives GS 42%. The model rates GS 8% higher than Sportsbet does (\u2605 big gap), so its value side is GS at 2.29.",
+   "line": "Model line GS -0.1; Sportsbet DEN -3.5. The model has Nuggets losing, 3.6 pts away from Sportsbet's line, so its side is GS +3.5 (it gives that 60% to cover). \u2713 gap (at least 3 pts).",
+   "total": "Model 231.4 vs Sportsbet 235.5, so it leans Under by 4.1 pts (59% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 225.2, offenses +3.7 (GS offense +0.4, DEN offense +3.2), defenses +2.7 (GS defense +0.6, DEN defense +2.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.3, self-correction +0.6 = 231.4."
   },
   "edges": {
    "spread": {
     "side": "GS",
     "side_is_home": true,
     "line": 3.5,
-    "edge_pts": 3.1,
-    "prob": 0.585,
+    "edge_pts": 3.6,
+    "prob": 0.599,
     "price": 1.9,
     "book": "Sportsbet",
     "pick": true,
@@ -20795,8 +20811,8 @@
    "total": {
     "side": "Under",
     "line": 235.5,
-    "edge_pts": 4.0,
-    "prob": 0.585,
+    "edge_pts": 4.1,
+    "prob": 0.587,
     "price": 1.94,
     "book": "Sportsbet",
     "pick": true,
@@ -20805,14 +20821,14 @@
    "ml": {
     "side": "GS",
     "side_is_home": true,
-    "prob": 0.488,
+    "prob": 0.503,
     "market_prob": 0.419,
-    "edge": 0.07,
+    "edge": 0.084,
     "price": 2.29,
     "book": "Sportsbet",
-    "ev": 0.118,
+    "ev": 0.152,
     "pick": true,
-    "strong": false
+    "strong": true
    }
   },
   "ratings": {
@@ -20829,6 +20845,14 @@
     "impact": 0.63
    },
    {
+    "athlete_id": 3978,
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "status": "Out",
+    "prob_out": 1.0,
+    "impact": 0.54
+   },
+   {
     "athlete_id": 4698719,
     "name": "Trevon Brazile",
     "team": "DEN",
@@ -20838,6 +20862,6 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-24T22:27:12.192031+00:00"
+  "logged_at": "2026-12-24T23:59:31.555860+00:00"
  }
 }
