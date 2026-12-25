@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T13:42:58.667014+00:00",
+  "generated_at": "2026-12-25T19:33:41.725035+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "209",
-   "used": "291",
-   "fetched_at": "2026-12-25T13:42:58.869665+00:00"
+   "remaining": "206",
+   "used": "294",
+   "fetched_at": "2026-12-25T19:33:41.926444+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -46,7 +46,7 @@
   {
    "id": 401909097,
    "date_utc": "2026-12-25T17:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "neutral": false,
    "home": {
     "id": 18,
@@ -110,9 +110,9 @@
     }
    },
    "why": {
-    "winner": "Spurs rate +7.0 per game vs Knicks +2.1, so SA is 4.9 pts better on a neutral floor. Home court adds 1.3 for NY. Injuries: NY without Shamet (out), McBride (out); SA without Fox (out) - they roughly cancel out. Expected result: SA by 3.7, which makes a 60% win chance. Sportsbet gives SA 64%.",
-    "line": "Model line SA -3.7; Sportsbet SA -5.5. The model expects Spurs to win by 1.8 less than Sportsbet's line, so its side is NY +5.5 (it gives that 55% to cover). Small gap (1.8 pts), no mark: just a lean.",
-    "total": "Model 212.5 vs Sportsbet 213.5, so it leans Under by 1.0 pts (52% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 225.2, offenses -1.8 (NY offense -3.0, SA offense +1.2), defenses -10.8 (NY defense -5.0, SA defense -5.8; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.6 = 212.5."
+    "winner": "Spurs rate +7.0 per game vs Knicks +2.1, so SA is 4.9 pts better on a neutral floor. Home court adds 1.3 for NY. Injuries: NY without Shamet (out), McBride (out); SA without Fox (out) - they roughly cancel out. Expected result: SA by 3.7, which makes a 60% win chance. Sportsbet gives SA 67%. The model rates NY 7% higher than Sportsbet does (\u2713 gap), so its value side is NY at 2.88.",
+    "line": "Model line SA -3.7; Sportsbet SA -3.5. The model expects Spurs to win by 0.2 more than Sportsbet's line, so its side is SA -3.5 (it gives that 50% to cover). Small gap (0.2 pts), no mark: just a lean.",
+    "total": "Model 212.5 vs Sportsbet 170.5, so it leans Over by 42.0 pts (99% by its numbers); \u2605 big gap (at least 6 pts). How it got there: League-average game 225.2, offenses -1.8 (NY offense -3.0, SA offense +1.2), defenses -10.8 (NY defense -5.0, SA defense -5.8; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.6 = 212.5."
    },
    "market": {
     "source": "au",
@@ -120,87 +120,87 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-25T13:41:35Z",
-      "ml_home": 2.7,
-      "ml_away": 1.49,
-      "spread_home": 5.5,
-      "spread_home_price": 1.84,
-      "spread_away": -5.5,
-      "spread_away_price": 1.96,
-      "total": 213.5,
-      "over_price": 1.9,
-      "under_total": 213.5,
-      "under_price": 1.9
+      "updated": "2026-12-25T19:33:36Z",
+      "ml_home": 2.88,
+      "ml_away": 1.4,
+      "spread_home": 3.5,
+      "spread_home_price": 1.95,
+      "spread_away": -3.5,
+      "spread_away_price": 1.83,
+      "total": 170.5,
+      "over_price": 2.02,
+      "under_total": 170.5,
+      "under_price": 1.74
      }
     ],
-    "spread_home": 5.5,
-    "total": 213.5,
-    "ml_home_prob": 0.3556,
+    "spread_home": 3.5,
+    "total": 170.5,
+    "ml_home_prob": 0.3271,
     "best": {
      "ml_home": {
-      "price": 2.7,
+      "price": 2.88,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.49,
+      "price": 1.4,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.84,
+      "price": 1.95,
       "book": "Sportsbet",
-      "point": 5.5
+      "point": 3.5
      },
      "spread_away": {
-      "price": 1.96,
+      "price": 1.83,
       "book": "Sportsbet",
-      "point": -5.5
+      "point": -3.5
      },
      "over": {
-      "price": 1.9,
+      "price": 2.02,
       "book": "Sportsbet",
-      "point": 213.5
+      "point": 170.5
      },
      "under": {
-      "price": 1.9,
+      "price": 1.74,
       "book": "Sportsbet",
-      "point": 213.5
+      "point": 170.5
      }
     }
    },
    "edges": {
     "spread": {
-     "side": "NY",
-     "side_is_home": true,
-     "line": 5.5,
-     "edge_pts": 1.8,
-     "prob": 0.55,
-     "price": 1.84,
+     "side": "SA",
+     "side_is_home": false,
+     "line": -3.5,
+     "edge_pts": 0.2,
+     "prob": 0.505,
+     "price": 1.83,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
     },
     "total": {
-     "side": "Under",
-     "line": 213.5,
-     "edge_pts": 1.0,
-     "prob": 0.521,
-     "price": 1.9,
+     "side": "Over",
+     "line": 170.5,
+     "edge_pts": 42.0,
+     "prob": 0.987,
+     "price": 2.02,
      "book": "Sportsbet",
-     "pick": false,
-     "strong": false
+     "pick": true,
+     "strong": true
     },
     "ml": {
      "side": "NY",
      "side_is_home": true,
      "prob": 0.399,
-     "market_prob": 0.356,
-     "edge": 0.044,
-     "price": 2.7,
+     "market_prob": 0.327,
+     "edge": 0.072,
+     "price": 2.88,
      "book": "Sportsbet",
-     "ev": 0.078,
-     "pick": false,
+     "ev": 0.15,
+     "pick": true,
      "strong": false
     }
    },
@@ -239,23 +239,6 @@
       "recent_share": 0.4,
       "mpg": 18.5,
       "gs36": 8.2
-     },
-     {
-      "athlete_id": 2528426,
-      "name": "Jordan Clarkson",
-      "pos": "G",
-      "status": "Out",
-      "short": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-      "long": "The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, has a chance to return Friday. Clarkson's absence has left Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson.",
-      "date": "2026-12-24T21:48Z",
-      "return_date": "2026-12-25",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 9.5,
-      "gs36": 9.4
      },
      {
       "athlete_id": 5289900,
@@ -349,9 +332,33 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "Why did KAT's Knicks extension come together now?",
+      "description": "Why did KAT's Knicks extension come together now?",
+      "published": "2026-12-25T13:56:03Z",
+      "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+     },
+     {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
+      "headline": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
+      "description": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
+      "published": "2026-12-25T16:55:11Z",
+      "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches"
+     },
+     {
       "headline": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
       "description": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
-      "published": "2026-12-25T01:03:00Z",
+      "published": "2026-12-25T18:04:50Z",
       "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
      },
      {
@@ -359,33 +366,21 @@
       "description": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
       "published": "2026-12-24T16:25:41Z",
       "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
-     },
-     {
-      "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-      "description": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "published": "2026-12-25T01:56:24Z",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-     },
-     {
-      "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-      "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-      "published": "2026-12-24T16:24:02Z",
-      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
-     },
-     {
-      "headline": "Knicks host the Spurs in Christmas day action",
-      "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
-      "published": "2026-12-24T07:03:32Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401909097"
-     },
-     {
-      "headline": "Jazz rout the Knicks 127-114- at MSG to snap a 5-game losing streak",
-      "description": "\u2014 Lauri Markkanen scored 30 points, Ace Bailey added 22 and the Utah Jazz routed the New York Knicks 127-114 on Wednesday night to snap a five-game losing streak.",
-      "published": "2026-12-24T03:14:34Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910178"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T17:05:06Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
+      "description": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
+      "published": "2026-12-25T16:55:11Z",
+      "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches"
+     },
      {
       "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
       "description": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
@@ -409,18 +404,6 @@
       "description": "San Antonio Spurs vs. Brooklyn Nets: Game Highlights",
       "published": "2026-12-24T04:00:07Z",
       "url": "https://www.espn.com/video/clip/_/id/50870723/game-highlights"
-     },
-     {
-      "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-      "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-      "published": "2026-12-23T20:13:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-     },
-     {
-      "headline": "NBA Power Rankings: The holiday wish list for every team",
-      "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-      "published": "2026-12-23T12:16:27Z",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
      }
     ]
    }
@@ -502,7 +485,7 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-25T13:41:35Z",
+      "updated": "2026-12-25T19:30:36Z",
       "ml_home": 1.44,
       "ml_away": 2.91,
       "spread_home": -6.5,
@@ -611,6 +594,18 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "NBA Christmas Day matchups that lived up to the hype",
+      "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+      "published": "2026-12-25T16:56:07Z",
+      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+     },
+     {
       "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
       "description": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
       "published": "2026-12-25T01:56:24Z",
@@ -633,21 +628,27 @@
       "description": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
       "published": "2026-12-24T03:33:37Z",
       "url": "https://www.espn.com/video/clip/_/id/50870807/game-highlights"
-     },
-     {
-      "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-      "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-      "published": "2026-12-23T20:13:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-     },
-     {
-      "headline": "NBA Power Rankings: The holiday wish list for every team",
-      "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-      "published": "2026-12-23T12:16:27Z",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "NBA Christmas Day matchups that lived up to the hype",
+      "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+      "published": "2026-12-25T16:56:07Z",
+      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+     },
+     {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
      {
       "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
       "description": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
@@ -665,24 +666,6 @@
       "description": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team.",
       "published": "2026-12-24T05:17:46Z",
       "url": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
-     },
-     {
-      "headline": "Chicago Bulls vs. Miami Heat: Game Highlights",
-      "description": "Chicago Bulls vs. Miami Heat: Game Highlights",
-      "published": "2026-12-24T03:05:37Z",
-      "url": "https://www.espn.com/video/clip/_/id/50870684/game-highlights"
-     },
-     {
-      "headline": "Bulls go on huge 2nd-half run, roll past Heat 143-110 and snap Miami's 13-game home win streak",
-      "description": "\u2014 Buddy Hield scored 25 points in 18 minutes off the bench, including six in an 11-second span in the opening moments of the fourth quarter as the Chicago Bulls began pulling away to what became a 143-110 romp over the Miami Heat on Wednesday night.",
-      "published": "2026-12-24T03:03:39Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910177"
-     },
-     {
-      "headline": "NBA Power Rankings: The holiday wish list for every team",
-      "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-      "published": "2026-12-23T12:16:27Z",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
      }
     ]
    }
@@ -721,12 +704,12 @@
    "model": {
     "home_pts": 114.7,
     "away_pts": 109.9,
-    "margin": 4.8,
+    "margin": 4.7,
     "total": 224.6,
-    "margin_raw": 4.8,
+    "margin_raw": 4.7,
     "total_raw": 224.0,
     "home_win_prob": 0.629,
-    "home_line": -4.8,
+    "home_line": -4.7,
     "base_margin": 5.5,
     "base_total": 225.4,
     "injury_home": 3.87,
@@ -754,8 +737,8 @@
     }
    },
    "why": {
-    "winner": "Lakers rate +2.9 per game vs 76ers -1.3, so LAL is 4.2 pts better on a neutral floor. Home court adds 1.3 for LAL. Injuries: LAL without Doncic (out); PHI without Embiid (out), James (day-to-day), Bona (day-to-day) - net effect 0.7 pts to PHI. Expected result: LAL by 4.8, which makes a 63% win chance. Sportsbet gives LAL 50%. The model rates LAL 13% higher than Sportsbet does (\u2605 big gap), so its value side is LAL at 1.92.",
-    "line": "Model line LAL -4.8; Sportsbet PHI -1.5. The model has 76ers losing, 6.3 pts away from Sportsbet's line, so its side is LAL +1.5 (it gives that 67% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
+    "winner": "Lakers rate +2.9 per game vs 76ers -1.3, so LAL is 4.2 pts better on a neutral floor. Home court adds 1.3 for LAL. Injuries: LAL without Doncic (out); PHI without Embiid (out), James (day-to-day), Bona (day-to-day) - net effect 0.7 pts to PHI. Expected result: LAL by 4.7, which makes a 63% win chance. Sportsbet gives LAL 52%. The model rates LAL 11% higher than Sportsbet does (\u2605 big gap), so its value side is LAL at 1.85.",
+    "line": "Model line LAL -4.7; Sportsbet PHI -1.5. The model has 76ers losing, 6.2 pts away from Sportsbet's line, so its side is LAL +1.5 (it gives that 67% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
     "total": "Model 224.6 vs Sportsbet 219.5, so it leans Over by 5.1 pts (61% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 225.2, offenses +1.2 (LAL offense +2.4, PHI offense -1.1), defenses -0.5 (LAL defense -0.6, PHI defense +0.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -1.4, self-correction +0.6 = 224.6."
    },
    "market": {
@@ -764,50 +747,50 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-25T13:41:35Z",
-      "ml_home": 1.92,
-      "ml_away": 1.92,
+      "updated": "2026-12-25T19:33:36Z",
+      "ml_home": 1.85,
+      "ml_away": 1.99,
       "spread_home": 1.5,
-      "spread_home_price": 1.84,
+      "spread_home_price": 1.8,
       "spread_away": -1.5,
-      "spread_away_price": 1.96,
+      "spread_away_price": 2.0,
       "total": 219.5,
-      "over_price": 1.85,
+      "over_price": 1.89,
       "under_total": 219.5,
-      "under_price": 1.96
+      "under_price": 1.9
      }
     ],
     "spread_home": 1.5,
     "total": 219.5,
-    "ml_home_prob": 0.5,
+    "ml_home_prob": 0.5182,
     "best": {
      "ml_home": {
-      "price": 1.92,
+      "price": 1.85,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.92,
+      "price": 1.99,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.84,
+      "price": 1.8,
       "book": "Sportsbet",
       "point": 1.5
      },
      "spread_away": {
-      "price": 1.96,
+      "price": 2.0,
       "book": "Sportsbet",
       "point": -1.5
      },
      "over": {
-      "price": 1.85,
+      "price": 1.89,
       "book": "Sportsbet",
       "point": 219.5
      },
      "under": {
-      "price": 1.96,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 219.5
      }
@@ -818,9 +801,9 @@
      "side": "LAL",
      "side_is_home": true,
      "line": 1.5,
-     "edge_pts": 6.3,
+     "edge_pts": 6.2,
      "prob": 0.668,
-     "price": 1.84,
+     "price": 1.8,
      "book": "Sportsbet",
      "pick": true,
      "strong": true
@@ -830,7 +813,7 @@
      "line": 219.5,
      "edge_pts": 5.1,
      "prob": 0.608,
-     "price": 1.85,
+     "price": 1.89,
      "book": "Sportsbet",
      "pick": true,
      "strong": false
@@ -839,11 +822,11 @@
      "side": "LAL",
      "side_is_home": true,
      "prob": 0.629,
-     "market_prob": 0.5,
-     "edge": 0.129,
-     "price": 1.92,
+     "market_prob": 0.518,
+     "edge": 0.111,
+     "price": 1.85,
      "book": "Sportsbet",
-     "ev": 0.208,
+     "ev": 0.164,
      "pick": true,
      "strong": true
     }
@@ -874,9 +857,9 @@
       "name": "Joel Embiid",
       "pos": "C",
       "status": "Out",
-      "short": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
-      "long": "Embiid didn't practice Sunday and is now set to spend at least the next week on the inactive list due to an ankle injury. With the star big man sidelined, Adem Bona and Dominick Barlow (illness) are candidates to see increased playing time at center.",
-      "date": "2026-12-20T22:08Z",
+      "short": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+      "long": "Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to be re-evaluated around Dec. 27. Adem Bona (hamstring) should continue filling in as Philadelphia's starting center if available.",
+      "date": "2026-12-25T16:11Z",
       "return_date": "2026-12-29",
       "prob_out": 1.0,
       "value": 2.43,
@@ -942,6 +925,30 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "How sustainable is Lakers' early-season success?",
+      "description": "How sustainable is Lakers' early-season success?",
+      "published": "2026-12-25T14:23:27Z",
+      "url": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+     },
+     {
+      "headline": "NBA Christmas Day matchups that lived up to the hype",
+      "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+      "published": "2026-12-25T16:56:07Z",
+      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+     },
+     {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
       "headline": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
       "description": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
       "published": "2026-12-25T05:29:51Z",
@@ -952,33 +959,15 @@
       "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
       "published": "2026-12-24T07:03:33Z",
       "url": "http://www.espn.com/nba/preview?gameId=401909099"
-     },
-     {
-      "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-      "description": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
-      "published": "2026-12-24T20:55:56Z",
-      "url": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
-     },
-     {
-      "headline": "Which NBA father-son duos have the most points?",
-      "description": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-      "published": "2026-12-24T06:10:51Z",
-      "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
-     },
-     {
-      "headline": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
-      "description": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
-      "published": "2026-12-24T05:48:56Z",
-      "url": "https://www.espn.com/video/clip/_/id/50871422/game-highlights"
-     },
-     {
-      "headline": "Lakers' Luka Doncic injures right quad against Nuggets",
-      "description": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said.",
-      "published": "2026-12-24T07:11:23Z",
-      "url": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
      {
       "headline": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
       "description": "Sixers star Jaylen Brown partnered with Chinese company ANTA to power his independently owned brand, 741 Performance, globally, sources told ESPN.",
@@ -1008,12 +997,6 @@
       "description": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing.",
       "published": "2026-12-24T13:32:09Z",
       "url": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets"
-     },
-     {
-      "headline": "Kevin Durant scores 26 wearing Nikes, leads Houston to 2nd blowout win of season over 76ers, 124-97",
-      "description": "\u2014 Kevin Durant scored 26 points rocking his electric green Nike sneakers and the Houston Rockets beat a slumping Philadelphia 76ers...",
-      "published": "2026-12-24T03:23:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910179"
      }
     ]
    }
@@ -1050,17 +1033,17 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 111.5,
-    "away_pts": 111.6,
-    "margin": -0.1,
+    "home_pts": 111.4,
+    "away_pts": 111.7,
+    "margin": -0.4,
     "total": 223.1,
-    "margin_raw": -0.1,
+    "margin_raw": -0.4,
     "total_raw": 222.5,
-    "home_win_prob": 0.496,
-    "home_line": 0.1,
+    "home_win_prob": 0.489,
+    "home_line": 0.4,
     "base_margin": 2.0,
     "base_total": 223.4,
-    "injury_home": 3.28,
+    "injury_home": 3.53,
     "injury_away": 1.13,
     "hca": 1.3
    },
@@ -1069,7 +1052,7 @@
      "strength": 0.74,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": -2.16,
+     "injuries": -2.4,
      "self_correction": 0.0
     },
     "total": {
@@ -1079,14 +1062,14 @@
      "defense": -4.12,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.88,
+     "injuries": -0.93,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Timberwolves rate +3.9 per game vs Thunder +3.1, so MIN is 0.8 pts better on a neutral floor. Home court adds 1.3 for MIN. Injuries: MIN without Hyland (out), Beringer (out), Shannon (out), 1 more; OKC without Mitchell (out), Williams (out) - net effect 2.2 pts to OKC. Expected result: OKC by 0.1, which makes a 50% win chance. Sportsbet gives OKC 35%. The model rates OKC 15% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 2.73.",
-    "line": "Model line OKC -0.1; Sportsbet MIN -5.5. The model has Timberwolves losing, 5.6 pts away from Sportsbet's line, so its side is OKC +5.5 (it gives that 65% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
+    "winner": "Timberwolves rate +3.9 per game vs Thunder +3.1, so MIN is 0.8 pts better on a neutral floor. Home court adds 1.3 for MIN. Injuries: MIN without Hyland (out), Beringer (out), Shannon (out), 1 more; OKC without Mitchell (out), Williams (out) - net effect 2.4 pts to OKC. Expected result: OKC by 0.4, which makes a 51% win chance. Sportsbet gives OKC 37%. The model rates OKC 14% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 2.58.",
+    "line": "Model line OKC -0.4; Sportsbet MIN -4.5. The model has Timberwolves losing, 4.9 pts away from Sportsbet's line, so its side is OKC +4.5 (it gives that 63% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
     "total": "Model 223.1 vs Sportsbet 223.5, so it leans Under by 0.4 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 225.2, offenses +2.8 (MIN offense +1.6, OKC offense +1.2), defenses -4.1 (MIN defense -2.2, OKC defense -1.9; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.9, self-correction +0.6 = 223.1."
    },
    "market": {
@@ -1095,50 +1078,50 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-25T13:41:35Z",
-      "ml_home": 1.48,
-      "ml_away": 2.73,
-      "spread_home": -5.5,
-      "spread_home_price": 1.94,
-      "spread_away": 5.5,
-      "spread_away_price": 1.86,
+      "updated": "2026-12-25T19:33:36Z",
+      "ml_home": 1.53,
+      "ml_away": 2.58,
+      "spread_home": -4.5,
+      "spread_home_price": 1.9,
+      "spread_away": 4.5,
+      "spread_away_price": 1.9,
       "total": 223.5,
-      "over_price": 1.89,
+      "over_price": 1.97,
       "under_total": 223.5,
-      "under_price": 1.91
+      "under_price": 1.84
      }
     ],
-    "spread_home": -5.5,
+    "spread_home": -4.5,
     "total": 223.5,
-    "ml_home_prob": 0.6485,
+    "ml_home_prob": 0.6277,
     "best": {
      "ml_home": {
-      "price": 1.48,
+      "price": 1.53,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.73,
+      "price": 2.58,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": -5.5
+      "point": -4.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.9,
       "book": "Sportsbet",
-      "point": 5.5
+      "point": 4.5
      },
      "over": {
-      "price": 1.89,
+      "price": 1.97,
       "book": "Sportsbet",
       "point": 223.5
      },
      "under": {
-      "price": 1.91,
+      "price": 1.84,
       "book": "Sportsbet",
       "point": 223.5
      }
@@ -1148,10 +1131,10 @@
     "spread": {
      "side": "OKC",
      "side_is_home": false,
-     "line": 5.5,
-     "edge_pts": 5.6,
-     "prob": 0.652,
-     "price": 1.86,
+     "line": 4.5,
+     "edge_pts": 4.9,
+     "prob": 0.633,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": true,
      "strong": true
@@ -1160,8 +1143,8 @@
      "side": "Under",
      "line": 223.5,
      "edge_pts": 0.4,
-     "prob": 0.508,
-     "price": 1.91,
+     "prob": 0.509,
+     "price": 1.84,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -1169,12 +1152,12 @@
     "ml": {
      "side": "OKC",
      "side_is_home": false,
-     "prob": 0.504,
-     "market_prob": 0.352,
-     "edge": 0.152,
-     "price": 2.73,
+     "prob": 0.511,
+     "market_prob": 0.372,
+     "edge": 0.138,
+     "price": 2.58,
      "book": "Sportsbet",
-     "ev": 0.375,
+     "ev": 0.317,
      "pick": true,
      "strong": true
     }
@@ -1236,14 +1219,14 @@
       "athlete_id": 4433247,
       "name": "Jonathan Kuminga",
       "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-      "long": "Kumina has dealt with the issue previously but hasn't sat out since Nov. 17 against Portland. If he's unable to go Friday, Trey Lyles would be worth streaming in most fantasy leagues and Cody Williams in deeper setups.",
-      "date": "2026-12-24T23:06Z",
-      "return_date": "2026-12-25",
-      "prob_out": 0.35,
+      "status": "Out",
+      "short": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+      "long": "Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels could see expanded roles. Kuminga's next opportunity to play will come Sunday against Brooklyn.",
+      "date": "2026-12-25T19:20Z",
+      "return_date": "2026-12-27",
+      "prob_out": 1.0,
       "value": 0.38,
-      "impact": 0.13,
+      "impact": 0.38,
       "rotation": true,
       "recent_share": 1.0,
       "mpg": 33.0,
@@ -1392,6 +1375,12 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
       "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
       "description": "Timberwolves star guard Anthony Edwards has begun on-court workouts and is targeting a mid-to-late January return, according to ESPN's Shams Charania.",
       "published": "2026-12-24T20:21:45Z",
@@ -1420,15 +1409,21 @@
       "description": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
       "published": "2026-12-24T19:11:54Z",
       "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
-     },
-     {
-      "headline": "Timberwolves host the Thunder for Christmas day matchup",
-      "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
-      "published": "2026-12-24T07:03:34Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401909100"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T17:05:06Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
+      "description": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
+      "published": "2026-12-25T16:55:11Z",
+      "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches"
+     },
      {
       "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
       "description": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
@@ -1452,18 +1447,6 @@
       "description": "\u2014 Aday Mara scored a career-high 25 points off the bench, Jared McCain added 22 and the Oklahoma City Thunder outlasted the Zion Williamson-less New Orleans Pelicans 108-98 on Wednesday night.",
       "published": "2026-12-24T04:21:32Z",
       "url": "http://www.espn.com/nba/recap?gameId=401910182"
-     },
-     {
-      "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-      "description": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-      "published": "2026-12-23T20:13:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-     },
-     {
-      "headline": "NBA Power Rankings: The holiday wish list for every team",
-      "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-      "published": "2026-12-23T12:16:27Z",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
      }
     ]
    }
@@ -1535,9 +1518,9 @@
     }
    },
    "why": {
-    "winner": "Nuggets rate +1.2 per game vs Warriors -0.2, so DEN is 1.4 pts better on a neutral floor. Home court adds 1.3 for GS. Injuries: GS without Curry (day-to-day), Melton (out), Green (out); DEN without DeRozan (out), Brazile (out) - net effect 1.2 pts to DEN. Expected result: DEN by 1.2, which makes a 53% win chance. Sportsbet gives DEN 64%. The model rates GS 10% higher than Sportsbet does (\u2605 big gap), so its value side is GS at 2.66.",
+    "winner": "Nuggets rate +1.2 per game vs Warriors -0.2, so DEN is 1.4 pts better on a neutral floor. Home court adds 1.3 for GS. Injuries: GS without Curry (day-to-day), Melton (out), Green (out); DEN without DeRozan (out), Brazile (out) - net effect 1.2 pts to DEN. Expected result: DEN by 1.2, which makes a 53% win chance. Sportsbet gives DEN 62%. The model rates GS 9% higher than Sportsbet does (\u2605 big gap), so its value side is GS at 2.53.",
     "line": "Model line DEN -1.2; Sportsbet DEN -4.5. The model expects Nuggets to win by 3.3 less than Sportsbet's line, so its side is GS +4.5 (it gives that 59% to cover). \u2713 gap (at least 3 pts).",
-    "total": "Model 231.1 vs Sportsbet 234.5, so it leans Under by 3.4 pts (57% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 225.2, offenses +3.7 (GS offense +0.4, DEN offense +3.2), defenses +2.7 (GS defense +0.6, DEN defense +2.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.6, self-correction +0.6 = 231.1."
+    "total": "Model 231.1 vs Sportsbet 235.5, so it leans Under by 4.4 pts (59% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 225.2, offenses +3.7 (GS offense +0.4, DEN offense +3.2), defenses +2.7 (GS defense +0.6, DEN defense +2.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.6, self-correction +0.6 = 231.1."
    },
    "market": {
     "source": "au",
@@ -1545,52 +1528,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-25T13:41:35Z",
-      "ml_away": 1.5,
-      "ml_home": 2.66,
+      "updated": "2026-12-25T19:33:36Z",
+      "ml_away": 1.55,
+      "ml_home": 2.53,
       "spread_away": -4.5,
-      "spread_away_price": 1.84,
+      "spread_away_price": 1.9,
       "spread_home": 4.5,
-      "spread_home_price": 1.96,
-      "total": 234.5,
-      "over_price": 1.93,
-      "under_total": 234.5,
-      "under_price": 1.87
+      "spread_home_price": 1.9,
+      "total": 235.5,
+      "over_price": 1.85,
+      "under_total": 235.5,
+      "under_price": 1.96
      }
     ],
     "spread_home": 4.5,
-    "total": 234.5,
-    "ml_home_prob": 0.3606,
+    "total": 235.5,
+    "ml_home_prob": 0.3799,
     "best": {
      "ml_home": {
-      "price": 2.66,
+      "price": 2.53,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.5,
+      "price": 1.55,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.96,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 4.5
      },
      "spread_away": {
-      "price": 1.84,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": -4.5
      },
      "over": {
-      "price": 1.93,
+      "price": 1.85,
       "book": "Sportsbet",
-      "point": 234.5
+      "point": 235.5
      },
      "under": {
-      "price": 1.87,
+      "price": 1.96,
       "book": "Sportsbet",
-      "point": 234.5
+      "point": 235.5
      }
     }
    },
@@ -1601,30 +1584,30 @@
      "line": 4.5,
      "edge_pts": 3.3,
      "prob": 0.589,
-     "price": 1.96,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": true,
      "strong": false
     },
     "total": {
      "side": "Under",
-     "line": 234.5,
-     "edge_pts": 3.4,
-     "prob": 0.572,
-     "price": 1.87,
+     "line": 235.5,
+     "edge_pts": 4.4,
+     "prob": 0.593,
+     "price": 1.96,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "ml": {
      "side": "GS",
      "side_is_home": true,
      "prob": 0.466,
-     "market_prob": 0.361,
-     "edge": 0.105,
-     "price": 2.66,
+     "market_prob": 0.38,
+     "edge": 0.086,
+     "price": 2.53,
      "book": "Sportsbet",
-     "ev": 0.238,
+     "ev": 0.178,
      "pick": true,
      "strong": true
     }
@@ -1791,6 +1774,24 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
+     {
+      "headline": "NBA Christmas Day matchups that lived up to the hype",
+      "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+      "published": "2026-12-25T16:56:07Z",
+      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+     },
+     {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
       "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
       "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
       "published": "2026-12-24T13:02:16Z",
@@ -1807,27 +1808,15 @@
       "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
       "published": "2026-12-24T07:02:44Z",
       "url": "http://www.espn.com/nba/preview?gameId=401909101"
-     },
-     {
-      "headline": "Golden State Warriors vs. LA Clippers: Game Highlights",
-      "description": "Golden State Warriors vs. LA Clippers: Game Highlights",
-      "published": "2026-12-24T06:23:58Z",
-      "url": "https://www.espn.com/video/clip/_/id/50871498/game-highlights"
-     },
-     {
-      "headline": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
-      "description": "\u2014 Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
-      "published": "2026-12-24T06:14:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910186"
-     },
-     {
-      "headline": "NBA Power Rankings: The holiday wish list for every team",
-      "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-      "published": "2026-12-23T12:16:27Z",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
      }
     ],
     "away": [
+     {
+      "headline": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+      "description": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
+      "published": "2026-12-25T19:03:53Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+     },
      {
       "headline": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
       "description": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
@@ -1857,12 +1846,6 @@
       "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
       "published": "2026-12-23T12:16:27Z",
       "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
-     },
-     {
-      "headline": "Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23",
-      "description": "Rui Hachimura scored 23 points as the Nuggets rolled to a 126-88 win over the Clippers, as Aaron Gordon made his post-trade debut with LA.",
-      "published": "2026-12-22T14:55:43Z",
-      "url": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers"
      }
     ]
    }
@@ -1899,18 +1882,18 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 108.1,
-    "away_pts": 115.9,
-    "margin": -7.7,
-    "total": 224.0,
-    "margin_raw": -7.7,
-    "total_raw": 223.4,
-    "home_win_prob": 0.296,
-    "home_line": 7.7,
+    "home_pts": 109.0,
+    "away_pts": 115.6,
+    "margin": -6.6,
+    "total": 224.6,
+    "margin_raw": -6.6,
+    "total_raw": 224.0,
+    "home_win_prob": 0.324,
+    "home_line": 6.6,
     "base_margin": -6.0,
     "base_total": 224.4,
-    "injury_home": 3.26,
-    "injury_away": 1.49,
+    "injury_home": 1.14,
+    "injury_away": 0.52,
     "hca": 1.3
    },
    "comps": {
@@ -1918,7 +1901,7 @@
      "strength": -7.24,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": -1.77,
+     "injuries": -0.62,
      "self_correction": 0.0
     },
     "total": {
@@ -1928,15 +1911,15 @@
      "defense": 1.75,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.95,
+     "injuries": -0.33,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Trail Blazers rate +1.7 per game vs Wizards -5.5, so POR is 7.2 pts better on a neutral floor. Home court adds 1.3 for WSH. Injuries: WSH without Davis (out); POR without Morant (out) - net effect 1.8 pts to POR. Expected result: POR by 7.7, which makes a 70% win chance.",
-    "line": "Model line POR -7.7. The market has not posted a line yet.",
-    "total": "Model total 224.0. The market has not posted a total yet. League-average game 225.2, offenses -2.1 (WSH offense -2.0, POR offense -0.1), defenses +1.8 (WSH defense +3.5, POR defense -1.8; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.9, self-correction +0.6 = 224.0."
+    "winner": "Trail Blazers rate +1.7 per game vs Wizards -5.5, so POR is 7.2 pts better on a neutral floor. Home court adds 1.3 for WSH. Injuries: WSH without Davis (day-to-day); POR without Morant (day-to-day) - net effect 0.6 pts to POR. Expected result: POR by 6.6, which makes a 68% win chance.",
+    "line": "Model line POR -6.6. The market has not posted a line yet.",
+    "total": "Model total 224.6. The market has not posted a total yet. League-average game 225.2, offenses -2.1 (WSH offense -2.0, POR offense -0.1), defenses +1.8 (WSH defense +3.5, POR defense -1.8; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.3, self-correction +0.6 = 224.6."
    },
    "market": null,
    "edges": {},
@@ -1946,14 +1929,14 @@
       "athlete_id": 6583,
       "name": "Anthony Davis",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
       "long": "Davis will sit out the second leg of this back-to-back set due to mid-back soreness. With the veteran big man on the inactive list, Will Riley, Khris Middleton and Deandre Ayton are candidates for increased burn. Davis' next chance to play will come Saturday against Portland.",
-      "date": "2026-12-23T23:01Z",
+      "date": "2026-12-25T15:44Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 3.26,
-      "impact": 3.26,
+      "impact": 1.14,
       "rotation": true,
       "recent_share": 0.8,
       "mpg": 34.8,
@@ -2016,14 +1999,14 @@
       "athlete_id": 4279888,
       "name": "Ja Morant",
       "pos": "G",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Morant (nose) is out for Wednesday's game against the Celtics.",
       "long": "After leaving early Monday in Brooklyn, Morant is missing at least one contest with a nasal fracture. With Damian Lillard (calf) still awaiting clearance to play, Deni Avdija and Scoot Henderson should take on the bulk of the ball-handling responsibilities for the Trail Blazers on Wednesday.",
-      "date": "2026-12-23T18:19Z",
+      "date": "2026-12-25T15:43Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 1.49,
-      "impact": 1.49,
+      "impact": 0.52,
       "rotation": true,
       "recent_share": 0.9,
       "mpg": 30.2,
@@ -2085,6 +2068,12 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
       "headline": "Washington plays Portland in non-conference matchup",
       "description": "Portland Trail Blazers (17-13, eighth in the Western Conference) vs. Washington Wizards (11-20, 14th in the Eastern Conference)",
       "published": "2026-12-25T07:03:32Z",
@@ -2113,12 +2102,6 @@
       "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
       "published": "2026-12-23T12:16:27Z",
       "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
-     },
-     {
-      "headline": "Cleveland takes on Washington for conference matchup",
-      "description": "Cleveland Cavaliers (13-17, eighth in the Eastern Conference) vs. Washington Wizards (11-19, 13th in the Eastern Conference)",
-      "published": "2026-12-23T07:40:36Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910174"
      }
     ],
     "away": [
@@ -2187,24 +2170,24 @@
     "color": "#008ca8",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
     "off": -5.1,
-    "def": 3.2,
+    "def": 3.1,
     "net": -2.0,
     "rest_days": 2,
     "b2b": false
    },
    "model": {
-    "home_pts": 111.4,
-    "away_pts": 105.9,
-    "margin": 5.6,
-    "total": 217.3,
-    "margin_raw": 5.6,
-    "total_raw": 216.7,
-    "home_win_prob": 0.65,
-    "home_line": -5.6,
+    "home_pts": 111.2,
+    "away_pts": 106.3,
+    "margin": 4.9,
+    "total": 217.5,
+    "margin_raw": 4.9,
+    "total_raw": 216.9,
+    "home_win_prob": 0.633,
+    "home_line": -4.9,
     "base_margin": 5.4,
     "base_total": 217.4,
     "injury_home": 1.63,
-    "injury_away": 1.73,
+    "injury_away": 1.1,
     "hca": 1.3
    },
    "comps": {
@@ -2212,7 +2195,7 @@
      "strength": 4.17,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": 0.11,
+     "injuries": -0.53,
      "self_correction": 0.0
     },
     "total": {
@@ -2222,15 +2205,15 @@
      "defense": -3.77,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.67,
+     "injuries": -0.55,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Hawks rate +2.2 per game vs Hornets -2.0, so ATL is 4.2 pts better on a neutral floor. Home court adds 1.3 for ATL. Injuries: ATL without Johnson (out), Wiggins (out); CHA without Diabate (out), White (day-to-day), Allen (day-to-day) - they roughly cancel out. Expected result: ATL by 5.6, which makes a 65% win chance.",
-    "line": "Model line ATL -5.6. The market has not posted a line yet.",
-    "total": "Model total 217.3. The market has not posted a total yet. League-average game 225.2, offenses -3.5 (ATL offense +1.6, CHA offense -5.1), defenses -3.8 (ATL defense -0.6, CHA defense -3.2; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.7, self-correction +0.6 = 217.3."
+    "winner": "Hawks rate +2.2 per game vs Hornets -2.0, so ATL is 4.2 pts better on a neutral floor. Home court adds 1.3 for ATL. Injuries: ATL without Johnson (out), Wiggins (out); CHA without White (day-to-day), Diabate (day-to-day), Allen (day-to-day) - net effect 0.5 pts to CHA. Expected result: ATL by 4.9, which makes a 63% win chance.",
+    "line": "Model line ATL -4.9. The market has not posted a line yet.",
+    "total": "Model total 217.5. The market has not posted a total yet. League-average game 225.2, offenses -3.5 (ATL offense +1.6, CHA offense -5.1), defenses -3.8 (ATL defense -0.6, CHA defense -3.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.6, self-correction +0.6 = 217.5."
    },
    "market": null,
    "edges": {},
@@ -2361,14 +2344,14 @@
       "athlete_id": 4433249,
       "name": "Moussa Diabate",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Diabate (concussion) is out for Wednesday's game against the Magic.",
       "long": "Diabate needs to miss at least one contest while being in the league's concussion protocol. Ryan Kalkbrenner should draw the spot start at center for the Hornets on Wednesday.",
-      "date": "2026-12-22T22:05Z",
+      "date": "2026-12-25T15:45Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.98,
-      "impact": 0.98,
+      "impact": 0.34,
       "rotation": true,
       "recent_share": 0.9,
       "mpg": 28.3,
@@ -2537,7 +2520,7 @@
    },
    "comps": {
     "margin": {
-     "strength": -4.17,
+     "strength": -4.16,
      "home_court": 1.28,
      "rest": 0.0,
      "injuries": 1.84,
@@ -2556,7 +2539,7 @@
     }
    },
    "why": {
-    "winner": "Pacers rate +1.0 per game vs Jazz -3.2, so IND is 4.2 pts better on a neutral floor. Home court adds 1.3 for UTAH. Injuries: UTAH without Peterson (out); IND without Haliburton (out), Smith (out) - net effect 1.8 pts to UTAH. Expected result: IND by 1.1, which makes a 53% win chance.",
+    "winner": "Pacers rate +1.0 per game vs Jazz -3.2, so IND is 4.2 pts better on a neutral floor. Home court adds 1.3 for UTAH. Injuries: UTAH without Peterson (out); IND without Haliburton (out), Smith (day-to-day) - net effect 1.8 pts to UTAH. Expected result: IND by 1.1, which makes a 53% win chance.",
     "line": "Model line IND -1.1. The market has not posted a line yet.",
     "total": "Model total 230.7. The market has not posted a total yet. League-average game 225.2, offenses +1.9 (UTAH offense +0.9, IND offense +1.0), defenses +4.1 (UTAH defense +4.0, IND defense +0.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.6, self-correction +0.6 = 230.7."
    },
@@ -2621,12 +2604,12 @@
       "athlete_id": 5105854,
       "name": "Braden Smith",
       "pos": "G",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
       "long": "Smith is under the weather and could remain on the inactive list for a third consecutive contest. The two-way player has averaged just 6.3 minutes per game in his last three appearances (two starts), so his potential absence wouldn't have a significant impact on the rotation.",
-      "date": "2026-12-24T01:04Z",
+      "date": "2026-12-25T15:49Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.0,
       "impact": 0.0,
       "rotation": true,
@@ -2711,6 +2694,12 @@
     ],
     "away": [
      {
+      "headline": "Knicks-Spurs and the most memorable regular-season NBA Finals rematches",
+      "description": "The New York Knicks and San Antonio Spurs face off on Christmas for the first time since the 2026 NBA Finals.",
+      "published": "2026-12-25T16:55:11Z",
+      "url": "https://www.espn.com/nba/story/_/id/39612477/nba-finals-regular-season-rematches"
+     },
+     {
       "headline": "Jazz host the Pacers in non-conference play",
       "description": "Indiana Pacers (13-17, 10th in the Eastern Conference) vs. Utah Jazz (8-23, 12th in the Western Conference)",
       "published": "2026-12-25T07:02:46Z",
@@ -2739,12 +2728,6 @@
       "description": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
       "published": "2026-12-23T14:21:47Z",
       "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
-     },
-     {
-      "headline": "Booker leads Phoenix against Indiana after 40-point outing",
-      "description": "Indiana Pacers (12-17, 11th in the Eastern Conference) vs. Phoenix Suns (15-14, 11th in the Western Conference)",
-      "published": "2026-12-22T07:02:48Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910183"
      }
     ]
    }
@@ -2781,18 +2764,18 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 116.0,
-    "away_pts": 111.2,
-    "margin": 4.9,
-    "total": 227.2,
-    "margin_raw": 4.9,
-    "total_raw": 226.6,
-    "home_win_prob": 0.632,
-    "home_line": -4.9,
+    "home_pts": 115.6,
+    "away_pts": 111.9,
+    "margin": 3.7,
+    "total": 227.4,
+    "margin_raw": 3.7,
+    "total_raw": 226.8,
+    "home_win_prob": 0.601,
+    "home_line": -3.7,
     "base_margin": 3.1,
     "base_total": 226.9,
     "injury_home": 0.0,
-    "injury_away": 1.81,
+    "injury_away": 0.63,
     "hca": 1.3
    },
    "comps": {
@@ -2800,7 +2783,7 @@
      "strength": 1.78,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": 1.81,
+     "injuries": 0.63,
      "self_correction": 0.0
     },
     "total": {
@@ -2810,15 +2793,15 @@
      "defense": 5.89,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.36,
+     "injuries": -0.13,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Nets rate -3.9 per game vs Pelicans -5.7, so BKN is 1.8 pts better on a neutral floor. Home court adds 1.3 for BKN. Injuries: NO without Williamson (out) - net effect 1.8 pts to BKN. Expected result: BKN by 4.9, which makes a 63% win chance.",
-    "line": "Model line BKN -4.9. The market has not posted a line yet.",
-    "total": "Model total 227.2. The market has not posted a total yet. League-average game 225.2, offenses -3.6 (BKN offense -3.0, NO offense -0.7), defenses +5.9 (BKN defense +0.9, NO defense +5.0; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.4, self-correction +0.6 = 227.2."
+    "winner": "Nets rate -3.9 per game vs Pelicans -5.7, so BKN is 1.8 pts better on a neutral floor. Home court adds 1.3 for BKN. Injuries: NO without Williamson (day-to-day) - net effect 0.6 pts to BKN. Expected result: BKN by 3.7, which makes a 60% win chance.",
+    "line": "Model line BKN -3.7. The market has not posted a line yet.",
+    "total": "Model total 227.4. The market has not posted a total yet. League-average game 225.2, offenses -3.6 (BKN offense -3.0, NO offense -0.7), defenses +5.9 (BKN defense +0.9, NO defense +5.0; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.1, self-correction +0.6 = 227.4."
    },
    "market": null,
    "edges": {},
@@ -2847,14 +2830,14 @@
       "athlete_id": 4395628,
       "name": "Zion Williamson",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
       "long": "Williamson's absence opens up significant offensive opportunities for Michael Porter Jr. and Jalen Green. Saddiq Bey and Trendon Watford could see expanded frontcourt roles, while Derik Queen may also receive additional playing time.",
-      "date": "2026-12-23T17:51Z",
+      "date": "2026-12-25T15:53Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 1.81,
-      "impact": 1.81,
+      "impact": 0.63,
       "rotation": true,
       "recent_share": 0.9,
       "mpg": 34.5,
@@ -3007,18 +2990,18 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 110.6,
-    "away_pts": 107.8,
-    "margin": 2.8,
-    "total": 218.3,
-    "margin_raw": 2.8,
-    "total_raw": 217.7,
-    "home_win_prob": 0.576,
-    "home_line": -2.8,
+    "home_pts": 110.4,
+    "away_pts": 108.0,
+    "margin": 2.4,
+    "total": 218.4,
+    "margin_raw": 2.4,
+    "total_raw": 217.8,
+    "home_win_prob": 0.566,
+    "home_line": -2.4,
     "base_margin": 0.8,
     "base_total": 219.3,
     "injury_home": 2.96,
-    "injury_away": 4.9,
+    "injury_away": 4.55,
     "hca": 1.3
    },
    "comps": {
@@ -3026,7 +3009,7 @@
      "strength": -0.46,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": 1.94,
+     "injuries": 1.59,
      "self_correction": 0.0
     },
     "total": {
@@ -3036,15 +3019,15 @@
      "defense": -2.85,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -1.57,
+     "injuries": -1.5,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Raptors rate +0.4 per game vs Magic -0.1, so TOR is 0.5 pts better on a neutral floor. Home court adds 1.3 for ORL. Injuries: ORL without Wagner (out), Bitadze (out); TOR without Barnes (out), Poeltl (out), Battle (out) - net effect 1.9 pts to ORL. Expected result: ORL by 2.8, which makes a 58% win chance.",
-    "line": "Model line ORL -2.8. The market has not posted a line yet.",
-    "total": "Model total 218.3. The market has not posted a total yet. League-average game 225.2, offenses -2.5 (ORL offense -2.3, TOR offense -0.2), defenses -2.9 (ORL defense -2.3, TOR defense -0.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -1.6, self-correction +0.6 = 218.3."
+    "winner": "Raptors rate +0.4 per game vs Magic -0.1, so TOR is 0.5 pts better on a neutral floor. Home court adds 1.3 for ORL. Injuries: ORL without Wagner (out), Bitadze (out); TOR without Barnes (out), Poeltl (out), Battle (day-to-day) - net effect 1.6 pts to ORL. Expected result: ORL by 2.4, which makes a 57% win chance.",
+    "line": "Model line ORL -2.4. The market has not posted a line yet.",
+    "total": "Model total 218.4. The market has not posted a total yet. League-average game 225.2, offenses -2.5 (ORL offense -2.3, TOR offense -0.2), defenses -2.9 (ORL defense -2.3, TOR defense -0.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -1.5, self-correction +0.6 = 218.4."
    },
    "market": null,
    "edges": {},
@@ -3088,12 +3071,12 @@
       "athlete_id": 5239561,
       "name": "Jase Richardson",
       "pos": "G",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
       "long": "Richardson will need to clear the league's concussion protocol before returning to action. The second-year guard has played sparingly in recent weeks, so his absence shouldn't significantly impact Orlando's backcourt rotation.",
-      "date": "2026-12-23T17:24Z",
+      "date": "2026-12-25T15:57Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.0,
       "impact": 0.0,
       "rotation": false,
@@ -3209,14 +3192,14 @@
       "athlete_id": 4431893,
       "name": "Jamison Battle",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
       "long": "With Battle unavailable, Allen Graves could see a slight uptick in minutes and Kyle Anderson might be able to get into the rotation. Battle's next chance to play will come Saturday in Orlando.",
-      "date": "2026-12-23T23:40Z",
+      "date": "2026-12-25T15:56Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.54,
-      "impact": 0.54,
+      "impact": 0.19,
       "rotation": true,
       "recent_share": 0.7,
       "mpg": 22.2,
@@ -3261,6 +3244,12 @@
    "news": {
     "home": [
      {
+      "headline": "Toronto faces Orlando, looks to end road slide",
+      "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
+      "published": "2026-12-25T07:03:36Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401910191"
+     },
+     {
       "headline": "Brandon Miller scores 35 points, short-handed Hornets beat Magic 129-114",
       "description": "\u2014 Brandon Miller scored 35 points, Naz Reid had 23 points and nine rebounds and the Charlotte Hornets beat the Orlando Magic 129-114 on Wednesday night.",
       "published": "2026-12-24T02:58:32Z",
@@ -3289,15 +3278,15 @@
       "description": "LeBron James is expected to dissolve his sponsorship of a youth basketball circuit and continue with Nike amid its split with Kevin Durant, sources told ESPN.",
       "published": "2026-12-22T18:02:05Z",
       "url": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit"
-     },
-     {
-      "headline": "Orlando takes on conference foe Charlotte",
-      "description": "Charlotte Hornets (10-18, 13th in the Eastern Conference) vs. Orlando Magic (15-13, sixth in the Eastern Conference)",
-      "published": "2026-12-22T07:03:32Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910173"
      }
     ],
     "away": [
+     {
+      "headline": "Toronto faces Orlando, looks to end road slide",
+      "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
+      "published": "2026-12-25T07:03:36Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401910191"
+     },
      {
       "headline": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
       "description": "\u2014 Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
@@ -3327,12 +3316,6 @@
       "description": "\u2014 AJ Dybantsa and Kyshawn George each scored 23 points, and the Washington Wizards beat the Toronto Raptors 109-102 on Tuesday night.",
       "published": "2026-12-23T03:13:33Z",
       "url": "http://www.espn.com/nba/recap?gameId=401910169"
-     },
-     {
-      "headline": "Toronto Raptors vs. Washington Wizards: Game Highlights",
-      "description": "Toronto Raptors vs. Washington Wizards: Game Highlights",
-      "published": "2026-12-23T03:06:11Z",
-      "url": "https://www.espn.com/video/clip/_/id/50864032/game-highlights"
      }
     ]
    }
@@ -3369,17 +3352,17 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 112.5,
-    "away_pts": 116.4,
-    "margin": -3.9,
+    "home_pts": 112.6,
+    "away_pts": 116.3,
+    "margin": -3.8,
     "total": 228.9,
-    "margin_raw": -3.9,
+    "margin_raw": -3.8,
     "total_raw": 228.3,
-    "home_win_prob": 0.394,
-    "home_line": 3.9,
+    "home_win_prob": 0.397,
+    "home_line": 3.8,
     "base_margin": -3.0,
     "base_total": 228.4,
-    "injury_home": 0.88,
+    "injury_home": 0.77,
     "injury_away": 0.0,
     "hca": 1.3
    },
@@ -3388,7 +3371,7 @@
      "strength": -4.28,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": -0.88,
+     "injuries": -0.77,
      "self_correction": 0.0
     },
     "total": {
@@ -3398,15 +3381,15 @@
      "defense": 0.81,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.18,
+     "injuries": -0.15,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Pistons rate +3.2 per game vs Bulls -1.1, so DET is 4.3 pts better on a neutral floor. Home court adds 1.3 for CHI. Injuries: CHI without Smith (out), Essengue (out), Williams (out) - net effect 0.9 pts to DET. Expected result: DET by 3.9, which makes a 61% win chance.",
-    "line": "Model line DET -3.9. The market has not posted a line yet.",
-    "total": "Model total 228.9. The market has not posted a total yet. League-average game 225.2, offenses +2.9 (CHI offense +3.3, DET offense -0.4), defenses +0.8 (CHI defense +4.4, DET defense -3.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.6 = 228.9."
+    "winner": "Pistons rate +3.2 per game vs Bulls -1.1, so DET is 4.3 pts better on a neutral floor. Home court adds 1.3 for CHI. Injuries: CHI without Smith (out), Essengue (day-to-day), Williams (day-to-day) - net effect 0.8 pts to DET. Expected result: DET by 3.8, which makes a 60% win chance.",
+    "line": "Model line DET -3.8. The market has not posted a line yet.",
+    "total": "Model total 228.9. The market has not posted a total yet. League-average game 225.2, offenses +2.9 (CHI offense +3.3, DET offense -0.4), defenses +0.8 (CHI defense +4.4, DET defense -3.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.1, self-correction +0.6 = 228.9."
    },
    "market": null,
    "edges": {},
@@ -3433,14 +3416,14 @@
       "athlete_id": 5242496,
       "name": "Noa Essengue",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
       "long": "Essengue will miss his third game over the past week due to a left hip contusion, and his next opportunity to play will come Saturday against Detroit. Leonard Miller, Dailyn Swain and Buddy Hield are candidates for increased burn in Essengue's absence.",
-      "date": "2026-12-23T23:19Z",
+      "date": "2026-12-25T16:06Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.11,
-      "impact": 0.11,
+      "impact": 0.04,
       "rotation": true,
       "recent_share": 0.7,
       "mpg": 13.9,
@@ -3450,14 +3433,14 @@
       "athlete_id": 4431687,
       "name": "Patrick Williams",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
       "long": "Williams was a late addition to the injury report Wednesday due to right hamstring soreness and has since been ruled out. His next chance to play will come Saturday against the Pistons. With Noa Essengue (hip) also out, more minutes will be available for the likes of Leonard Miller, Dailyn Swain and Buddy Hield.",
-      "date": "2026-12-23T23:20Z",
+      "date": "2026-12-25T16:05Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.06,
-      "impact": 0.06,
+      "impact": 0.02,
       "rotation": true,
       "recent_share": 0.9,
       "mpg": 20.7,
@@ -3538,6 +3521,12 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
       "headline": "Thompson, Pistons to visit Giddey, Bulls",
       "description": "Detroit Pistons (17-13, fifth in the Eastern Conference) vs. Chicago Bulls (13-17, ninth in the Eastern Conference)",
       "published": "2026-12-25T07:03:37Z",
@@ -3566,12 +3555,6 @@
       "description": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
       "published": "2026-12-23T14:21:47Z",
       "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
-     },
-     {
-      "headline": "NBA All-Value Team: 15 players wildly outperforming their deals",
-      "description": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
-      "published": "2026-12-22T15:39:07Z",
-      "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team"
      }
     ],
     "away": [
@@ -3628,7 +3611,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
     "off": 1.6,
     "def": -0.2,
-    "net": 1.4,
+    "net": 1.3,
     "rest_days": 2,
     "b2b": false
    },
@@ -3646,17 +3629,17 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 114.4,
-    "away_pts": 110.7,
-    "margin": 3.7,
+    "home_pts": 114.6,
+    "away_pts": 110.6,
+    "margin": 4.0,
     "total": 225.1,
-    "margin_raw": 3.7,
+    "margin_raw": 4.0,
     "total_raw": 224.5,
-    "home_win_prob": 0.602,
-    "home_line": -3.7,
+    "home_win_prob": 0.61,
+    "home_line": -4.0,
     "base_margin": 4.0,
     "base_total": 225.4,
-    "injury_home": 2.32,
+    "injury_home": 2.02,
     "injury_away": 2.06,
     "hca": 1.3
    },
@@ -3665,7 +3648,7 @@
      "strength": 2.71,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": -0.26,
+     "injuries": 0.05,
      "self_correction": 0.0
     },
     "total": {
@@ -3675,15 +3658,15 @@
      "defense": 0.34,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.88,
+     "injuries": -0.82,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Mavericks rate +1.4 per game vs Suns -1.4, so DAL is 2.8 pts better on a neutral floor. Home court adds 1.3 for DAL. Injuries: DAL without Irving (out), Washington (out), Marshall (out); PHX without Brooks (out), Gillespie (out) - they roughly cancel out. Expected result: DAL by 3.7, which makes a 60% win chance.",
-    "line": "Model line DAL -3.7. The market has not posted a line yet.",
-    "total": "Model total 225.1. The market has not posted a total yet. League-average game 225.2, offenses +0.3 (DAL offense +1.6, PHX offense -1.3), defenses +0.3 (DAL defense +0.2, PHX defense +0.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.9, self-correction +0.6 = 225.1."
+    "winner": "Mavericks rate +1.3 per game vs Suns -1.4, so DAL is 2.7 pts better on a neutral floor. Home court adds 1.3 for DAL. Injuries: DAL without Irving (out), Washington (out), Marshall (day-to-day); PHX without Brooks (out), Gillespie (out) - they roughly cancel out. Expected result: DAL by 4.0, which makes a 61% win chance.",
+    "line": "Model line DAL -4.0. The market has not posted a line yet.",
+    "total": "Model total 225.1. The market has not posted a total yet. League-average game 225.2, offenses +0.3 (DAL offense +1.6, PHX offense -1.3), defenses +0.3 (DAL defense +0.2, PHX defense +0.1; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.8, self-correction +0.6 = 225.1."
    },
    "market": null,
    "edges": {},
@@ -3727,18 +3710,35 @@
       "athlete_id": 4278594,
       "name": "Naji Marshall",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
       "long": "Marshall will miss his fourth game of the season, and his first since Oct. 30, due to a right shoulder stinger, though it's worth noting Wednesday's tilt is the second leg of a back-to-back for Dallas. His next chance to play will come Saturday against the Suns. Caleb Martin, Walter Clayton and Max Christie will divvy up the extra minutes in Marshall's stead.",
-      "date": "2026-12-24T02:48Z",
+      "date": "2026-12-25T16:02Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.47,
-      "impact": 0.47,
+      "impact": 0.17,
       "rotation": true,
       "recent_share": 0.9,
       "mpg": 21.1,
       "gs36": 13.1
+     },
+     {
+      "athlete_id": 5106040,
+      "name": "Tobi Lawal",
+      "pos": "F",
+      "status": "Day-To-Day",
+      "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+      "long": "Lawal will miss another outing due to a right ankle impingement, though it shouldn't have any effect on the Mavericks' rotation. His next chance to suit up will arrive Saturday versus the Suns.",
+      "date": "2026-12-25T16:03Z",
+      "return_date": "2026-12-26",
+      "prob_out": 0.35,
+      "value": 0.0,
+      "impact": 0.0,
+      "rotation": false,
+      "recent_share": 0.0,
+      "mpg": 3.9,
+      "gs36": 10.7
      },
      {
       "athlete_id": 5148538,
@@ -3756,23 +3756,6 @@
       "recent_share": 0.0,
       "mpg": null,
       "gs36": null
-     },
-     {
-      "athlete_id": 5106040,
-      "name": "Tobi Lawal",
-      "pos": "F",
-      "status": "Out",
-      "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
-      "long": "Lawal will miss another outing due to a right ankle impingement, though it shouldn't have any effect on the Mavericks' rotation. His next chance to suit up will arrive Saturday versus the Suns.",
-      "date": "2026-12-23T23:36Z",
-      "return_date": "2026-12-26",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 3.9,
-      "gs36": 10.7
      },
      {
       "athlete_id": 5105806,
@@ -3883,6 +3866,12 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
       "headline": "Dallas faces Phoenix, looks for 4th straight win",
       "description": "Phoenix Suns (15-15, 11th in the Western Conference) vs. Dallas Mavericks (18-11, sixth in the Western Conference)",
       "published": "2026-12-25T07:03:38Z",
@@ -3911,12 +3900,6 @@
       "description": "Dallas Mavericks (17-11, sixth in the Western Conference) vs. Sacramento Kings (4-24, 15th in the Western Conference)",
       "published": "2026-12-23T07:43:35Z",
       "url": "http://www.espn.com/nba/preview?gameId=401910185"
-     },
-     {
-      "headline": "Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
-      "description": "\u2014 Cooper Flagg had 29 points, seven rebounds and seven assists a day after celebrating his 20th birthday, Zaccharie Risacher scored 20, and the Dallas Mavericks beat the undermanned Golden State Warriors missing Stephen Curry 128-118 on Tuesday night.",
-      "published": "2026-12-23T06:57:47Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910171"
      }
     ],
     "away": [
@@ -3991,17 +3974,17 @@
     "b2b": false
    },
    "model": {
-    "home_pts": 107.1,
-    "away_pts": 115.6,
-    "margin": -8.5,
-    "total": 222.7,
-    "margin_raw": -8.5,
-    "total_raw": 222.1,
-    "home_win_prob": 0.279,
-    "home_line": 8.5,
+    "home_pts": 107.4,
+    "away_pts": 115.4,
+    "margin": -8.0,
+    "total": 222.8,
+    "margin_raw": -8.0,
+    "total_raw": 222.2,
+    "home_win_prob": 0.288,
+    "home_line": 8.0,
     "base_margin": -7.4,
     "base_total": 222.3,
-    "injury_home": 1.03,
+    "injury_home": 0.62,
     "injury_away": 0.0,
     "hca": 1.3
    },
@@ -4010,7 +3993,7 @@
      "strength": -8.7,
      "home_court": 1.28,
      "rest": 0.0,
-     "injuries": -1.03,
+     "injuries": -0.62,
      "self_correction": 0.0
     },
     "total": {
@@ -4020,15 +4003,15 @@
      "defense": -0.15,
      "home_court": 1.28,
      "rest": -0.0,
-     "injuries": -0.21,
+     "injuries": -0.12,
      "playoff": 0.0,
      "self_correction": 0.6
     }
    },
    "why": {
-    "winner": "Grizzlies rate +3.3 per game vs Clippers -5.4, so MEM is 8.7 pts better on a neutral floor. Home court adds 1.3 for LAC. Injuries: LAC without Jackson (out), Garland (day-to-day), Wagler (out) - net effect 1.0 pts to MEM. Expected result: MEM by 8.5, which makes a 72% win chance.",
-    "line": "Model line MEM -8.5. The market has not posted a line yet.",
-    "total": "Model total 222.7. The market has not posted a total yet. League-average game 225.2, offenses -2.2 (LAC offense -3.6, MEM offense +1.3), defenses -0.1 (LAC defense +1.8, MEM defense -2.0; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.6 = 222.7."
+    "winner": "Grizzlies rate +3.3 per game vs Clippers -5.4, so MEM is 8.7 pts better on a neutral floor. Home court adds 1.3 for LAC. Injuries: LAC without Garland (day-to-day), Jackson (day-to-day), Wagler (day-to-day) - net effect 0.6 pts to MEM. Expected result: MEM by 8.0, which makes a 71% win chance.",
+    "line": "Model line MEM -8.0. The market has not posted a line yet.",
+    "total": "Model total 222.8. The market has not posted a total yet. League-average game 225.2, offenses -2.2 (LAC offense -3.6, MEM offense +1.3), defenses -0.1 (LAC defense +1.8, MEM defense -2.0; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.1, self-correction +0.6 = 222.8."
    },
    "market": null,
    "edges": {},
@@ -4055,14 +4038,14 @@
       "athlete_id": 4432170,
       "name": "Isaiah Jackson",
       "pos": "F",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
       "long": "Jackson will now miss his second consecutive outing due to an illness, which also forced him out of Sunday's loss to Indiana after eight minutes of play. Brook Lopez and Yanic Konan Niederhauser will handle the minutes at the five. Jackson's next chance to return to the court will arrive Saturday against the Grizzlies.",
-      "date": "2026-12-23T01:07Z",
+      "date": "2026-12-25T16:10Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.59,
-      "impact": 0.59,
+      "impact": 0.21,
       "rotation": true,
       "recent_share": 0.8,
       "mpg": 14.0,
@@ -4072,14 +4055,14 @@
       "athlete_id": 5254165,
       "name": "Keaton Wagler",
       "pos": "G",
-      "status": "Out",
+      "status": "Day-To-Day",
       "short": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
       "long": "Wagler will miss his first game of the season Wednesday, but it doesn't sound like he'll be out long. His next chance to play will come Saturday against the Grizzlies.",
-      "date": "2026-12-24T01:47Z",
+      "date": "2026-12-25T16:09Z",
       "return_date": "2026-12-26",
-      "prob_out": 1.0,
+      "prob_out": 0.35,
       "value": 0.04,
-      "impact": 0.04,
+      "impact": 0.01,
       "rotation": true,
       "recent_share": 0.9,
       "mpg": 22.7,
@@ -4228,6 +4211,18 @@
    "news": {
     "home": [
      {
+      "headline": "NBA Christmas Day matchups that lived up to the hype",
+      "description": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+      "published": "2026-12-25T16:56:07Z",
+      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+     },
+     {
+      "headline": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "description": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "published": "2026-12-25T16:56:42Z",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys"
+     },
+     {
       "headline": "Coward and the Grizzlies visit conference foe Los Angeles",
       "description": "Memphis Grizzlies (21-11, fifth in the Western Conference) vs. Los Angeles Clippers (6-23, 14th in the Western Conference)",
       "published": "2026-12-25T07:03:33Z",
@@ -4250,18 +4245,6 @@
       "description": "\u2014 Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
       "published": "2026-12-24T06:14:32Z",
       "url": "http://www.espn.com/nba/recap?gameId=401910186"
-     },
-     {
-      "headline": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
-      "description": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
-      "published": "2026-12-23T14:05:16Z",
-      "url": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings"
-     },
-     {
-      "headline": "NBA Power Rankings: The holiday wish list for every team",
-      "description": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-      "published": "2026-12-23T12:16:27Z",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
      }
     ],
     "away": [
