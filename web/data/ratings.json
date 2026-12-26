@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T22:20:11.146930+00:00",
+  "generated_at": "2026-12-26T23:56:19.868840+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "191",
-   "used": "309",
-   "fetched_at": "2026-12-26T22:20:11.286160+00:00"
+   "remaining": "188",
+   "used": "312",
+   "fetched_at": "2026-12-26T23:56:20.252302+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -39,7 +39,7 @@
    "b2b_def": 0.8,
    "rest_adv": 0.3,
    "playoff": -3.1,
-   "drift": -1.0
+   "drift": -0.9
   }
  },
  "teams": [
@@ -154,7 +154,10 @@
    "ppg": 113.3,
    "oppg": 110.7,
    "injured_out": [
+    "Isaiah Hartenstein",
     "Jaylin Williams",
+    "Alex Caruso",
+    "Shai Gilgeous-Alexander",
     "Ajay Mitchell",
     "Jalen Williams",
     "Thomas Sorber",
@@ -187,30 +190,6 @@
    "rank": 7
   },
   {
-   "id": 1,
-   "abbr": "ATL",
-   "name": "Atlanta Hawks",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-   "color": "#c8102e",
-   "off": 1.7,
-   "def": 0.6,
-   "net": 2.3,
-   "wins": 18,
-   "losses": 11,
-   "last10": "5-5",
-   "ppg": 114.2,
-   "oppg": 111.4,
-   "injured_out": [
-    "Aaron Wiggins",
-    "Mouhamed Gueye",
-    "CJ McCollum",
-    "Jalen Johnson",
-    "Asa Newell",
-    "Henri Veesaar"
-   ],
-   "rank": 8
-  },
-  {
    "id": 18,
    "abbr": "NY",
    "name": "New York Knicks",
@@ -229,7 +208,7 @@
     "Landry Shamet",
     "Miles McBride"
    ],
-   "rank": 9
+   "rank": 8
   },
   {
    "id": 13,
@@ -246,6 +225,30 @@
    "ppg": 116.7,
    "oppg": 112.8,
    "injured_out": [],
+   "rank": 9
+  },
+  {
+   "id": 1,
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+   "color": "#c8102e",
+   "off": 1.5,
+   "def": 0.5,
+   "net": 2.0,
+   "wins": 18,
+   "losses": 12,
+   "last10": "5-5",
+   "ppg": 114.0,
+   "oppg": 111.4,
+   "injured_out": [
+    "Aaron Wiggins",
+    "Mouhamed Gueye",
+    "CJ McCollum",
+    "Jalen Johnson",
+    "Asa Newell",
+    "Henri Veesaar"
+   ],
    "rank": 10
   },
   {
@@ -263,7 +266,6 @@
    "ppg": 114.3,
    "oppg": 111.9,
    "injured_out": [
-    "Tarik Biberovic",
     "Kyrie Irving",
     "Jett Howard",
     "Dereck Lively II",
@@ -349,7 +351,7 @@
    "ppg": 111.3,
    "oppg": 112.4,
    "injured_out": [
-    "Jakob Poeltl",
+    "Jamison Battle",
     "Trayce Jackson-Davis",
     "Scottie Barnes",
     "Kawhi Leonard"
@@ -362,7 +364,7 @@
    "name": "Orlando Magic",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
    "color": "#0150b5",
-   "off": -2.2,
+   "off": -2.3,
    "def": 2.4,
    "net": 0.1,
    "wins": 15,
@@ -380,6 +382,26 @@
     "Izaiyah Nelson"
    ],
    "rank": 16
+  },
+  {
+   "id": 20,
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+   "color": "#1d428a",
+   "off": -0.6,
+   "def": 0.2,
+   "net": -0.4,
+   "wins": 20,
+   "losses": 11,
+   "last10": "4-6",
+   "ppg": 110.8,
+   "oppg": 112.1,
+   "injured_out": [
+    "Joel Embiid",
+    "Ariel Hukporti"
+   ],
+   "rank": 17
   },
   {
    "id": 9,
@@ -401,7 +423,7 @@
     "Jimmy Butler III",
     "Kristaps Porzingis"
    ],
-   "rank": 17
+   "rank": 18
   },
   {
    "id": 14,
@@ -418,26 +440,6 @@
    "ppg": 117.4,
    "oppg": 117.2,
    "injured_out": [],
-   "rank": 18
-  },
-  {
-   "id": 20,
-   "abbr": "PHI",
-   "name": "Philadelphia 76ers",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-   "color": "#1d428a",
-   "off": -0.6,
-   "def": 0.2,
-   "net": -0.5,
-   "wins": 20,
-   "losses": 11,
-   "last10": "4-6",
-   "ppg": 110.8,
-   "oppg": 112.1,
-   "injured_out": [
-    "Joel Embiid",
-    "Ariel Hukporti"
-   ],
    "rank": 19
   },
   {
@@ -476,7 +478,6 @@
    "oppg": 118.9,
    "injured_out": [
     "Patrick Williams",
-    "Caleb Wilson",
     "Jalen Smith"
    ],
    "rank": 21
@@ -509,18 +510,15 @@
    "name": "Charlotte Hornets",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
    "color": "#008ca8",
-   "off": -5.0,
-   "def": 3.2,
-   "net": -1.8,
-   "wins": 11,
+   "off": -4.9,
+   "def": 3.4,
+   "net": -1.5,
+   "wins": 12,
    "losses": 18,
-   "last10": "6-4",
-   "ppg": 104.8,
-   "oppg": 108.7,
+   "last10": "7-3",
+   "ppg": 105.0,
+   "oppg": 108.6,
    "injured_out": [
-    "Coby White",
-    "Grayson Allen",
-    "Moussa Diabate",
     "Kon Knueppel"
    ],
    "rank": 23
@@ -554,7 +552,7 @@
    "color": "#000000",
    "off": -2.9,
    "def": -0.9,
-   "net": -3.8,
+   "net": -3.7,
    "wins": 11,
    "losses": 19,
    "last10": "6-4",
@@ -571,7 +569,7 @@
    "name": "Washington Wizards",
    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
    "color": "#e31837",
-   "off": -1.5,
+   "off": -1.4,
    "def": -3.4,
    "net": -4.8,
    "wins": 12,
@@ -580,8 +578,6 @@
    "ppg": 109.3,
    "oppg": 115.0,
    "injured_out": [
-    "Kyshawn George",
-    "Anthony Davis",
     "Tristan Vukcevic",
     "Justin Champagnie",
     "Jamir Watkins"
@@ -642,8 +638,9 @@
    "ppg": 109.2,
    "oppg": 119.9,
    "injured_out": [
-    "Tyler Herro",
+    "Kyle Kuzma",
     "Caris LeVert",
+    "Ousmane Dieng",
     "Jaime Jaquez Jr.",
     "Myles Turner"
    ],
