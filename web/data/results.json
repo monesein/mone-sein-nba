@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T19:27:16.591548+00:00",
+  "generated_at": "2026-12-26T22:20:11.146930+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "194",
-   "used": "306",
-   "fetched_at": "2026-12-26T19:27:16.766730+00:00"
+   "remaining": "191",
+   "used": "309",
+   "fetched_at": "2026-12-26T22:20:11.286160+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -43,34 +43,34 @@
   }
  },
  "live": {
-  "games": 147,
+  "games": 148,
   "winner": {
    "correct": 91,
-   "games": 147
+   "games": 148
   },
-  "margin_mae": 11.6,
-  "market_margin_mae": 11.4,
-  "total_mae": 14.22,
-  "market_total_mae": 13.79,
+  "margin_mae": 11.64,
+  "market_margin_mae": 11.43,
+  "total_mae": 14.2,
+  "market_total_mae": 13.78,
   "sections": {
    "all": {
     "spread": {
-     "bets": 147,
+     "bets": 148,
      "wins": 74,
-     "losses": 73,
+     "losses": 74,
      "pushes": 0,
-     "profit": -6.81,
-     "win_pct": 0.5034,
-     "roi": -0.0463
+     "profit": -7.81,
+     "win_pct": 0.5,
+     "roi": -0.0528
     },
     "total": {
-     "bets": 147,
-     "wins": 70,
+     "bets": 148,
+     "wins": 71,
      "losses": 77,
      "pushes": 0,
-     "profit": -13.68,
-     "win_pct": 0.4762,
-     "roi": -0.0931
+     "profit": -12.77,
+     "win_pct": 0.4797,
+     "roi": -0.0863
     }
    },
    "check": {
@@ -134,17 +134,49 @@
   }
  },
  "self_check": {
-  "n": 147,
-  "margin_bias": -0.64,
-  "total_bias": 0.71,
-  "margin_corr": -0.38,
-  "total_corr": 0.42,
+  "n": 148,
+  "margin_bias": -0.51,
+  "total_bias": 0.79,
+  "margin_corr": -0.31,
+  "total_corr": 0.47,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.42
+  "total_applied": 0.47
  },
  "games": [
+  {
+   "id": 401910187,
+   "date_utc": "2026-12-26T18:00Z",
+   "home": "WSH",
+   "away": "POR",
+   "home_score": 123.0,
+   "away_score": 113.0,
+   "pred_home": 108.6,
+   "pred_away": 115.9,
+   "winner": {
+    "pick": "POR",
+    "prob": 0.694,
+    "correct": false,
+    "text": "Picked POR (69%). WSH won by 10."
+   },
+   "line": {
+    "side": "POR",
+    "line": -5.5,
+    "mark": "",
+    "result": "loss",
+    "by": 15.5,
+    "text": "Side POR -5.5. WSH won by 10, so it missed by 15.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 223.5,
+    "mark": "",
+    "result": "win",
+    "by": 12.5,
+    "text": "Side Over 223.5. Final total 236, so it won by 12.5."
+   }
+  },
   {
    "id": 401909101,
    "date_utc": "2026-12-26T03:30Z",
