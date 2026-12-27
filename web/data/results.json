@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T22:22:13.036209+00:00",
+  "generated_at": "2026-12-27T23:57:51.298456+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "179",
-   "used": "321",
-   "fetched_at": "2026-12-27T22:22:13.215748+00:00"
+   "remaining": "176",
+   "used": "324",
+   "fetched_at": "2026-12-27T23:57:51.486821+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -34,43 +34,43 @@
   },
   "fixed_effects": {
    "mu": 111.4,
-   "hca": 1.3,
-   "b2b_off": -0.7,
-   "b2b_def": 0.9,
-   "rest_adv": 0.3,
+   "hca": 1.2,
+   "b2b_off": -0.9,
+   "b2b_def": 1.1,
+   "rest_adv": -0.0,
    "playoff": -3.0,
-   "drift": -1.0
+   "drift": -1.1
   }
  },
  "live": {
-  "games": 155,
+  "games": 156,
   "winner": {
    "correct": 97,
-   "games": 155
+   "games": 156
   },
-  "margin_mae": 11.39,
-  "market_margin_mae": 11.17,
-  "total_mae": 13.93,
-  "market_total_mae": 13.53,
+  "margin_mae": 11.5,
+  "market_margin_mae": 11.32,
+  "total_mae": 13.85,
+  "market_total_mae": 13.45,
   "sections": {
    "all": {
     "spread": {
-     "bets": 155,
-     "wins": 76,
+     "bets": 156,
+     "wins": 77,
      "losses": 79,
      "pushes": 0,
-     "profit": -11.11,
-     "win_pct": 0.4903,
-     "roi": -0.0717
+     "profit": -10.19,
+     "win_pct": 0.4936,
+     "roi": -0.0653
     },
     "total": {
-     "bets": 155,
-     "wins": 75,
+     "bets": 156,
+     "wins": 76,
      "losses": 80,
      "pushes": 0,
-     "profit": -12.23,
-     "win_pct": 0.4839,
-     "roi": -0.0789
+     "profit": -11.28,
+     "win_pct": 0.4872,
+     "roi": -0.0723
     }
    },
    "check": {
@@ -104,22 +104,22 @@
    },
    "star": {
     "ml": {
-     "bets": 39,
-     "wins": 16,
+     "bets": 40,
+     "wins": 17,
      "losses": 23,
      "pushes": 0,
-     "profit": 1.37,
-     "win_pct": 0.4103,
-     "roi": 0.0351
+     "profit": 10.37,
+     "win_pct": 0.425,
+     "roi": 0.2593
     },
     "spread": {
-     "bets": 9,
-     "wins": 1,
+     "bets": 10,
+     "wins": 2,
      "losses": 8,
      "pushes": 0,
-     "profit": -7.1,
-     "win_pct": 0.1111,
-     "roi": -0.7889
+     "profit": -6.18,
+     "win_pct": 0.2,
+     "roi": -0.618
     },
     "total": {
      "bets": 18,
@@ -134,17 +134,55 @@
   }
  },
  "self_check": {
-  "n": 155,
-  "margin_bias": -0.62,
-  "total_bias": 0.46,
-  "margin_corr": -0.37,
-  "total_corr": 0.28,
+  "n": 156,
+  "margin_bias": -0.79,
+  "total_bias": 0.45,
+  "margin_corr": -0.48,
+  "total_corr": 0.27,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.28
+  "total_applied": 0.27
  },
  "games": [
+  {
+   "id": 401910195,
+   "date_utc": "2026-12-27T20:30Z",
+   "home": "HOU",
+   "away": "OKC",
+   "home_score": 102.0,
+   "away_score": 119.0,
+   "pred_home": 116.7,
+   "pred_away": 106.0,
+   "winner": {
+    "pick": "HOU",
+    "prob": 0.77,
+    "correct": false,
+    "text": "Picked HOU (77%). OKC won by 17. Value side OKC @ 10.00 (\u2605): won.",
+    "value_bet": {
+     "side": "OKC",
+     "price": 10.0,
+     "mark": "\u2605",
+     "result": "win"
+    }
+   },
+   "line": {
+    "side": "OKC",
+    "line": 17.5,
+    "mark": "\u2605",
+    "result": "win",
+    "by": 34.5,
+    "text": "Side OKC +17.5 (\u2605). OKC won by 17, so it covered by 34.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 219.5,
+    "mark": "",
+    "result": "win",
+    "by": 1.5,
+    "text": "Side Over 219.5. Final total 221, so it won by 1.5."
+   }
+  },
   {
    "id": 401910194,
    "date_utc": "2026-12-27T03:30Z",
