@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T22:26:26.232534+00:00",
+  "generated_at": "2026-12-31T23:58:40.567235+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "131",
-   "used": "369",
-   "fetched_at": "2026-12-31T22:26:26.533028+00:00"
+   "remaining": "128",
+   "used": "372",
+   "fetched_at": "2026-12-31T23:58:40.929737+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -43,34 +43,34 @@
   }
  },
  "live": {
-  "games": 190,
+  "games": 191,
   "winner": {
    "correct": 124,
-   "games": 190
+   "games": 191
   },
-  "margin_mae": 11.24,
-  "market_margin_mae": 11.09,
-  "total_mae": 14.02,
-  "market_total_mae": 13.58,
+  "margin_mae": 11.25,
+  "market_margin_mae": 11.07,
+  "total_mae": 14.0,
+  "market_total_mae": 13.54,
   "sections": {
    "all": {
     "spread": {
-     "bets": 190,
+     "bets": 191,
      "wins": 94,
-     "losses": 96,
+     "losses": 97,
      "pushes": 0,
-     "profit": -12.09,
-     "win_pct": 0.4947,
-     "roi": -0.0636
+     "profit": -13.09,
+     "win_pct": 0.4921,
+     "roi": -0.0685
     },
     "total": {
-     "bets": 190,
+     "bets": 191,
      "wins": 96,
-     "losses": 94,
+     "losses": 95,
      "pushes": 0,
-     "profit": -7.02,
-     "win_pct": 0.5053,
-     "roi": -0.0369
+     "profit": -8.02,
+     "win_pct": 0.5026,
+     "roi": -0.042
     }
    },
    "check": {
@@ -104,22 +104,22 @@
    },
    "star": {
     "ml": {
-     "bets": 52,
+     "bets": 53,
      "wins": 20,
-     "losses": 32,
+     "losses": 33,
      "pushes": 0,
-     "profit": 5.4,
-     "win_pct": 0.3846,
-     "roi": 0.1038
+     "profit": 4.4,
+     "win_pct": 0.3774,
+     "roi": 0.083
     },
     "spread": {
-     "bets": 14,
+     "bets": 15,
      "wins": 5,
-     "losses": 9,
+     "losses": 10,
      "pushes": 0,
-     "profit": -4.52,
-     "win_pct": 0.3571,
-     "roi": -0.3229
+     "profit": -5.52,
+     "win_pct": 0.3333,
+     "roi": -0.368
     },
     "total": {
      "bets": 20,
@@ -134,17 +134,55 @@
   }
  },
  "self_check": {
-  "n": 190,
-  "margin_bias": -0.34,
-  "total_bias": 0.5,
-  "margin_corr": -0.22,
-  "total_corr": 0.33,
+  "n": 191,
+  "margin_bias": -0.4,
+  "total_bias": 0.55,
+  "margin_corr": -0.26,
+  "total_corr": 0.36,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.33
+  "total_applied": 0.36
  },
  "games": [
+  {
+   "id": 401910230,
+   "date_utc": "2026-12-31T21:00Z",
+   "home": "MIN",
+   "away": "DEN",
+   "home_score": 114.0,
+   "away_score": 123.0,
+   "pred_home": 115.0,
+   "pred_away": 111.8,
+   "winner": {
+    "pick": "MIN",
+    "prob": 0.589,
+    "correct": false,
+    "text": "Picked MIN (59%). DEN won by 9. Value side MIN @ 2.09 (\u2605): lost.",
+    "value_bet": {
+     "side": "MIN",
+     "price": 2.09,
+     "mark": "\u2605",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "MIN",
+    "line": 1.5,
+    "mark": "\u2605",
+    "result": "loss",
+    "by": 7.5,
+    "text": "Side MIN +1.5 (\u2605). DEN won by 9, so it missed by 7.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 230.5,
+    "mark": "",
+    "result": "loss",
+    "by": 6.5,
+    "text": "Side Under 230.5. Final total 237, so it lost by 6.5."
+   }
+  },
   {
    "id": 401910227,
    "date_utc": "2026-12-31T20:00Z",
