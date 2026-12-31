@@ -27587,7 +27587,52 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T13:49:52.848242+00:00"
+  "logged_at": "2026-12-31T13:49:52.848242+00:00",
+  "result": {
+   "home_score": 93.0,
+   "away_score": 115.0,
+   "winner_correct": true,
+   "spread": "loss",
+   "total": "win",
+   "ml": "loss"
+  },
+  "review": {
+   "v": 3,
+   "winner": {
+    "pick": "SA",
+    "prob": 0.721,
+    "correct": true,
+    "text": "Picked SA (72%). SA won by 22."
+   },
+   "line": {
+    "side": "CHA",
+    "line": 8.5,
+    "mark": "",
+    "result": "loss",
+    "by": 13.5,
+    "text": "Side CHA +8.5. SA won by 22, so it missed by 13.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 207.5,
+    "mark": "",
+    "result": "win",
+    "by": 0.5,
+    "text": "Side Over 207.5. Final total 208, so it won by 0.5."
+   },
+   "why": [
+    "Predicted CHA 101.2-109.7 SA; final CHA 93-115 SA. The margin was off by 13.5 pts: a normal miss (two-thirds of NBA games land within about 14 pts of a prediction).",
+    "Most of the difference came from CHA scoring 93 vs 101 expected (-8); SA was +5 vs expected.",
+    "Dylan Harper (SA) scored 6, 11 below his recent average of 17.",
+    "Stephon Castle (SA) scored 28, 10 above his recent average of 18."
+   ],
+   "adjust": [
+    "Team ratings after this game: CHA -0.5 -> -0.8, SA +8.0 -> +8.3. Every result pulls the ratings toward what actually happened (recent games count most).",
+    "Unusual individual games nudge that player's value, which changes how much his future absences matter.",
+    "Self-check: this game's misses (-13.5 on the home margin, -2.8 on the total) go into the model's error log. If its recent predictions lean one way on average, new predictions are shifted back (see the self-check on the Performance page).",
+    "Every Monday the model also re-tunes its settings on the last 12 months of games, this one included."
+   ]
+  }
  },
  "401910227": {
   "date_utc": "2026-12-31T20:00Z",
@@ -27707,7 +27752,52 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T19:32:19.925384+00:00",
+  "result": {
+   "home_score": 128.0,
+   "away_score": 111.0,
+   "winner_correct": true,
+   "spread": "win",
+   "total": "loss",
+   "ml": "loss"
+  },
+  "review": {
+   "v": 3,
+   "winner": {
+    "pick": "ATL",
+    "prob": 0.778,
+    "correct": true,
+    "text": "Picked ATL (78%). ATL won by 17."
+   },
+   "line": {
+    "side": "ATL",
+    "line": -10.5,
+    "mark": "",
+    "result": "win",
+    "by": 6.5,
+    "text": "Side ATL -10.5. ATL won by 17, so it covered by 6.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 228.5,
+    "mark": "",
+    "result": "loss",
+    "by": 10.5,
+    "text": "Side Under 228.5. Final total 239, so it lost by 10.5."
+   },
+   "why": [
+    "Predicted ATL 119.3-108.2 MIL; final ATL 128-111 MIL. The margin was off by 5.9 pts: a normal miss (two-thirds of NBA games land within about 14 pts of a prediction).",
+    "Most of the difference came from ATL scoring 128 vs 119 expected (+9); MIL was +3 vs expected.",
+    "Kel'el Ware (MIL) scored 29, 14 above his recent average of 15.",
+    "Nickeil Alexander-Walker (ATL) scored 32, 12 above his recent average of 20."
+   ],
+   "adjust": [
+    "Team ratings after this game: ATL +1.0 -> +1.2, MIL -8.1 -> -8.3. Every result pulls the ratings toward what actually happened (recent games count most).",
+    "Unusual individual games nudge that player's value, which changes how much his future absences matter.",
+    "Self-check: this game's misses (+5.9 on the home margin, +11.6 on the total) go into the model's error log. If its recent predictions lean one way on average, new predictions are shifted back (see the self-check on the Performance page).",
+    "Every Monday the model also re-tunes its settings on the last 12 months of games, this one included."
+   ]
+  }
  },
  "401910228": {
   "date_utc": "2026-12-31T20:00Z",
@@ -27819,7 +27909,60 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T19:32:19.925384+00:00",
+  "result": {
+   "home_score": 135.0,
+   "away_score": 123.0,
+   "winner_correct": true,
+   "spread": "loss",
+   "total": "win",
+   "ml": "loss"
+  },
+  "review": {
+   "v": 3,
+   "winner": {
+    "pick": "CLE",
+    "prob": 0.712,
+    "correct": true,
+    "text": "Picked CLE (71%). CLE won by 12. Value side LAC @ 5.25 (\u2605): lost.",
+    "value_bet": {
+     "side": "LAC",
+     "price": 5.25,
+     "mark": "\u2605",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "LAC",
+    "line": 11.5,
+    "mark": "\u2713",
+    "result": "loss",
+    "by": 0.5,
+    "text": "Side LAC +11.5 (\u2713). CLE won by 12, so it missed by 0.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 229.5,
+    "mark": "",
+    "result": "win",
+    "by": 28.5,
+    "text": "Side Over 229.5. Final total 258, so it won by 28.5."
+   },
+   "why": [
+    "Predicted CLE 118.8-110.7 LAC; final CLE 135-123 LAC. The margin was off by 3.9 pts: very close to the prediction.",
+    "Most of the difference came from CLE scoring 135 vs 119 expected (+16); LAC was +12 vs expected.",
+    "Darius Garland (LAC) was listed out but played 28 min (23 pts).",
+    "Donovan Mitchell (CLE) scored 42, 17 above his recent average of 25.",
+    "Yanic Konan Niederhauser (LAC) scored 21, 15 above his recent average of 6."
+   ],
+   "adjust": [
+    "Team ratings after this game: CLE -0.7 -> -0.5, LAC -5.6 -> -5.8. Every result pulls the ratings toward what actually happened (recent games count most).",
+    "Players who return are counted in full again from their next game.",
+    "Unusual individual games nudge that player's value, which changes how much his future absences matter.",
+    "Self-check: this game's misses (+3.9 on the home margin, +28.5 on the total) go into the model's error log. If its recent predictions lean one way on average, new predictions are shifted back (see the self-check on the Performance page).",
+    "Every Monday the model also re-tunes its settings on the last 12 months of games, this one included."
+   ]
+  }
  },
  "401910229": {
   "date_utc": "2026-12-31T20:00Z",
@@ -27915,7 +28058,52 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T19:32:19.925384+00:00",
+  "result": {
+   "home_score": 110.0,
+   "away_score": 135.0,
+   "winner_correct": false,
+   "spread": "win",
+   "total": "win",
+   "ml": "loss"
+  },
+  "review": {
+   "v": 3,
+   "winner": {
+    "pick": "IND",
+    "prob": 0.556,
+    "correct": false,
+    "text": "Picked IND (56%). ORL won by 25."
+   },
+   "line": {
+    "side": "ORL",
+    "line": 2.5,
+    "mark": "",
+    "result": "win",
+    "by": 27.5,
+    "text": "Side ORL +2.5. ORL won by 25, so it covered by 27.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 217.5,
+    "mark": "",
+    "result": "win",
+    "by": 27.5,
+    "text": "Side Over 217.5. Final total 245, so it won by 27.5."
+   },
+   "why": [
+    "Predicted IND 110.2-108.2 ORL; final IND 110-135 ORL. The margin was off by 27.0 pts: a big miss.",
+    "Most of the difference came from ORL scoring 135 vs 108 expected (+27); IND was 0 vs expected.",
+    "Pascal Siakam (IND) scored 9, 12 below his recent average of 20.",
+    "Jalen Suggs (ORL) scored 8, 11 below his recent average of 19."
+   ],
+   "adjust": [
+    "Team ratings after this game: IND +0.5 -> -0.3, ORL +0.1 -> +0.9. Every result pulls the ratings toward what actually happened (recent games count most).",
+    "Unusual individual games nudge that player's value, which changes how much his future absences matter.",
+    "Self-check: this game's misses (-27.0 on the home margin, +26.7 on the total) go into the model's error log. If its recent predictions lean one way on average, new predictions are shifted back (see the self-check on the Performance page).",
+    "Every Monday the model also re-tunes its settings on the last 12 months of games, this one included."
+   ]
+  }
  },
  "401910230": {
   "date_utc": "2026-12-31T21:00Z",
@@ -28058,52 +28246,52 @@
   "home": "SAC",
   "away": "BKN",
   "model": {
-   "home_pts": 109.2,
-   "away_pts": 114.7,
-   "margin": -5.5,
-   "total": 223.9,
-   "margin_raw": -5.5,
-   "total_raw": 223.7,
-   "home_win_prob": 0.351,
-   "home_line": 5.5,
-   "base_margin": -5.5,
-   "base_total": 223.7,
+   "home_pts": 109.4,
+   "away_pts": 115.0,
+   "margin": -5.6,
+   "total": 224.4,
+   "margin_raw": -5.6,
+   "total_raw": 224.1,
+   "home_win_prob": 0.35,
+   "home_line": 5.6,
+   "base_margin": -5.6,
+   "base_total": 224.1,
    "injury_home": 0.0,
    "injury_away": 0.0,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": -6.98,
-    "home_court": 1.44,
-    "rest": -0.0,
+    "strength": -6.96,
+    "home_court": 1.38,
+    "rest": 0.0,
     "injuries": 0.0,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": -7.35,
-    "defense": 7.25,
-    "home_court": 1.44,
-    "rest": 0.0,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": -7.39,
+    "defense": 7.1,
+    "home_court": 1.38,
+    "rest": -0.0,
     "injuries": -0.0,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Nets rate -3.8 per game vs Kings -10.8, so BKN is 7.0 pts better on a neutral floor. Home court adds 1.4 for SAC. Injuries: SAC without Hunter (out), Black (out), Vincent (out) - they roughly cancel out. Expected result: BKN by 5.5, which makes a 65% win chance. Sportsbet gives BKN 64%.",
-   "line": "Model line BKN -5.5; Sportsbet BKN -5.5. The model expects Nets to win by 0.0 more than Sportsbet's line, so its side is BKN -5.5 (it gives that 50% to cover). Small gap (0.0 pts), no mark: just a lean.",
-   "total": "Model 223.9 vs Sportsbet 224.5, so it leans Under by 0.6 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -7.3 (SAC offense -5.1, BKN offense -2.2), defenses +7.2 (SAC defense +5.7, BKN defense +1.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4 = 223.9."
+   "winner": "Nets rate -3.8 per game vs Kings -10.7, so BKN is 6.9 pts better on a neutral floor. Home court adds 1.4 for SAC. Injuries: SAC without Hunter (out), Black (out), Vincent (out) - they roughly cancel out. Expected result: BKN by 5.6, which makes a 65% win chance. Sportsbet gives BKN 64%.",
+   "line": "Model line BKN -5.6; Sportsbet BKN -5.5. The model expects Nets to win by 0.1 more than Sportsbet's line, so its side is BKN -5.5 (it gives that 50% to cover). Small gap (0.1 pts), no mark: just a lean.",
+   "total": "Model 224.4 vs Sportsbet 224.5, so it leans Under by 0.1 pts (50% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -7.4 (SAC offense -5.1, BKN offense -2.3), defenses +7.1 (SAC defense +5.6, BKN defense +1.5; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, self-correction +0.3 = 224.4."
   },
   "edges": {
    "spread": {
     "side": "BKN",
     "side_is_home": false,
     "line": -5.5,
-    "edge_pts": 0.0,
-    "prob": 0.501,
+    "edge_pts": 0.1,
+    "prob": 0.502,
     "price": 1.95,
     "book": "Sportsbet",
     "pick": false,
@@ -28112,9 +28300,9 @@
    "total": {
     "side": "Under",
     "line": 224.5,
-    "edge_pts": 0.6,
-    "prob": 0.514,
-    "price": 1.89,
+    "edge_pts": 0.1,
+    "prob": 0.502,
+    "price": 1.86,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -28122,18 +28310,18 @@
    "ml": {
     "side": "BKN",
     "side_is_home": false,
-    "prob": 0.649,
-    "market_prob": 0.641,
-    "edge": 0.008,
+    "prob": 0.65,
+    "market_prob": 0.639,
+    "edge": 0.011,
     "price": 1.5,
     "book": "Sportsbet",
-    "ev": -0.026,
+    "ev": -0.025,
     "pick": false,
     "strong": false
    }
   },
   "ratings": {
-   "home": -10.8,
+   "home": -10.7,
    "away": -3.8
   },
   "injuries": [
@@ -28163,60 +28351,60 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910232": {
   "date_utc": "2027-01-01T01:00Z",
   "home": "NO",
   "away": "LAL",
   "model": {
-   "home_pts": 108.7,
-   "away_pts": 120.3,
+   "home_pts": 109.0,
+   "away_pts": 120.5,
    "margin": -11.5,
-   "total": 229.0,
+   "total": 229.5,
    "margin_raw": -11.5,
-   "total_raw": 228.9,
+   "total_raw": 229.1,
    "home_win_prob": 0.213,
    "home_line": 11.5,
    "base_margin": -10.0,
-   "base_total": 229.4,
+   "base_total": 229.6,
    "injury_home": 1.91,
    "injury_away": 0.4,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": -9.07,
-    "home_court": 1.44,
-    "rest": -2.38,
+    "strength": -9.04,
+    "home_court": 1.38,
+    "rest": -2.36,
     "injuries": -1.51,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": 1.13,
-    "defense": 4.32,
-    "home_court": 1.44,
-    "rest": 0.07,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": 1.04,
+    "defense": 4.26,
+    "home_court": 1.38,
+    "rest": -0.07,
     "injuries": -0.46,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Lakers rate +2.9 per game vs Pelicans -6.1, so LAL is 9.0 pts better on a neutral floor. Home court adds 1.4 for NO. NO on a back-to-back: rest is worth 2.4 to LAL. Injuries: NO without Williamson (out), Bey (day-to-day), Porter (day-to-day), 1 more; LAL without Kessler (day-to-day) - net effect 1.5 pts to LAL. Expected result: LAL by 11.5, which makes a 79% win chance. Sportsbet gives LAL 83%.",
-   "line": "Model line LAL -11.5; Sportsbet LAL -11.5. The model expects Lakers to win by 0.0 more than Sportsbet's line, so its side is LAL -11.5 (it gives that 50% to cover). Small gap (0.0 pts), no mark: just a lean.",
-   "total": "Model 229.0 vs Sportsbet 225.5, so it leans Over by 3.5 pts (57% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses +1.1 (NO offense -1.4, LAL offense +2.6), defenses +4.3 (NO defense +4.7, LAL defense -0.4; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.5 = 229.0."
+   "winner": "Lakers rate +2.9 per game vs Pelicans -6.1, so LAL is 9.0 pts better on a neutral floor. Home court adds 1.4 for NO. NO on a back-to-back: rest is worth 2.4 to LAL. Injuries: NO without Williamson (out), Bey (day-to-day), Porter (day-to-day), 1 more; LAL without Kessler (day-to-day) - net effect 1.5 pts to LAL. Expected result: LAL by 11.5, which makes a 79% win chance. Sportsbet gives LAL 81%.",
+   "line": "Model line LAL -11.5; Sportsbet LAL -10.5. The model expects Lakers to win by 1.0 more than Sportsbet's line, so its side is LAL -10.5 (it gives that 53% to cover). Small gap (1.0 pts), no mark: just a lean.",
+   "total": "Model 229.5 vs Sportsbet 225.5, so it leans Over by 4.0 pts (58% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses +1.0 (NO offense -1.5, LAL offense +2.5), defenses +4.3 (NO defense +4.7, LAL defense -0.4; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.5, self-correction +0.3 = 229.5."
   },
   "edges": {
    "spread": {
     "side": "LAL",
     "side_is_home": false,
-    "line": -11.5,
-    "edge_pts": 0.0,
-    "prob": 0.501,
-    "price": 1.9,
+    "line": -10.5,
+    "edge_pts": 1.0,
+    "prob": 0.529,
+    "price": 1.86,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -28224,9 +28412,9 @@
    "total": {
     "side": "Over",
     "line": 225.5,
-    "edge_pts": 3.5,
-    "prob": 0.574,
-    "price": 1.93,
+    "edge_pts": 4.0,
+    "prob": 0.584,
+    "price": 1.9,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -28235,11 +28423,11 @@
     "side": "NO",
     "side_is_home": true,
     "prob": 0.213,
-    "market_prob": 0.172,
-    "edge": 0.041,
-    "price": 5.6,
+    "market_prob": 0.192,
+    "edge": 0.021,
+    "price": 5.0,
     "book": "Sportsbet",
-    "ev": 0.193,
+    "ev": 0.064,
     "pick": false,
     "strong": false
    }
@@ -28291,51 +28479,51 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910233": {
   "date_utc": "2027-01-01T01:00Z",
   "home": "OKC",
   "away": "MIA",
   "model": {
-   "home_pts": 118.2,
-   "away_pts": 112.7,
+   "home_pts": 118.4,
+   "away_pts": 112.9,
    "margin": 5.5,
-   "total": 230.9,
+   "total": 231.4,
    "margin_raw": 5.5,
-   "total_raw": 230.8,
+   "total_raw": 231.0,
    "home_win_prob": 0.647,
    "home_line": -5.5,
    "base_margin": 6.6,
-   "base_total": 231.0,
+   "base_total": 231.2,
    "injury_home": 1.13,
    "injury_away": 0.01,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": 5.16,
-    "home_court": 1.44,
-    "rest": -0.0,
+    "strength": 5.21,
+    "home_court": 1.38,
+    "rest": 0.0,
     "injuries": -1.12,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": 4.81,
-    "defense": 2.35,
-    "home_court": 1.44,
-    "rest": 0.0,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": 4.64,
+    "defense": 2.25,
+    "home_court": 1.38,
+    "rest": -0.0,
     "injuries": -0.23,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Thunder rate +3.8 per game vs Heat -1.4, so OKC is 5.2 pts better on a neutral floor. Home court adds 1.4 for OKC. Injuries: OKC without Mitchell (out); MIA without Hardaway (day-to-day) - net effect 1.1 pts to MIA. Expected result: OKC by 5.5, which makes a 65% win chance. Sportsbet gives OKC 55%. The model rates OKC 10% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 1.76.",
+   "winner": "Thunder rate +3.8 per game vs Heat -1.4, so OKC is 5.2 pts better on a neutral floor. Home court adds 1.4 for OKC. Injuries: OKC without Mitchell (out); MIA without Hardaway (day-to-day) - net effect 1.1 pts to MIA. Expected result: OKC by 5.5, which makes a 65% win chance. Sportsbet gives OKC 55%. The model rates OKC 10% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 1.74.",
    "line": "Model line OKC -5.5; Sportsbet OKC -2.5. The model expects Thunder to win by 3.0 more than Sportsbet's line, so its side is OKC -2.5 (it gives that 58% to cover). Small gap (3.0 pts), no mark: just a lean.",
-   "total": "Model 230.9 vs Sportsbet 226.5, so it leans Over by 4.4 pts (59% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.6, offenses +4.8 (OKC offense +1.5, MIA offense +3.3), defenses +2.4 (OKC defense -2.3, MIA defense +4.7; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.2 = 230.9."
+   "total": "Model 231.4 vs Sportsbet 226.5, so it leans Over by 4.9 pts (60% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.8, offenses +4.6 (OKC offense +1.4, MIA offense +3.2), defenses +2.2 (OKC defense -2.4, MIA defense +4.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.2, self-correction +0.3 = 231.4."
   },
   "edges": {
    "spread": {
@@ -28343,8 +28531,8 @@
     "side_is_home": true,
     "line": -2.5,
     "edge_pts": 3.0,
-    "prob": 0.582,
-    "price": 1.92,
+    "prob": 0.581,
+    "price": 1.9,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -28352,8 +28540,8 @@
    "total": {
     "side": "Over",
     "line": 226.5,
-    "edge_pts": 4.4,
-    "prob": 0.593,
+    "edge_pts": 4.9,
+    "prob": 0.602,
     "price": 1.95,
     "book": "Sportsbet",
     "pick": true,
@@ -28363,11 +28551,11 @@
     "side": "OKC",
     "side_is_home": true,
     "prob": 0.647,
-    "market_prob": 0.545,
-    "edge": 0.102,
-    "price": 1.76,
+    "market_prob": 0.551,
+    "edge": 0.096,
+    "price": 1.74,
     "book": "Sportsbet",
-    "ev": 0.139,
+    "ev": 0.126,
     "pick": true,
     "strong": true
    }
@@ -28395,70 +28583,70 @@
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910234": {
   "date_utc": "2027-01-01T02:00Z",
   "home": "PHX",
   "away": "NY",
   "model": {
-   "home_pts": 105.7,
-   "away_pts": 109.3,
-   "margin": -3.6,
-   "total": 215.1,
-   "margin_raw": -3.6,
-   "total_raw": 214.9,
-   "home_win_prob": 0.402,
-   "home_line": 3.6,
+   "home_pts": 106.4,
+   "away_pts": 108.6,
+   "margin": -2.2,
+   "total": 215.0,
+   "margin_raw": -2.2,
+   "total_raw": 214.7,
+   "home_win_prob": 0.439,
+   "home_line": 2.2,
    "base_margin": -2.3,
    "base_total": 215.2,
    "injury_home": 1.3,
-   "injury_away": 0.0,
+   "injury_away": 1.43,
    "hca": 1.4
   },
   "comps": {
    "margin": {
     "strength": -3.72,
-    "home_court": 1.44,
-    "rest": -0.0,
-    "injuries": -1.3,
+    "home_court": 1.38,
+    "rest": 0.0,
+    "injuries": 0.13,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": -4.13,
-    "defense": -4.64,
-    "home_court": 1.44,
-    "rest": 0.13,
-    "injuries": -0.26,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": -4.26,
+    "defense": -4.76,
+    "home_court": 1.38,
+    "rest": -0.13,
+    "injuries": -0.55,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Knicks rate +2.1 per game vs Suns -1.6, so NY is 3.7 pts better on a neutral floor. Home court adds 1.4 for PHX. Injuries: PHX without Brooks (out) - net effect 1.3 pts to NY. Expected result: NY by 3.6, which makes a 60% win chance. Sportsbet gives NY 56%.",
-   "line": "Model line NY -3.6; Sportsbet NY -2.5. The model expects Knicks to win by 1.1 more than Sportsbet's line, so its side is NY -2.5 (it gives that 53% to cover). Small gap (1.1 pts), no mark: just a lean.",
-   "total": "Model 215.1 vs Sportsbet 214.5, so it leans Over by 0.6 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -4.1 (PHX offense -1.0, NY offense -3.1), defenses -4.6 (PHX defense +0.6, NY defense -5.2; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.6, injuries -0.3 = 215.1."
+   "winner": "Knicks rate +2.1 per game vs Suns -1.6, so NY is 3.7 pts better on a neutral floor. Home court adds 1.4 for PHX. Injuries: PHX without Brooks (out); NY without Anunoby (out), Brunson (day-to-day), Shamet (out) - they roughly cancel out. Expected result: NY by 2.2, which makes a 56% win chance. Sportsbet gives NY 46%. The model rates NY 10% higher than Sportsbet does (\u2605 big gap), so its value side is NY at 2.09.",
+   "line": "Model line NY -2.2; Sportsbet PHX -1.5. The model has Suns losing, 3.7 pts away from Sportsbet's line, so its side is NY +1.5 (it gives that 60% to cover). \u2713 gap (at least 3 pts).",
+   "total": "Model 215.0 vs Sportsbet 212.5, so it leans Over by 2.5 pts (55% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -4.3 (PHX offense -1.1, NY offense -3.2), defenses -4.8 (PHX defense +0.5, NY defense -5.3; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.2, injuries -0.6, self-correction +0.3 = 215.0."
   },
   "edges": {
    "spread": {
     "side": "NY",
     "side_is_home": false,
-    "line": -2.5,
-    "edge_pts": 1.1,
-    "prob": 0.53,
+    "line": 1.5,
+    "edge_pts": 3.7,
+    "prob": 0.601,
     "price": 1.9,
     "book": "Sportsbet",
-    "pick": false,
+    "pick": true,
     "strong": false
    },
    "total": {
     "side": "Over",
-    "line": 214.5,
-    "edge_pts": 0.6,
-    "prob": 0.512,
-    "price": 1.95,
+    "line": 212.5,
+    "edge_pts": 2.5,
+    "prob": 0.553,
+    "price": 1.94,
     "book": "Sportsbet",
     "pick": false,
     "strong": false
@@ -28466,14 +28654,14 @@
    "ml": {
     "side": "NY",
     "side_is_home": false,
-    "prob": 0.598,
-    "market_prob": 0.555,
-    "edge": 0.042,
-    "price": 1.73,
+    "prob": 0.561,
+    "market_prob": 0.46,
+    "edge": 0.101,
+    "price": 2.09,
     "book": "Sportsbet",
-    "ev": 0.034,
-    "pick": false,
-    "strong": false
+    "ev": 0.172,
+    "pick": true,
+    "strong": true
    }
   },
   "ratings": {
@@ -28488,59 +28676,83 @@
     "status": "Out",
     "prob_out": 1.0,
     "impact": 1.3
+   },
+   {
+    "athlete_id": 3934672,
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "prob_out": 0.35,
+    "impact": 0.57
+   },
+   {
+    "athlete_id": 3934719,
+    "name": "OG Anunoby",
+    "team": "NY",
+    "status": "Out",
+    "prob_out": 1.0,
+    "impact": 0.67
+   },
+   {
+    "athlete_id": 3914044,
+    "name": "Landry Shamet",
+    "team": "NY",
+    "status": "Out",
+    "prob_out": 1.0,
+    "impact": 0.19
    }
   ],
   "market_source": "au",
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910235": {
   "date_utc": "2027-01-01T22:00Z",
   "home": "WSH",
   "away": "SA",
   "model": {
-   "home_pts": 105.3,
-   "away_pts": 115.7,
-   "margin": -10.4,
-   "total": 221.0,
-   "margin_raw": -10.4,
-   "total_raw": 220.9,
-   "home_win_prob": 0.236,
-   "home_line": 10.4,
-   "base_margin": -9.4,
+   "home_pts": 105.0,
+   "away_pts": 116.1,
+   "margin": -11.1,
+   "total": 221.2,
+   "margin_raw": -11.1,
+   "total_raw": 220.8,
+   "home_win_prob": 0.222,
+   "home_line": 11.1,
+   "base_margin": -9.9,
    "base_total": 221.1,
-   "injury_home": 0.96,
+   "injury_home": 1.23,
    "injury_away": 0.0,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": -13.26,
-    "home_court": 1.44,
-    "rest": 2.38,
-    "injuries": -0.96,
+    "strength": -13.59,
+    "home_court": 1.38,
+    "rest": 2.36,
+    "injuries": -1.23,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": -0.04,
-    "defense": -2.81,
-    "home_court": 1.44,
-    "rest": 0.07,
-    "injuries": -0.19,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": -0.06,
+    "defense": -3.16,
+    "home_court": 1.38,
+    "rest": -0.07,
+    "injuries": -0.25,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Spurs rate +8.0 per game vs Wizards -5.2, so SA is 13.2 pts better on a neutral floor. Home court adds 1.4 for WSH. SA on a back-to-back: rest is worth 2.4 to WSH. Injuries: WSH without George (out), Riley (day-to-day) - net effect 1.0 pts to SA. Expected result: SA by 10.4, which makes a 76% win chance.",
-   "line": "Model line SA -10.4. The market has not posted a line yet.",
-   "total": "Model total 221.0. The market has not posted a total yet. League-average game 224.6, offenses 0.0 (WSH offense -1.7, SA offense +1.7), defenses -2.8 (WSH defense +3.5, SA defense -6.3; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.2 = 221.0."
+   "winner": "Spurs rate +8.3 per game vs Wizards -5.2, so SA is 13.5 pts better on a neutral floor. Home court adds 1.4 for WSH. SA on a back-to-back: rest is worth 2.4 to WSH. Injuries: WSH without George (out), Sarr (day-to-day), Riley (day-to-day) - net effect 1.2 pts to SA. Expected result: SA by 11.1, which makes a 78% win chance.",
+   "line": "Model line SA -11.1. The market has not posted a line yet.",
+   "total": "Model total 221.2. The market has not posted a total yet. League-average game 224.8, offenses -0.1 (WSH offense -1.8, SA offense +1.7), defenses -3.2 (WSH defense +3.4, SA defense -6.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.3 = 221.2."
   },
   "edges": {},
   "ratings": {
    "home": -5.2,
-   "away": 8.0
+   "away": 8.3
   },
   "injuries": [
    {
@@ -28552,6 +28764,14 @@
     "impact": 0.87
    },
    {
+    "athlete_id": 5160992,
+    "name": "Alex Sarr",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "prob_out": 0.35,
+    "impact": 0.27
+   },
+   {
     "athlete_id": 5144126,
     "name": "Will Riley",
     "team": "WSH",
@@ -28561,56 +28781,56 @@
    }
   ],
   "market_source": null,
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910236": {
   "date_utc": "2027-01-02T00:30Z",
   "home": "DET",
   "away": "ORL",
   "model": {
-   "home_pts": 109.6,
-   "away_pts": 102.5,
-   "margin": 7.2,
-   "total": 212.1,
-   "margin_raw": 7.2,
-   "total_raw": 212.0,
-   "home_win_prob": 0.689,
-   "home_line": -7.2,
-   "base_margin": 7.4,
-   "base_total": 212.2,
+   "home_pts": 109.8,
+   "away_pts": 103.4,
+   "margin": 6.4,
+   "total": 213.2,
+   "margin_raw": 6.4,
+   "total_raw": 212.9,
+   "home_win_prob": 0.67,
+   "home_line": -6.4,
+   "base_margin": 6.6,
+   "base_total": 213.0,
    "injury_home": 0.56,
    "injury_away": 0.3,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": 3.59,
-    "home_court": 1.44,
-    "rest": 2.38,
+    "strength": 2.88,
+    "home_court": 1.38,
+    "rest": 2.36,
     "injuries": -0.26,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": -3.91,
-    "defense": -7.84,
-    "home_court": 1.44,
-    "rest": 0.07,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": -3.27,
+    "defense": -7.98,
+    "home_court": 1.38,
+    "rest": -0.07,
     "injuries": -0.17,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Pistons rate +3.8 per game vs Magic +0.2, so DET is 3.6 pts better on a neutral floor. Home court adds 1.4 for DET. ORL on a back-to-back: rest is worth 2.4 to DET. Injuries: DET without Collins (out); ORL without Bitadze (out) - they roughly cancel out. Expected result: DET by 7.2, which makes a 69% win chance.",
-   "line": "Model line DET -7.2. The market has not posted a line yet.",
-   "total": "Model total 212.1. The market has not posted a total yet. League-average game 224.6, offenses -3.9 (DET offense -0.5, ORL offense -3.4), defenses -7.8 (DET defense -4.3, ORL defense -3.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.2 = 212.1."
+   "winner": "Pistons rate +3.8 per game vs Magic +0.9, so DET is 2.9 pts better on a neutral floor. Home court adds 1.4 for DET. ORL on a back-to-back: rest is worth 2.4 to DET. Injuries: DET without Collins (out); ORL without Bitadze (out) - they roughly cancel out. Expected result: DET by 6.4, which makes a 67% win chance.",
+   "line": "Model line DET -6.4. The market has not posted a line yet.",
+   "total": "Model total 213.2. The market has not posted a total yet. League-average game 224.8, offenses -3.3 (DET offense -0.5, ORL offense -2.7), defenses -8.0 (DET defense -4.3, ORL defense -3.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.3 = 213.2."
   },
   "edges": {},
   "ratings": {
    "home": 3.8,
-   "away": 0.2
+   "away": 0.9
   },
   "injuries": [
    {
@@ -28631,56 +28851,56 @@
    }
   ],
   "market_source": null,
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910237": {
   "date_utc": "2027-01-02T00:30Z",
   "home": "TOR",
   "away": "LAC",
   "model": {
-   "home_pts": 113.9,
-   "away_pts": 105.9,
-   "margin": 7.9,
-   "total": 219.8,
-   "margin_raw": 7.9,
-   "total_raw": 219.7,
-   "home_win_prob": 0.708,
-   "home_line": -7.9,
-   "base_margin": 10.2,
-   "base_total": 220.8,
-   "injury_home": 4.01,
-   "injury_away": 1.74,
+   "home_pts": 113.8,
+   "away_pts": 107.3,
+   "margin": 6.5,
+   "total": 221.1,
+   "margin_raw": 6.5,
+   "total_raw": 220.8,
+   "home_win_prob": 0.674,
+   "home_line": -6.5,
+   "base_margin": 10.4,
+   "base_total": 221.8,
+   "injury_home": 4.43,
+   "injury_away": 0.59,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": 6.39,
-    "home_court": 1.44,
-    "rest": 2.38,
-    "injuries": -2.27,
+    "strength": 6.62,
+    "home_court": 1.38,
+    "rest": 2.36,
+    "injuries": -3.83,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": -3.95,
-    "defense": 0.87,
-    "home_court": 1.44,
-    "rest": 0.07,
-    "injuries": -1.15,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": -3.72,
+    "defense": 1.25,
+    "home_court": 1.38,
+    "rest": -0.07,
+    "injuries": -1.0,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Raptors rate +0.8 per game vs Clippers -5.6, so TOR is 6.4 pts better on a neutral floor. Home court adds 1.4 for TOR. LAC on a back-to-back: rest is worth 2.4 to TOR. Injuries: TOR without Barnes (out), Quickley (day-to-day); LAC without Garland (out), Miller (out) - net effect 2.3 pts to LAC. Expected result: TOR by 7.9, which makes a 71% win chance.",
-   "line": "Model line TOR -7.9. The market has not posted a line yet.",
-   "total": "Model total 219.8. The market has not posted a total yet. League-average game 224.6, offenses -4.0 (TOR offense -0.9, LAC offense -3.1), defenses +0.9 (TOR defense -1.7, LAC defense +2.5; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -1.1 = 219.8."
+   "winner": "Raptors rate +0.8 per game vs Clippers -5.8, so TOR is 6.6 pts better on a neutral floor. Home court adds 1.4 for TOR. LAC on a back-to-back: rest is worth 2.4 to TOR. Injuries: TOR without Barnes (out), Quickley (day-to-day), Poeltl (day-to-day); LAC without Miller (out) - net effect 3.8 pts to LAC. Expected result: TOR by 6.5, which makes a 67% win chance.",
+   "line": "Model line TOR -6.5. The market has not posted a line yet.",
+   "total": "Model total 221.1. The market has not posted a total yet. League-average game 224.8, offenses -3.7 (TOR offense -0.9, LAC offense -2.8), defenses +1.2 (TOR defense -1.7, LAC defense +3.0; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -1.0, self-correction +0.3 = 221.1."
   },
   "edges": {},
   "ratings": {
    "home": 0.8,
-   "away": -5.6
+   "away": -5.8
   },
   "injuries": [
    {
@@ -28700,12 +28920,12 @@
     "impact": 0.6
    },
    {
-    "athlete_id": 4396907,
-    "name": "Darius Garland",
-    "team": "LAC",
-    "status": "Out",
-    "prob_out": 1.0,
-    "impact": 1.15
+    "athlete_id": 3134908,
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "prob_out": 0.35,
+    "impact": 0.41
    },
    {
     "athlete_id": 5075626,
@@ -28717,55 +28937,55 @@
    }
   ],
   "market_source": null,
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910238": {
   "date_utc": "2027-01-02T01:00Z",
   "home": "MIL",
   "away": "PHI",
   "model": {
-   "home_pts": 108.6,
-   "away_pts": 117.6,
-   "margin": -9.0,
-   "total": 226.2,
-   "margin_raw": -9.0,
-   "total_raw": 226.1,
-   "home_win_prob": 0.268,
-   "home_line": 9.0,
-   "base_margin": -9.5,
-   "base_total": 226.7,
+   "home_pts": 108.8,
+   "away_pts": 118.0,
+   "margin": -9.1,
+   "total": 226.8,
+   "margin_raw": -9.1,
+   "total_raw": 226.5,
+   "home_win_prob": 0.264,
+   "home_line": 9.1,
+   "base_margin": -9.6,
+   "base_total": 227.1,
    "injury_home": 1.31,
    "injury_away": 1.8,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": -8.51,
-    "home_court": 1.44,
-    "rest": -2.38,
+    "strength": -8.62,
+    "home_court": 1.38,
+    "rest": -2.36,
     "injuries": 0.48,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": -2.49,
-    "defense": 5.3,
-    "home_court": 1.44,
-    "rest": 0.07,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": -2.55,
+    "defense": 5.36,
+    "home_court": 1.38,
+    "rest": -0.07,
     "injuries": -0.62,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "76ers rate +0.4 per game vs Bucks -8.1, so PHI is 8.5 pts better on a neutral floor. Home court adds 1.4 for MIL. MIL on a back-to-back: rest is worth 2.4 to PHI. Injuries: MIL without Rollins (out), Kuzma (out); PHI without James (day-to-day), Embiid (day-to-day), Edgecombe (day-to-day) - they roughly cancel out. Expected result: PHI by 9.0, which makes a 73% win chance.",
-   "line": "Model line PHI -9.0. The market has not posted a line yet.",
-   "total": "Model total 226.2. The market has not posted a total yet. League-average game 224.6, offenses -2.5 (MIL offense -2.7, PHI offense +0.2), defenses +5.3 (MIL defense +5.5, PHI defense -0.2; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.6 = 226.2."
+   "winner": "76ers rate +0.4 per game vs Bucks -8.3, so PHI is 8.7 pts better on a neutral floor. Home court adds 1.4 for MIL. MIL on a back-to-back: rest is worth 2.4 to PHI. Injuries: MIL without Rollins (out), Kuzma (out); PHI without James (day-to-day), Embiid (day-to-day), Edgecombe (day-to-day) - they roughly cancel out. Expected result: PHI by 9.1, which makes a 74% win chance.",
+   "line": "Model line PHI -9.1. The market has not posted a line yet.",
+   "total": "Model total 226.8. The market has not posted a total yet. League-average game 224.8, offenses -2.5 (MIL offense -2.7, PHI offense +0.1), defenses +5.4 (MIL defense +5.6, PHI defense -0.2; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.6, self-correction +0.3 = 226.8."
   },
   "edges": {},
   "ratings": {
-   "home": -8.1,
+   "home": -8.3,
    "away": 0.4
   },
   "injuries": [
@@ -28811,51 +29031,51 @@
    }
   ],
   "market_source": null,
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910239": {
   "date_utc": "2027-01-02T01:30Z",
   "home": "HOU",
   "away": "DAL",
   "model": {
-   "home_pts": 115.9,
-   "away_pts": 108.7,
-   "margin": 7.2,
-   "total": 224.5,
-   "margin_raw": 7.2,
-   "total_raw": 224.4,
-   "home_win_prob": 0.69,
-   "home_line": -7.2,
-   "base_margin": 4.6,
-   "base_total": 225.4,
+   "home_pts": 116.1,
+   "away_pts": 109.0,
+   "margin": 7.1,
+   "total": 225.1,
+   "margin_raw": 7.1,
+   "total_raw": 224.7,
+   "home_win_prob": 0.687,
+   "home_line": -7.1,
+   "base_margin": 4.4,
+   "base_total": 225.7,
    "injury_home": 1.06,
    "injury_away": 3.7,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": 3.11,
-    "home_court": 1.44,
-    "rest": 0.01,
+    "strength": 3.07,
+    "home_court": 1.38,
+    "rest": -0.02,
     "injuries": 2.63,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": 4.24,
-    "defense": -2.72,
-    "home_court": 1.44,
-    "rest": 0.0,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": 4.13,
+    "defense": -2.81,
+    "home_court": 1.38,
+    "rest": -0.0,
     "injuries": -0.95,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Rockets rate +5.0 per game vs Mavericks +1.9, so HOU is 3.1 pts better on a neutral floor. Home court adds 1.4 for HOU. Injuries: HOU without Durant (day-to-day), Eason (day-to-day), VanVleet (day-to-day); DAL without Flagg (day-to-day), Irving (out), Washington (out) - net effect 2.6 pts to HOU. Expected result: HOU by 7.2, which makes a 69% win chance.",
-   "line": "Model line HOU -7.2. The market has not posted a line yet.",
-   "total": "Model total 224.5. The market has not posted a total yet. League-average game 224.6, offenses +4.2 (HOU offense +2.6, DAL offense +1.6), defenses -2.7 (HOU defense -2.4, DAL defense -0.3; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.9 = 224.5."
+   "winner": "Rockets rate +5.0 per game vs Mavericks +1.9, so HOU is 3.1 pts better on a neutral floor. Home court adds 1.4 for HOU. Injuries: HOU without Durant (day-to-day), Eason (day-to-day), VanVleet (day-to-day); DAL without Flagg (day-to-day), Irving (out), Washington (out) - net effect 2.6 pts to HOU. Expected result: HOU by 7.1, which makes a 69% win chance.",
+   "line": "Model line HOU -7.1. The market has not posted a line yet.",
+   "total": "Model total 225.1. The market has not posted a total yet. League-average game 224.8, offenses +4.1 (HOU offense +2.5, DAL offense +1.6), defenses -2.8 (HOU defense -2.5, DAL defense -0.4; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.9, self-correction +0.3 = 225.1."
   },
   "edges": {},
   "ratings": {
@@ -28913,56 +29133,56 @@
    }
   ],
   "market_source": null,
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  },
  "401910240": {
   "date_utc": "2027-01-02T02:30Z",
   "home": "UTAH",
   "away": "BOS",
   "model": {
-   "home_pts": 105.4,
-   "away_pts": 117.7,
-   "margin": -12.3,
-   "total": 223.1,
-   "margin_raw": -12.3,
-   "total_raw": 222.9,
-   "home_win_prob": 0.198,
-   "home_line": 12.3,
-   "base_margin": -10.6,
-   "base_total": 223.3,
+   "home_pts": 105.6,
+   "away_pts": 118.0,
+   "margin": -12.4,
+   "total": 223.6,
+   "margin_raw": -12.4,
+   "total_raw": 223.3,
+   "home_win_prob": 0.196,
+   "home_line": 12.4,
+   "base_margin": -10.7,
+   "base_total": 223.6,
    "injury_home": 1.71,
    "injury_away": 0.0,
    "hca": 1.4
   },
   "comps": {
    "margin": {
-    "strength": -12.04,
-    "home_court": 1.44,
-    "rest": -0.0,
+    "strength": -12.07,
+    "home_court": 1.38,
+    "rest": 0.0,
     "injuries": -1.71,
     "self_correction": 0.0
    },
    "total": {
-    "league": 224.59,
-    "trend": -2.17,
-    "offense": 2.62,
-    "defense": -3.18,
-    "home_court": 1.44,
-    "rest": 0.0,
+    "league": 224.81,
+    "trend": -1.82,
+    "offense": 2.55,
+    "defense": -3.29,
+    "home_court": 1.38,
+    "rest": -0.0,
     "injuries": -0.34,
     "playoff": 0.0,
-    "self_correction": 0.11
+    "self_correction": 0.33
    }
   },
   "why": {
-   "winner": "Celtics rate +8.9 per game vs Jazz -3.1, so BOS is 12.0 pts better on a neutral floor. Home court adds 1.4 for UTAH. Injuries: UTAH without Nurkic (out), Peterson (out), Hayes (day-to-day) - net effect 1.7 pts to BOS. Expected result: BOS by 12.3, which makes a 80% win chance.",
-   "line": "Model line BOS -12.3. The market has not posted a line yet.",
-   "total": "Model total 223.1. The market has not posted a total yet. League-average game 224.6, offenses +2.6 (UTAH offense +1.3, BOS offense +1.4), defenses -3.2 (UTAH defense +4.4, BOS defense -7.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.3 = 223.1."
+   "winner": "Celtics rate +9.0 per game vs Jazz -3.1, so BOS is 12.1 pts better on a neutral floor. Home court adds 1.4 for UTAH. Injuries: UTAH without Nurkic (out), Peterson (out), Hayes (day-to-day) - net effect 1.7 pts to BOS. Expected result: BOS by 12.4, which makes a 80% win chance.",
+   "line": "Model line BOS -12.4. The market has not posted a line yet.",
+   "total": "Model total 223.6. The market has not posted a total yet. League-average game 224.8, offenses +2.5 (UTAH offense +1.2, BOS offense +1.3), defenses -3.3 (UTAH defense +4.3, BOS defense -7.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.3, self-correction +0.3 = 223.6."
   },
   "edges": {},
   "ratings": {
    "home": -3.1,
-   "away": 8.9
+   "away": 9.0
   },
   "injuries": [
    {
@@ -28991,6 +29211,6 @@
    }
   ],
   "market_source": null,
-  "logged_at": "2026-12-31T19:32:19.925384+00:00"
+  "logged_at": "2026-12-31T22:26:26.232534+00:00"
  }
 }

@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T19:32:19.925384+00:00",
+  "generated_at": "2026-12-31T22:26:26.232534+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "134",
-   "used": "366",
-   "fetched_at": "2026-12-31T19:32:20.353413+00:00"
+   "remaining": "131",
+   "used": "369",
+   "fetched_at": "2026-12-31T22:26:26.533028+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -33,1548 +33,20 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 111.2,
+   "mu": 111.5,
    "hca": 1.4,
    "b2b_off": -1.2,
-   "b2b_def": 1.2,
-   "rest_adv": -0.0,
-   "playoff": -3.0,
-   "drift": -1.1
+   "b2b_def": 1.1,
+   "rest_adv": 0.0,
+   "playoff": -3.1,
+   "drift": -0.9
   }
  },
  "games": [
   {
-   "id": 401910226,
-   "date_utc": "2026-12-31T18:00Z",
-   "status": "STATUS_IN_PROGRESS",
-   "neutral": false,
-   "home": {
-    "id": 30,
-    "abbr": "CHA",
-    "name": "Charlotte Hornets",
-    "short": "Hornets",
-    "color": "#008ca8",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-    "off": -4.2,
-    "def": 3.8,
-    "net": -0.4,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "away": {
-    "id": 24,
-    "abbr": "SA",
-    "name": "San Antonio Spurs",
-    "short": "Spurs",
-    "color": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-    "off": 1.7,
-    "def": 6.3,
-    "net": 8.0,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 101.2,
-    "away_pts": 109.7,
-    "margin": -8.5,
-    "total": 210.9,
-    "margin_raw": -8.5,
-    "total_raw": 210.8,
-    "home_win_prob": 0.279,
-    "home_line": 8.5,
-    "base_margin": -7.0,
-    "base_total": 211.1,
-    "injury_home": 1.48,
-    "injury_away": 0.0,
-    "hca": 1.4
-   },
-   "comps": {
-    "margin": {
-     "strength": -8.45,
-     "home_court": 1.44,
-     "rest": -0.0,
-     "injuries": -1.48,
-     "self_correction": 0.0
-    },
-    "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -2.56,
-     "defense": -10.15,
-     "home_court": 1.44,
-     "rest": 0.0,
-     "injuries": -0.3,
-     "playoff": 0.0,
-     "self_correction": 0.11
-    }
-   },
-   "why": {
-    "winner": "Spurs rate +8.0 per game vs Hornets -0.4, so SA is 8.4 pts better on a neutral floor. Home court adds 1.4 for CHA. Injuries: CHA without White (out), Williams (out) - net effect 1.5 pts to SA. Expected result: SA by 8.5, which makes a 72% win chance. Sportsbet gives SA 64%. The model rates SA 8% higher than Sportsbet does (\u2605 big gap), so its value side is SA at 1.47.",
-    "line": "Model line SA -8.5; Sportsbet SA -4.5. The model expects Spurs to win by 4.0 more than Sportsbet's line, so its side is SA -4.5 (it gives that 61% to cover). \u2713 gap (at least 3 pts).",
-    "total": "Model 210.9 vs Sportsbet 205.5, so it leans Over by 5.4 pts (61% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.6, offenses -2.6 (CHA offense -4.2, SA offense +1.7), defenses -10.2 (CHA defense -3.8, SA defense -6.3; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.3 = 210.9."
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_home": 2.62,
-      "ml_away": 1.47,
-      "spread_home": 4.5,
-      "spread_home_price": 1.85,
-      "spread_away": -4.5,
-      "spread_away_price": 1.92,
-      "total": 205.5,
-      "over_price": 1.69,
-      "under_total": 205.5,
-      "under_price": 2.08
-     }
-    ],
-    "spread_home": 4.5,
-    "total": 205.5,
-    "ml_home_prob": 0.3594,
-    "best": {
-     "ml_home": {
-      "price": 2.62,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 1.47,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.85,
-      "book": "Sportsbet",
-      "point": 4.5
-     },
-     "spread_away": {
-      "price": 1.92,
-      "book": "Sportsbet",
-      "point": -4.5
-     },
-     "over": {
-      "price": 1.69,
-      "book": "Sportsbet",
-      "point": 205.5
-     },
-     "under": {
-      "price": 2.08,
-      "book": "Sportsbet",
-      "point": 205.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "SA",
-     "side_is_home": false,
-     "line": -4.5,
-     "edge_pts": 4.0,
-     "prob": 0.609,
-     "price": 1.92,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": false
-    },
-    "total": {
-     "side": "Over",
-     "line": 205.5,
-     "edge_pts": 5.4,
-     "prob": 0.614,
-     "price": 1.69,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": false
-    },
-    "ml": {
-     "side": "SA",
-     "side_is_home": false,
-     "prob": 0.721,
-     "market_prob": 0.641,
-     "edge": 0.081,
-     "price": 1.47,
-     "book": "Sportsbet",
-     "ev": 0.06,
-     "pick": true,
-     "strong": true
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "athlete_id": 4395651,
-      "name": "Coby White",
-      "pos": "G",
-      "status": "Out",
-      "short": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
-      "long": "With White already sidelined by the groin issue, this update provides a firmer recovery checkpoint and suggests his absence will continue into January. His continued time away would keep Charlotte short a backcourt scorer and leave additional minutes available particularly for Dennis Schroder and Christian Anderson.",
-      "date": "2026-12-29T19:29Z",
-      "return_date": "2027-01-07",
-      "prob_out": 1.0,
-      "value": 1.48,
-      "impact": 1.48,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 26.3,
-      "gs36": 17.7
-     },
-     {
-      "athlete_id": 4066218,
-      "name": "Grant Williams",
-      "pos": "F",
-      "status": "Out",
-      "short": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-      "long": "Williams will miss his first game since Nov. 23 while attending to a personal matter. The veteran forward's absence leaves additional minutes available for guys like Sion James and Tidjane Salaun, and Williams' next chance to play will come Saturday against Cleveland.",
-      "date": "2026-12-31T15:06Z",
-      "return_date": "2027-01-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 1.0,
-      "mpg": 22.0,
-      "gs36": 8.3
-     },
-     {
-      "athlete_id": 5061575,
-      "name": "Kon Knueppel",
-      "pos": "G",
-      "status": "Out",
-      "short": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.",
-      "long": "Knueppel was previously limited to individual work while recovering from a left hamstring strain, so this marks another step forward in his recovery. The sharpshooter is moving closer to game action, though no timeline for his return is being provided by Charlotte. Until Knueppel is finally cleared to play, Grayson Allen should be rostered in most fantasy leagues.",
-      "date": "2026-12-29T19:33Z",
-      "return_date": "2027-01-07",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 27.6,
-      "gs36": 11.9
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": 5101845,
-      "name": "Jayden Quaintance",
-      "pos": "F",
-      "status": "Out",
-      "short": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets.",
-      "long": "Quaintance has yet to make his NBA debut and remains without a timetable to return as he recovers from right knee surgery. The rookie should be considered week-to-week until the Spurs provide an update.",
-      "date": "2026-12-30T23:28Z",
-      "return_date": "2027-01-07",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": null,
-      "gs36": null
-     },
-     {
-      "athlete_id": 4395723,
-      "name": "Keldon Johnson",
-      "pos": "F",
-      "status": "Out",
-      "short": "Johnson (hamstring) won't play Thursday against the Hornets.",
-      "long": "Thursday will mark Johnson's 11th straight game on the sidelines. Until the Spurs provide an update on his recovery from the hamstring injury, he should be considered week-to-week.",
-      "date": "2026-12-30T23:23Z",
-      "return_date": "2027-01-06",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 21.8,
-      "gs36": 10.6
-     },
-     {
-      "athlete_id": 5105337,
-      "name": "Maliq Brown",
-      "pos": "F",
-      "status": "Day-To-Day",
-      "short": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-      "long": "Brown missed the preseason opener against the Hawks on Thursday due to a back injury, but he was one of seven bench players to log double-digit minutes in this matchup. A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League.",
-      "date": "2026-12-22T16:11Z",
-      "return_date": "2026-12-31",
-      "prob_out": 0.35,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 1.1,
-      "gs36": 18.6
-     },
-     {
-      "athlete_id": 4066259,
-      "name": "De'Aaron Fox",
-      "pos": "G",
-      "status": "Out",
-      "short": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-      "long": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time.",
-      "date": "2026-12-14T17:28Z",
-      "return_date": "2027-01-06",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 29.3,
-      "gs36": 11.7
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "San Antonio plays Charlotte on 6-game win streak",
-      "description": "San Antonio Spurs (29-6, first in the Western Conference) vs. Charlotte Hornets (14-18, 10th in the Eastern Conference)",
-      "published": "2026-12-30T07:04:37Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910226"
-     },
-     {
-      "headline": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory",
-      "description": "\u2014 Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.",
-      "published": "2026-12-30T05:10:33Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910212"
-     },
-     {
-      "headline": "Orlando Magic vs. Charlotte Hornets: Game Highlights",
-      "description": "Orlando Magic vs. Charlotte Hornets: Game Highlights",
-      "published": "2026-12-30T02:48:27Z",
-      "url": "https://www.espn.com/video/clip/_/id/50915772/game-highlights"
-     },
-     {
-      "headline": "Hornets PG White to miss at least 2 weeks with groin strain",
-      "description": "Hornets point guard Coby White will miss at least two weeks with a left groin strain that occurred in last week's game against Orlando.",
-      "published": "2026-12-30T12:37:44Z",
-      "url": "https://www.espn.com/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
-      "description": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
-      "published": "2026-12-30T21:42:35Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-     },
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "San Antonio plays Charlotte on 6-game win streak",
-      "description": "San Antonio Spurs (29-6, first in the Western Conference) vs. Charlotte Hornets (14-18, 10th in the Eastern Conference)",
-      "published": "2026-12-30T07:04:37Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910226"
-     },
-     {
-      "headline": "Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104",
-      "description": "\u2014 Victor Wembanyama had 25 points, nine rebounds and seven blocks on Tuesday night as the San Antonio Spurs built a big first-half lead and coasted to their sixth straight victory with a 123-104 win over the Memphis Grizzlies.",
-      "published": "2026-12-30T03:42:41Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910215"
-     },
-     {
-      "headline": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-      "description": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-      "published": "2026-12-30T04:10:18Z",
-      "url": "https://www.espn.com/video/clip/_/id/50916417/game-highlights"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401910227,
-   "date_utc": "2026-12-31T20:00Z",
-   "status": "STATUS_SCHEDULED",
-   "neutral": false,
-   "home": {
-    "id": 1,
-    "abbr": "ATL",
-    "name": "Atlanta Hawks",
-    "short": "Hawks",
-    "color": "#c8102e",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-    "off": 1.1,
-    "def": -0.1,
-    "net": 1.0,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "away": {
-    "id": 15,
-    "abbr": "MIL",
-    "name": "Milwaukee Bucks",
-    "short": "Bucks",
-    "color": "#00471b",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-    "off": -2.7,
-    "def": -5.5,
-    "net": -8.1,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 119.3,
-    "away_pts": 108.2,
-    "margin": 11.1,
-    "total": 227.5,
-    "margin_raw": 11.1,
-    "total_raw": 227.4,
-    "home_win_prob": 0.778,
-    "home_line": -11.1,
-    "base_margin": 10.6,
-    "base_total": 227.8,
-    "injury_home": 0.87,
-    "injury_away": 1.31,
-    "hca": 1.4
-   },
-   "comps": {
-    "margin": {
-     "strength": 9.19,
-     "home_court": 1.44,
-     "rest": -0.0,
-     "injuries": 0.45,
-     "self_correction": 0.0
-    },
-    "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -1.56,
-     "defense": 5.54,
-     "home_court": 1.44,
-     "rest": 0.0,
-     "injuries": -0.44,
-     "playoff": 0.0,
-     "self_correction": 0.11
-    }
-   },
-   "why": {
-    "winner": "Hawks rate +1.0 per game vs Bucks -8.1, so ATL is 9.1 pts better on a neutral floor. Home court adds 1.4 for ATL. Injuries: ATL without Landale (out), Wiggins (out); MIL without Rollins (out), Kuzma (out) - they roughly cancel out. Expected result: ATL by 11.1, which makes a 78% win chance. Sportsbet gives ATL 80%.",
-    "line": "Model line ATL -11.1; Sportsbet ATL -10.5. The model expects Hawks to win by 0.6 more than Sportsbet's line, so its side is ATL -10.5 (it gives that 52% to cover). Small gap (0.6 pts), no mark: just a lean.",
-    "total": "Model 227.5 vs Sportsbet 228.5, so it leans Under by 1.0 pts (52% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -1.6 (ATL offense +1.1, MIL offense -2.7), defenses +5.5 (ATL defense +0.1, MIL defense +5.5; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.4 = 227.5."
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_home": 1.2,
-      "ml_away": 4.85,
-      "spread_home": -10.5,
-      "spread_home_price": 1.85,
-      "spread_away": 10.5,
-      "spread_away_price": 1.95,
-      "total": 228.5,
-      "over_price": 1.86,
-      "under_total": 228.5,
-      "under_price": 1.94
-     }
-    ],
-    "spread_home": -10.5,
-    "total": 228.5,
-    "ml_home_prob": 0.8017,
-    "best": {
-     "ml_home": {
-      "price": 1.2,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 4.85,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.85,
-      "book": "Sportsbet",
-      "point": -10.5
-     },
-     "spread_away": {
-      "price": 1.95,
-      "book": "Sportsbet",
-      "point": 10.5
-     },
-     "over": {
-      "price": 1.86,
-      "book": "Sportsbet",
-      "point": 228.5
-     },
-     "under": {
-      "price": 1.94,
-      "book": "Sportsbet",
-      "point": 228.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "ATL",
-     "side_is_home": true,
-     "line": -10.5,
-     "edge_pts": 0.6,
-     "prob": 0.516,
-     "price": 1.85,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "total": {
-     "side": "Under",
-     "line": 228.5,
-     "edge_pts": 1.0,
-     "prob": 0.521,
-     "price": 1.94,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "MIL",
-     "side_is_home": false,
-     "prob": 0.222,
-     "market_prob": 0.198,
-     "edge": 0.024,
-     "price": 4.85,
-     "book": "Sportsbet",
-     "ev": 0.078,
-     "pick": false,
-     "strong": false
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "athlete_id": 3146557,
-      "name": "Jock Landale",
-      "pos": "C",
-      "status": "Out",
-      "short": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
-      "long": "Landale will miss his first game since Dec. 8 due to left knee inflammation, and his next chance to take the court will arrive Saturday against the Mavericks. Onyeka Okongwu and Zuby Ejiofor should both see additional minutes at center with Landale sidelined.",
-      "date": "2026-12-31T19:14Z",
-      "return_date": "2027-01-02",
-      "prob_out": 1.0,
-      "value": 0.78,
-      "impact": 0.78,
-      "rotation": true,
-      "recent_share": 0.9,
-      "mpg": 16.9,
-      "gs36": 16.3
-     },
-     {
-      "athlete_id": 4397183,
-      "name": "Aaron Wiggins",
-      "pos": "G",
-      "status": "Out",
-      "short": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",
-      "long": "With Wiggins recovering from left Achilles tendinitis, this update implies he has avoided a setback and is moving through his rehab without a hitch. Luguentz Dort has been the main fantasy beneficiary of Wiggins' absence and remains worthy of streaming consideration in the interim.",
-      "date": "2026-12-28T23:11Z",
-      "return_date": "2027-01-07",
-      "prob_out": 1.0,
-      "value": 0.09,
-      "impact": 0.09,
-      "rotation": true,
-      "recent_share": 0.4,
-      "mpg": 24.9,
-      "gs36": 10.5
-     },
-     {
-      "athlete_id": 4712863,
-      "name": "Mouhamed Gueye",
-      "pos": "F",
-      "status": "Out",
-      "short": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",
-      "long": "Gueye has yet to make to his season debut while he recovers from a left foot fracture he suffered in July. He's been practicing in the G League, though this update suggests Gueye is still several weeks away from taking the court at the NBA level. He should be considered week-to-week until the Hawks provide the details of his re-evaluation.",
-      "date": "2026-12-28T23:11Z",
-      "return_date": "2027-01-11",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 11.0,
-      "gs36": 7.9
-     },
-     {
-      "athlete_id": 4701230,
-      "name": "Jalen Johnson",
-      "pos": "F",
-      "status": "Out",
-      "short": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",
-      "long": "Johnson progressing to on-court work is a big step in his rehab, and once he's cleared for full-contact, 5-on-5 work, we'll know his return is right around the corner. Kingston Flemings, Nickeil Alexander-Walker and Onyeka Okongwu will continue to help pick up the slack on offense while Johnson is out, and there will be more minutes available for Luguentz Dort, Zuby Ejiofor and Corey Kispert (personal).",
-      "date": "2026-12-28T23:10Z",
-      "return_date": "2027-01-07",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 31.5,
-      "gs36": 16.7
-     },
-     {
-      "athlete_id": 4873201,
-      "name": "Asa Newell",
-      "pos": "F",
-      "status": "Out",
-      "short": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
-      "long": "Newell suffered the toe injury in the Nov. 4 win over Washington and is now set to miss an extended period. With Mouhamed Gueye (foot) expected to miss at least three more weeks, Aaron Wiggins and Corey Kispert could see a slight bump in minutes moving forward.",
-      "date": "2026-11-17T21:16Z",
-      "return_date": "2027-03-17",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 11.5,
-      "gs36": 10.9
-     },
-     {
-      "athlete_id": 5105571,
-      "name": "Henri Veesaar",
-      "pos": "C",
-      "status": "Out",
-      "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
-      "long": "Veesaar suffered the injury during a workout on Sept. 15, and an MRI confirmed the diagnosis. The No. 52 overall pick in the 2026 NBA Draft, Veesaar was expected to spend a lot of time with Atlanta's G League affiliate this season.",
-      "date": "2026-09-21T19:50Z",
-      "return_date": "2027-07-01",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": null,
-      "gs36": null
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": 4591725,
-      "name": "Ryan Rollins",
-      "pos": "G",
-      "status": "Out",
-      "short": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
-      "long": "Rollins is up against a quick turnaround ahead of his next chance to play Friday against Philadelphia. Brayden Burries and AJ Green should see plenty of action in the Bucks' backcourt Thursday.",
-      "date": "2026-12-30T21:53Z",
-      "return_date": "2027-01-01",
-      "prob_out": 1.0,
-      "value": 0.79,
-      "impact": 0.79,
-      "rotation": true,
-      "recent_share": 0.9,
-      "mpg": 28.5,
-      "gs36": 13.8
-     },
-     {
-      "athlete_id": 3134907,
-      "name": "Kyle Kuzma",
-      "pos": "F",
-      "status": "Out",
-      "short": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
-      "long": "The veteran forward faces a short turnaround ahead of his next chance to play Friday against the 76ers. Pete Nance and Ousmane Dieng should see plenty of burn in the Bucks' frontcourt Thursday.",
-      "date": "2026-12-30T21:51Z",
-      "return_date": "2027-01-01",
-      "prob_out": 1.0,
-      "value": 0.52,
-      "impact": 0.52,
-      "rotation": true,
-      "recent_share": 0.4,
-      "mpg": 27.9,
-      "gs36": 12.6
-     },
-     {
-      "athlete_id": 4432848,
-      "name": "Jaime Jaquez Jr.",
-      "pos": "F",
-      "status": "Out",
-      "short": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
-      "long": "Jaquez hasn't played since Dec. 12 due to left ankle synovitis and remains without a clear timetable to return. The 25-year-old swingman can be considered week-to-week until the Bucks offer an update on his progress.",
-      "date": "2026-12-28T20:51Z",
-      "return_date": "2027-01-05",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 28.1,
-      "gs36": 14.7
-     },
-     {
-      "athlete_id": 3133628,
-      "name": "Myles Turner",
-      "pos": "C",
-      "status": "Out",
-      "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
-      "long": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes.",
-      "date": "2026-11-30T19:18Z",
-      "return_date": "2027-01-12",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 25.0,
-      "gs36": 11.1
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "Milwaukee faces Atlanta, looks to end road losing streak",
-      "description": "Milwaukee Bucks (5-29, 15th in the Eastern Conference) vs. Atlanta Hawks (19-13, fourth in the Eastern Conference)",
-      "published": "2026-12-30T07:04:40Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910227"
-     },
-     {
-      "headline": "Giddey and Daniels explode in Aussie showdown",
-      "description": "Dyson Daniels and Josh Giddey go off in their battle in Atlanta, with Daniels posting 18 points and 15 rebounds up against Giddey's 15-11-12 triple-double.",
-      "published": "2026-12-30T03:32:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50916270/giddey-daniels-explode-aussie-showdown"
-     },
-     {
-      "headline": "Nickeil Alexander-Walker helps Hawks to 112-111 win over Bulls with 17-point fourth quarter",
-      "description": "\u2014 Nickeil Alexander-Walker scored 28 points, Dyson Daniels had 18 points and 15 rebounds, and the Atlanta Hawks beat the visiting Chicago Bulls 112-111 on Tuesday night.",
-      "published": "2026-12-30T02:50:33Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910211"
-     },
-     {
-      "headline": "Chicago Bulls vs. Atlanta Hawks: Game Highlights",
-      "description": "Chicago Bulls vs. Atlanta Hawks: Game Highlights",
-      "published": "2026-12-30T02:48:44Z",
-      "url": "https://www.espn.com/video/clip/_/id/50915826/game-highlights"
-     }
-    ],
-    "away": [
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "Milwaukee faces Atlanta, looks to end road losing streak",
-      "description": "Milwaukee Bucks (5-29, 15th in the Eastern Conference) vs. Atlanta Hawks (19-13, fourth in the Eastern Conference)",
-      "published": "2026-12-30T07:04:40Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910227"
-     },
-     {
-      "headline": "Gilgeous-Alexander scores 40 as Thunder beat Bucks 116-104 in his return from injury",
-      "description": "\u2014 Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle and the Oklahoma City Thunder beat the Milwaukee Bucks 116-104 on Tuesday night.",
-      "published": "2026-12-30T03:47:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910216"
-     },
-     {
-      "headline": "Milwaukee takes on Oklahoma City, looks to break 10-game slide",
-      "description": "Milwaukee Bucks (5-28, 15th in the Eastern Conference) vs. Oklahoma City Thunder (18-14, eighth in the Western Conference)",
-      "published": "2026-12-28T07:04:52Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910216"
-     },
-     {
-      "headline": "Kevin Porter Jr. scores season-best 27 against former team as Magic roll past Bucks 113-92",
-      "description": "\u2014 Kevin Porter Jr. scored a season-high 27 points against his former team and Anthony Black had 20 points and seven rebounds, helping the Orlando Magic beat the Milwaukee Bucks 113-92 on Sunday night.",
-      "published": "2026-12-28T02:37:38Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910199"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401910228,
-   "date_utc": "2026-12-31T20:00Z",
-   "status": "STATUS_SCHEDULED",
-   "neutral": false,
-   "home": {
-    "id": 5,
-    "abbr": "CLE",
-    "name": "Cleveland Cavaliers",
-    "short": "Cavaliers",
-    "color": "#860038",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-    "off": 2.9,
-    "def": -3.6,
-    "net": -0.7,
-    "rest_days": 2,
-    "b2b": false
-   },
-   "away": {
-    "id": 12,
-    "abbr": "LAC",
-    "name": "LA Clippers",
-    "short": "Clippers",
-    "color": "#12173f",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-    "off": -3.1,
-    "def": -2.5,
-    "net": -5.6,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 118.8,
-    "away_pts": 110.7,
-    "margin": 8.1,
-    "total": 229.6,
-    "margin_raw": 8.1,
-    "total_raw": 229.5,
-    "home_win_prob": 0.712,
-    "home_line": -8.1,
-    "base_margin": 6.3,
-    "base_total": 229.8,
-    "injury_home": 0.0,
-    "injury_away": 1.74,
-    "hca": 1.4
-   },
-   "comps": {
-    "margin": {
-     "strength": 4.91,
-     "home_court": 1.44,
-     "rest": -0.01,
-     "injuries": 1.74,
-     "self_correction": 0.0
-    },
-    "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -0.17,
-     "defense": 6.13,
-     "home_court": 1.44,
-     "rest": 0.0,
-     "injuries": -0.35,
-     "playoff": 0.0,
-     "self_correction": 0.11
-    }
-   },
-   "why": {
-    "winner": "Cavaliers rate -0.7 per game vs Clippers -5.6, so CLE is 4.9 pts better on a neutral floor. Home court adds 1.4 for CLE. Injuries: CLE without Tyson (out); LAC without Garland (out), Miller (out) - net effect 1.7 pts to CLE. Expected result: CLE by 8.1, which makes a 71% win chance. Sportsbet gives CLE 82%. The model rates LAC 10% higher than Sportsbet does (\u2605 big gap), so its value side is LAC at 5.25.",
-    "line": "Model line CLE -8.1; Sportsbet CLE -11.5. The model expects Cavaliers to win by 3.4 less than Sportsbet's line, so its side is LAC +11.5 (it gives that 59% to cover). \u2713 gap (at least 3 pts).",
-    "total": "Model 229.6 vs Sportsbet 229.5, so it leans Over by 0.1 pts (50% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -0.2 (CLE offense +2.9, LAC offense -3.1), defenses +6.1 (CLE defense +3.6, LAC defense +2.5; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.3 = 229.6."
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_home": 1.18,
-      "ml_away": 5.25,
-      "spread_home": -11.5,
-      "spread_home_price": 1.9,
-      "spread_away": 11.5,
-      "spread_away_price": 1.9,
-      "total": 229.5,
-      "over_price": 1.9,
-      "under_total": 229.5,
-      "under_price": 1.9
-     }
-    ],
-    "spread_home": -11.5,
-    "total": 229.5,
-    "ml_home_prob": 0.8165,
-    "best": {
-     "ml_home": {
-      "price": 1.18,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 5.25,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": -11.5
-     },
-     "spread_away": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": 11.5
-     },
-     "over": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": 229.5
-     },
-     "under": {
-      "price": 1.9,
-      "book": "Sportsbet",
-      "point": 229.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "LAC",
-     "side_is_home": false,
-     "line": 11.5,
-     "edge_pts": 3.4,
-     "prob": 0.593,
-     "price": 1.9,
-     "book": "Sportsbet",
-     "pick": true,
-     "strong": false
-    },
-    "total": {
-     "side": "Over",
-     "line": 229.5,
-     "edge_pts": 0.1,
-     "prob": 0.501,
-     "price": 1.9,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "LAC",
-     "side_is_home": false,
-     "prob": 0.288,
-     "market_prob": 0.183,
-     "edge": 0.105,
-     "price": 5.25,
-     "book": "Sportsbet",
-     "ev": 0.514,
-     "pick": true,
-     "strong": true
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "athlete_id": 4683747,
-      "name": "Jaylon Tyson",
-      "pos": "G",
-      "status": "Out",
-      "short": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers.",
-      "long": "Tyson continues to get ruled out 24 hours in advance of tipoff, and the Cavs have yet to update where he's at in rehab, neither of which is an encouraging sign. Tyson should be viewed on a week-to-week basis moving forward.",
-      "date": "2026-12-30T23:18Z",
-      "return_date": "2027-01-07",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": true,
-      "recent_share": 0.3,
-      "mpg": 20.2,
-      "gs36": 3.4
-     },
-     {
-      "athlete_id": 5106268,
-      "name": "Nae'Qwan Tomlin",
-      "pos": "F",
-      "status": "Out",
-      "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
-      "long": "Tomlin has yet to make his season debut while recovering from a lower-back stress reaction. He should be considered week-to-week until the Cavaliers provide an official update on his progress.",
-      "date": "2026-12-14T22:05Z",
-      "return_date": "2027-01-06",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 9.6,
-      "gs36": 14.3
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": 4396907,
-      "name": "Darius Garland",
-      "pos": "G",
-      "status": "Out",
-      "short": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
-      "long": "Garland is in danger of missing his fourth consecutive game Thursday. Keaton Wagler, who has been starting in Garland's place, is also questionable with left shoulder soreness, so if both of these guys are out, Jalen Pickett could move into the first unit.",
-      "date": "2026-12-30T22:07Z",
-      "return_date": "2026-12-31",
-      "prob_out": 1.0,
-      "value": 1.15,
-      "impact": 1.15,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 28.6,
-      "gs36": 15.5
-     },
-     {
-      "athlete_id": 5075626,
-      "name": "Baba Miller",
-      "pos": "F",
-      "status": "Out",
-      "short": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-      "long": "With Miller unavailable, the Clippers will be without a frontcourt depth option after he had recently seen an expanded role. His absence should increase the streaming appeal of Kobe Sanders and Max Strus in fantasy leagues.",
-      "date": "2026-12-31T18:36Z",
-      "return_date": "2027-01-01",
-      "prob_out": 1.0,
-      "value": 0.59,
-      "impact": 0.59,
-      "rotation": true,
-      "recent_share": 0.8,
-      "mpg": 18.3,
-      "gs36": 14.4
-     },
-     {
-      "athlete_id": 6580,
-      "name": "Bradley Beal",
-      "pos": "G",
-      "status": "Out",
-      "short": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
-      "long": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
-      "date": "2026-10-15T01:03Z",
-      "return_date": "2027-01-05",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 25.0,
-      "gs36": 10.7
-     },
-     {
-      "athlete_id": 4396818,
-      "name": "Jordan Miller",
-      "pos": "G",
-      "status": "Out",
-      "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
-      "long": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
-      "date": "2026-08-26T20:04Z",
-      "return_date": "2027-03-02",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 25.3,
-      "gs36": 14.9
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "Los Angeles takes on Cleveland, aims to break 3-game slide",
-      "description": "Los Angeles Clippers (6-26, 14th in the Western Conference) vs. Cleveland Cavaliers (15-18, eighth in the Eastern Conference)",
-      "published": "2026-12-30T07:04:34Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910228"
-     },
-     {
-      "headline": "Pritchard hits 7 3-pointers, Celtics extend win streak to 12 games with 134-120 win over Cavaliers",
-      "description": "\u2014 Payton Pritchard scored 28 points, including seven 3-pointers, and the Boston Celtics extended their NBA-best win streak to 12 games with an 134-120 victory over the Cleveland Cavaliers on Monday night.",
-      "published": "2026-12-29T04:18:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910208"
-     },
-     {
-      "headline": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
-      "description": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
-      "published": "2026-12-29T04:06:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/50906364/game-highlights"
-     },
-     {
-      "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
-      "description": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
-      "published": "2026-12-28T15:43:59Z",
-      "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
-     }
-    ],
-    "away": [
-     {
-      "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
-      "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
-      "published": "2026-12-31T14:14:25Z",
-      "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
-     },
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "Los Angeles takes on Cleveland, aims to break 3-game slide",
-      "description": "Los Angeles Clippers (6-26, 14th in the Western Conference) vs. Cleveland Cavaliers (15-18, eighth in the Eastern Conference)",
-      "published": "2026-12-30T07:04:34Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910228"
-     },
-     {
-      "headline": "Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118",
-      "description": "\u2014 Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles Clippers 120-118 on Tuesday night.",
-      "published": "2026-12-30T02:59:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910213"
-     },
-     {
-      "headline": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "description": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "published": "2026-12-30T03:34:14Z",
-      "url": "https://www.espn.com/video/clip/_/id/50915895/game-highlights"
-     }
-    ]
-   }
-  },
-  {
-   "id": 401910229,
-   "date_utc": "2026-12-31T20:00Z",
-   "status": "STATUS_SCHEDULED",
-   "neutral": false,
-   "home": {
-    "id": 11,
-    "abbr": "IND",
-    "name": "Indiana Pacers",
-    "short": "Pacers",
-    "color": "#0c2340",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-    "off": 1.0,
-    "def": -0.5,
-    "net": 0.5,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "away": {
-    "id": 19,
-    "abbr": "ORL",
-    "name": "Orlando Magic",
-    "short": "Magic",
-    "color": "#0150b5",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-    "off": -3.4,
-    "def": 3.6,
-    "net": 0.2,
-    "rest_days": 1,
-    "b2b": false
-   },
-   "model": {
-    "home_pts": 110.2,
-    "away_pts": 108.2,
-    "margin": 2.0,
-    "total": 218.4,
-    "margin_raw": 2.0,
-    "total_raw": 218.3,
-    "home_win_prob": 0.556,
-    "home_line": -2.0,
-    "base_margin": 1.7,
-    "base_total": 218.4,
-    "injury_home": 0.0,
-    "injury_away": 0.3,
-    "hca": 1.4
-   },
-   "comps": {
-    "margin": {
-     "strength": 0.31,
-     "home_court": 1.44,
-     "rest": -0.0,
-     "injuries": 0.3,
-     "self_correction": 0.0
-    },
-    "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -2.41,
-     "defense": -3.05,
-     "home_court": 1.44,
-     "rest": 0.0,
-     "injuries": -0.06,
-     "playoff": 0.0,
-     "self_correction": 0.11
-    }
-   },
-   "why": {
-    "winner": "The teams rate almost the same (IND +0.5, ORL +0.2 pts per game vs average). Home court adds 1.4 for IND. Injuries: ORL without Bitadze (out) - they roughly cancel out. Expected result: IND by 2.0, which makes a 56% win chance. Sportsbet gives IND 53%.",
-    "line": "Model line IND -2.0; Sportsbet IND -2.5. The model expects Pacers to win by 0.5 less than Sportsbet's line, so its side is ORL +2.5 (it gives that 51% to cover). Small gap (0.5 pts), no mark: just a lean.",
-    "total": "Model 218.4 vs Sportsbet 217.5, so it leans Over by 0.9 pts (52% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -2.4 (IND offense +1.0, ORL offense -3.4), defenses -3.0 (IND defense +0.5, ORL defense -3.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4 = 218.4."
-   },
-   "market": {
-    "source": "au",
-    "books": [
-     {
-      "key": "sportsbet",
-      "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_home": 1.8,
-      "ml_away": 2.06,
-      "spread_home": -2.5,
-      "spread_home_price": 1.96,
-      "spread_away": 2.5,
-      "spread_away_price": 1.84,
-      "total": 217.5,
-      "over_price": 1.95,
-      "under_total": 217.5,
-      "under_price": 1.86
-     }
-    ],
-    "spread_home": -2.5,
-    "total": 217.5,
-    "ml_home_prob": 0.5337,
-    "best": {
-     "ml_home": {
-      "price": 1.8,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "ml_away": {
-      "price": 2.06,
-      "book": "Sportsbet",
-      "point": null
-     },
-     "spread_home": {
-      "price": 1.96,
-      "book": "Sportsbet",
-      "point": -2.5
-     },
-     "spread_away": {
-      "price": 1.84,
-      "book": "Sportsbet",
-      "point": 2.5
-     },
-     "over": {
-      "price": 1.95,
-      "book": "Sportsbet",
-      "point": 217.5
-     },
-     "under": {
-      "price": 1.86,
-      "book": "Sportsbet",
-      "point": 217.5
-     }
-    }
-   },
-   "edges": {
-    "spread": {
-     "side": "ORL",
-     "side_is_home": false,
-     "line": 2.5,
-     "edge_pts": 0.5,
-     "prob": 0.513,
-     "price": 1.84,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "total": {
-     "side": "Over",
-     "line": 217.5,
-     "edge_pts": 0.9,
-     "prob": 0.52,
-     "price": 1.95,
-     "book": "Sportsbet",
-     "pick": false,
-     "strong": false
-    },
-    "ml": {
-     "side": "IND",
-     "side_is_home": true,
-     "prob": 0.556,
-     "market_prob": 0.534,
-     "edge": 0.022,
-     "price": 1.8,
-     "book": "Sportsbet",
-     "ev": 0.001,
-     "pick": false,
-     "strong": false
-    }
-   },
-   "injuries": {
-    "home": [
-     {
-      "athlete_id": 4592829,
-      "name": "Quenton Jackson",
-      "pos": "G",
-      "status": "Out",
-      "short": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
-      "long": "Jackson was already expected to miss several months due to the Jones fracture, and head coach Rick Carlisle stated the former is consulting with experts to determine the best course of action, per Dopirak. Jackson's recovery time will be extended, though the exact timeframe is unknown until Indiana provides more information.",
-      "date": "2026-12-31T18:35Z",
-      "return_date": "2027-03-22",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 20.2,
-      "gs36": 14.4
-     },
-     {
-      "athlete_id": 4396993,
-      "name": "Tyrese Haliburton",
-      "pos": "G",
-      "status": "Out",
-      "short": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
-      "long": "Haliburton aggravated his left hamstring strain in Wednesday's win over the Warriors and is facing another extended absence after missing 19 of Indiana's past 23 games due to the injury. With the star floor general on the shelf, Andrew Nembhard should see increased playmaking duties, while Braden Smith and T.J. McConnell are candidates for increased playing time.",
-      "date": "2026-12-19T00:26Z",
-      "return_date": "2027-01-09",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 27.2,
-      "gs36": 21.6
-     },
-     {
-      "athlete_id": 4433076,
-      "name": "Ben Sheppard",
-      "pos": "G",
-      "status": "Out",
-      "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
-      "long": "Sheppard required a full repair and is without a definitive timetable for a return to action. With Tyrese Haliburton (hamstring) expected to miss at least two weeks, Quenton Jackson figures to see a significant uptick in playing time. Two-way player Braden Smith could also see increased action with the parent club.",
-      "date": "2026-10-28T21:41Z",
-      "return_date": "2027-01-04",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 19.8,
-      "gs36": 10.4
-     }
-    ],
-    "away": [
-     {
-      "athlete_id": 4348700,
-      "name": "Goga Bitadze",
-      "pos": "C",
-      "status": "Out",
-      "short": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
-      "long": "Bitadze exited Saturday's 99-91 loss to the Hawks. He underwent an MRI on Sunday, revealing a ruptured left pectoral tendon. With Franz Wagner (ankle) and Paolo Banchero (ankle) both sidelined, Bitadze had started Orlando's previous 10 games. However, now that he is done for the remainder of the season, Nikola Vucevic and Tristan da Silva should be more involved, at least until Wagner and Banchero are cleared to get back on the floor. The Magic will presumably provide an update on Bitadze's condition at some point, though it's unclear if he will be ready to play come the start of the 2027-28 campaign.",
-      "date": "2026-12-20T20:01Z",
-      "return_date": "2027-10-01",
-      "prob_out": 1.0,
-      "value": 0.3,
-      "impact": 0.3,
-      "rotation": true,
-      "recent_share": 0.5,
-      "mpg": 24.1,
-      "gs36": 11.7
-     },
-     {
-      "athlete_id": 4566434,
-      "name": "Franz Wagner",
-      "pos": "F",
-      "status": "Out",
-      "short": "Wagner (ankle) is out for Thursday's game against the Pacers.",
-      "long": "The hope is that the star forward will return to the floor at some point this week, though it seems safe to rule Wagner out for Orlando's back-to-back set Thursday and Friday in Detroit. Until the Magic get a bit healthier, Tristan da Silva, Nikola Vucevic and Kevin Porter should all remain viable streaming plays in fantasy leagues.",
-      "date": "2026-12-30T22:34Z",
-      "return_date": "2027-01-03",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 33.7,
-      "gs36": 20.8
-     },
-     {
-      "athlete_id": 5214637,
-      "name": "Noah Penda",
-      "pos": "F",
-      "status": "Out",
-      "short": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
-      "long": "Penda practiced with the G League team Tuesday after making progress in his recovery from a partial hamstring tear that has sidelined him throughout the regular season. He has been assessed week-to-week, but his return appears to be near if he can continue to increase his workloads in the coming days. Still, he'll likely be available only for limited minutes once he's healthy.",
-      "date": "2026-12-30T15:26Z",
-      "return_date": "2027-01-12",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 8.5,
-      "gs36": 4.8
-     },
-     {
-      "athlete_id": 4065654,
-      "name": "Jonathan Isaac",
-      "pos": "F",
-      "status": "Out",
-      "short": "Isaac (knee) is out for Tuesday's game against Charlotte.",
-      "long": "Orlando continues to hold out Isaac due to left knee injury management. The Magic have provided little reason to believe the oft-injured forward's season debut is at all imminent.",
-      "date": "2026-12-28T19:21Z",
-      "return_date": "2027-01-05",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 9.1,
-      "gs36": 8.9
-     },
-     {
-      "athlete_id": 4432573,
-      "name": "Paolo Banchero",
-      "pos": "F",
-      "status": "Out",
-      "short": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte.",
-      "long": "Banchero remains without a clear timetable to return and hasn't played since Oct. 23 due to a high-ankle sprain. The star forward can be considered week-to-week until the Magic provide an update on his progress.",
-      "date": "2026-12-28T19:21Z",
-      "return_date": "2027-01-05",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": 36.3,
-      "gs36": 18.9
-     },
-     {
-      "athlete_id": 5107251,
-      "name": "Izaiyah Nelson",
-      "pos": "F",
-      "status": "Out",
-      "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
-      "long": "Nelson went under the knife during the offseason due to a fractured left ankle, and this second procedure will only push his timeline for a return further into the future. The team has yet to reveal additional information on when the big man is expected to make his NBA debut.",
-      "date": "2026-12-11T04:48Z",
-      "return_date": "2027-01-05",
-      "prob_out": 1.0,
-      "value": 0.0,
-      "impact": 0.0,
-      "rotation": false,
-      "recent_share": 0.0,
-      "mpg": null,
-      "gs36": null
-     }
-    ]
-   },
-   "news": {
-    "home": [
-     {
-      "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
-      "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
-      "published": "2026-12-31T14:14:25Z",
-      "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics"
-     },
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "Orlando faces Indiana for conference matchup",
-      "description": "Orlando Magic (17-15, sixth in the Eastern Conference) vs. Indiana Pacers (15-18, ninth in the Eastern Conference)",
-      "published": "2026-12-30T07:04:41Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910229"
-     },
-     {
-      "headline": "Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118",
-      "description": "\u2014 Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles Clippers 120-118 on Tuesday night.",
-      "published": "2026-12-30T02:59:32Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910213"
-     },
-     {
-      "headline": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "description": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "published": "2026-12-30T03:34:14Z",
-      "url": "https://www.espn.com/video/clip/_/id/50915895/game-highlights"
-     }
-    ],
-    "away": [
-     {
-      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "published": "2026-12-30T19:10:28Z",
-      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-     },
-     {
-      "headline": "Orlando faces Indiana for conference matchup",
-      "description": "Orlando Magic (17-15, sixth in the Eastern Conference) vs. Indiana Pacers (15-18, ninth in the Eastern Conference)",
-      "published": "2026-12-30T07:04:41Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910229"
-     },
-     {
-      "headline": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory",
-      "description": "\u2014 Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.",
-      "published": "2026-12-30T05:10:33Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910212"
-     },
-     {
-      "headline": "Orlando Magic vs. Charlotte Hornets: Game Highlights",
-      "description": "Orlando Magic vs. Charlotte Hornets: Game Highlights",
-      "published": "2026-12-30T02:48:27Z",
-      "url": "https://www.espn.com/video/clip/_/id/50915772/game-highlights"
-     },
-     {
-      "headline": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
-      "description": "Orlando Magic guard Desmond Bane says the influence of Nigerians on the NBA deserves as much recognition as that of the league's European and Canadian players.",
-      "published": "2026-12-28T09:13:43Z",
-      "url": "https://www.espn.com/espn/story/_/id/50898970/orlando-magic-desmond-bane-nigerian-influence-nba-recognition"
-     }
-    ]
-   }
-  },
-  {
    "id": 401910230,
    "date_utc": "2026-12-31T21:00Z",
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "neutral": false,
    "home": {
     "id": 16,
@@ -1584,7 +56,7 @@
     "color": "#266092",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
     "off": 1.2,
-    "def": 2.5,
+    "def": 2.6,
     "net": 3.8,
     "rest_days": 2,
     "b2b": false
@@ -1596,51 +68,51 @@
     "short": "Nuggets",
     "color": "#0e2240",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-    "off": 3.1,
-    "def": -1.8,
+    "off": 3.0,
+    "def": -1.7,
     "net": 1.3,
     "rest_days": 2,
     "b2b": false
    },
    "model": {
-    "home_pts": 115.0,
-    "away_pts": 111.8,
-    "margin": 3.2,
-    "total": 226.8,
-    "margin_raw": 3.2,
-    "total_raw": 226.7,
+    "home_pts": 115.3,
+    "away_pts": 112.0,
+    "margin": 3.3,
+    "total": 227.3,
+    "margin_raw": 3.3,
+    "total_raw": 227.0,
     "home_win_prob": 0.589,
-    "home_line": -3.2,
+    "home_line": -3.3,
     "base_margin": 3.9,
-    "base_total": 227.4,
+    "base_total": 227.7,
     "injury_home": 2.12,
     "injury_away": 1.48,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": 2.45,
-     "home_court": 1.44,
-     "rest": -0.0,
+     "strength": 2.53,
+     "home_court": 1.38,
+     "rest": 0.0,
      "injuries": -0.64,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": 4.32,
-     "defense": -0.79,
-     "home_court": 1.44,
-     "rest": 0.0,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": 4.22,
+     "defense": -0.89,
+     "home_court": 1.38,
+     "rest": -0.0,
      "injuries": -0.72,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Timberwolves rate +3.8 per game vs Nuggets +1.3, so MIN is 2.5 pts better on a neutral floor. Home court adds 1.4 for MIN. Injuries: MIN without Hyland (out), Kuminga (out), Clark (out); DEN without Hachimura (out), Jones (out), Brazile (out) - net effect 0.6 pts to DEN. Expected result: MIN by 3.2, which makes a 59% win chance. Sportsbet gives MIN 46%. The model rates MIN 13% higher than Sportsbet does (\u2605 big gap), so its value side is MIN at 2.09.",
-    "line": "Model line MIN -3.2; Sportsbet DEN -1.5. The model has Nuggets losing, 4.7 pts away from Sportsbet's line, so its side is MIN +1.5 (it gives that 63% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
-    "total": "Model 226.8 vs Sportsbet 230.5, so it leans Under by 3.7 pts (58% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses +4.3 (MIN offense +1.2, DEN offense +3.1), defenses -0.8 (MIN defense -2.5, DEN defense +1.8; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.7 = 226.8."
+    "winner": "Timberwolves rate +3.8 per game vs Nuggets +1.3, so MIN is 2.5 pts better on a neutral floor. Home court adds 1.4 for MIN. Injuries: MIN without Hyland (out), Kuminga (out), Clark (out); DEN without Hachimura (out), Jones (out), Brazile (out) - net effect 0.6 pts to DEN. Expected result: MIN by 3.3, which makes a 59% win chance. Sportsbet gives MIN 48%. The model rates MIN 11% higher than Sportsbet does (\u2605 big gap), so its value side is MIN at 1.97.",
+    "line": "Model line MIN -3.3; Sportsbet DEN -1.5. The model has Nuggets losing, 4.8 pts away from Sportsbet's line, so its side is MIN +1.5 (it gives that 63% to cover). \u2605 big gap (at least 4.5 pts). Big gaps often mean the market knows something the model doesn't (late injury news, rest), so check the news.",
+    "total": "Model 227.3 vs Sportsbet 223.5, so it leans Over by 3.8 pts (58% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses +4.2 (MIN offense +1.2, DEN offense +3.0), defenses -0.9 (MIN defense -2.6, DEN defense +1.7; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.7, self-correction +0.3 = 227.3."
    },
    "market": {
     "source": "au",
@@ -1648,52 +120,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_away": 1.78,
-      "ml_home": 2.09,
+      "updated": "2026-12-31T22:26:08Z",
+      "ml_away": 1.81,
+      "ml_home": 1.97,
       "spread_away": -1.5,
-      "spread_away_price": 1.86,
+      "spread_away_price": 1.9,
       "spread_home": 1.5,
-      "spread_home_price": 1.94,
-      "total": 230.5,
+      "spread_home_price": 1.87,
+      "total": 223.5,
       "over_price": 1.89,
-      "under_total": 230.5,
-      "under_price": 1.91
+      "under_total": 223.5,
+      "under_price": 1.85
      }
     ],
     "spread_home": 1.5,
-    "total": 230.5,
-    "ml_home_prob": 0.4599,
+    "total": 223.5,
+    "ml_home_prob": 0.4788,
     "best": {
      "ml_home": {
-      "price": 2.09,
+      "price": 1.97,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.78,
+      "price": 1.81,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.94,
+      "price": 1.87,
       "book": "Sportsbet",
       "point": 1.5
      },
      "spread_away": {
-      "price": 1.86,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": -1.5
      },
      "over": {
       "price": 1.89,
       "book": "Sportsbet",
-      "point": 230.5
+      "point": 223.5
      },
      "under": {
-      "price": 1.91,
+      "price": 1.85,
       "book": "Sportsbet",
-      "point": 230.5
+      "point": 223.5
      }
     }
    },
@@ -1702,19 +174,19 @@
      "side": "MIN",
      "side_is_home": true,
      "line": 1.5,
-     "edge_pts": 4.7,
-     "prob": 0.628,
-     "price": 1.94,
+     "edge_pts": 4.8,
+     "prob": 0.629,
+     "price": 1.87,
      "book": "Sportsbet",
      "pick": true,
      "strong": true
     },
     "total": {
-     "side": "Under",
-     "line": 230.5,
-     "edge_pts": 3.7,
-     "prob": 0.579,
-     "price": 1.91,
+     "side": "Over",
+     "line": 223.5,
+     "edge_pts": 3.8,
+     "prob": 0.581,
+     "price": 1.89,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -1723,11 +195,11 @@
      "side": "MIN",
      "side_is_home": true,
      "prob": 0.589,
-     "market_prob": 0.46,
-     "edge": 0.129,
-     "price": 2.09,
+     "market_prob": 0.479,
+     "edge": 0.11,
+     "price": 1.97,
      "book": "Sportsbet",
-     "ev": 0.23,
+     "ev": 0.161,
      "pick": true,
      "strong": true
     }
@@ -2000,8 +472,8 @@
     "color": "#5a2d81",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
     "off": -5.1,
-    "def": -5.7,
-    "net": -10.8,
+    "def": -5.6,
+    "net": -10.7,
     "rest_days": 1,
     "b2b": false
    },
@@ -2012,51 +484,51 @@
     "short": "Nets",
     "color": "#000000",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-    "off": -2.2,
-    "def": -1.6,
+    "off": -2.3,
+    "def": -1.5,
     "net": -3.8,
     "rest_days": 1,
     "b2b": false
    },
    "model": {
-    "home_pts": 109.2,
-    "away_pts": 114.7,
-    "margin": -5.5,
-    "total": 223.9,
-    "margin_raw": -5.5,
-    "total_raw": 223.7,
-    "home_win_prob": 0.351,
-    "home_line": 5.5,
-    "base_margin": -5.5,
-    "base_total": 223.7,
+    "home_pts": 109.4,
+    "away_pts": 115.0,
+    "margin": -5.6,
+    "total": 224.4,
+    "margin_raw": -5.6,
+    "total_raw": 224.1,
+    "home_win_prob": 0.35,
+    "home_line": 5.6,
+    "base_margin": -5.6,
+    "base_total": 224.1,
     "injury_home": 0.0,
     "injury_away": 0.0,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": -6.98,
-     "home_court": 1.44,
-     "rest": -0.0,
+     "strength": -6.96,
+     "home_court": 1.38,
+     "rest": 0.0,
      "injuries": 0.0,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -7.35,
-     "defense": 7.25,
-     "home_court": 1.44,
-     "rest": 0.0,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": -7.39,
+     "defense": 7.1,
+     "home_court": 1.38,
+     "rest": -0.0,
      "injuries": -0.0,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Nets rate -3.8 per game vs Kings -10.8, so BKN is 7.0 pts better on a neutral floor. Home court adds 1.4 for SAC. Injuries: SAC without Hunter (out), Black (out), Vincent (out) - they roughly cancel out. Expected result: BKN by 5.5, which makes a 65% win chance. Sportsbet gives BKN 64%.",
-    "line": "Model line BKN -5.5; Sportsbet BKN -5.5. The model expects Nets to win by 0.0 more than Sportsbet's line, so its side is BKN -5.5 (it gives that 50% to cover). Small gap (0.0 pts), no mark: just a lean.",
-    "total": "Model 223.9 vs Sportsbet 224.5, so it leans Under by 0.6 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -7.3 (SAC offense -5.1, BKN offense -2.2), defenses +7.2 (SAC defense +5.7, BKN defense +1.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4 = 223.9."
+    "winner": "Nets rate -3.8 per game vs Kings -10.7, so BKN is 6.9 pts better on a neutral floor. Home court adds 1.4 for SAC. Injuries: SAC without Hunter (out), Black (out), Vincent (out) - they roughly cancel out. Expected result: BKN by 5.6, which makes a 65% win chance. Sportsbet gives BKN 64%.",
+    "line": "Model line BKN -5.6; Sportsbet BKN -5.5. The model expects Nets to win by 0.1 more than Sportsbet's line, so its side is BKN -5.5 (it gives that 50% to cover). Small gap (0.1 pts), no mark: just a lean.",
+    "total": "Model 224.4 vs Sportsbet 224.5, so it leans Under by 0.1 pts (50% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -7.4 (SAC offense -5.1, BKN offense -2.3), defenses +7.1 (SAC defense +5.6, BKN defense +1.5; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, self-correction +0.3 = 224.4."
    },
    "market": {
     "source": "au",
@@ -2064,25 +536,25 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
+      "updated": "2026-12-31T22:26:08Z",
       "ml_away": 1.5,
-      "ml_home": 2.68,
+      "ml_home": 2.66,
       "spread_away": -5.5,
       "spread_away_price": 1.95,
       "spread_home": 5.5,
       "spread_home_price": 1.85,
       "total": 224.5,
-      "over_price": 1.91,
+      "over_price": 1.94,
       "under_total": 224.5,
-      "under_price": 1.89
+      "under_price": 1.86
      }
     ],
     "spread_home": 5.5,
     "total": 224.5,
-    "ml_home_prob": 0.3589,
+    "ml_home_prob": 0.3606,
     "best": {
      "ml_home": {
-      "price": 2.68,
+      "price": 2.66,
       "book": "Sportsbet",
       "point": null
      },
@@ -2102,12 +574,12 @@
       "point": -5.5
      },
      "over": {
-      "price": 1.91,
+      "price": 1.94,
       "book": "Sportsbet",
       "point": 224.5
      },
      "under": {
-      "price": 1.89,
+      "price": 1.86,
       "book": "Sportsbet",
       "point": 224.5
      }
@@ -2118,8 +590,8 @@
      "side": "BKN",
      "side_is_home": false,
      "line": -5.5,
-     "edge_pts": 0.0,
-     "prob": 0.501,
+     "edge_pts": 0.1,
+     "prob": 0.502,
      "price": 1.95,
      "book": "Sportsbet",
      "pick": false,
@@ -2128,9 +600,9 @@
     "total": {
      "side": "Under",
      "line": 224.5,
-     "edge_pts": 0.6,
-     "prob": 0.514,
-     "price": 1.89,
+     "edge_pts": 0.1,
+     "prob": 0.502,
+     "price": 1.86,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -2138,12 +610,12 @@
     "ml": {
      "side": "BKN",
      "side_is_home": false,
-     "prob": 0.649,
-     "market_prob": 0.641,
-     "edge": 0.008,
+     "prob": 0.65,
+     "market_prob": 0.639,
+     "edge": 0.011,
      "price": 1.5,
      "book": "Sportsbet",
-     "ev": -0.026,
+     "ev": -0.025,
      "pick": false,
      "strong": false
     }
@@ -2330,7 +802,7 @@
     "short": "Pelicans",
     "color": "#0a2240",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-    "off": -1.4,
+    "off": -1.5,
     "def": -4.7,
     "net": -6.1,
     "rest_days": 0,
@@ -2343,51 +815,51 @@
     "short": "Lakers",
     "color": "#552583",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-    "off": 2.6,
+    "off": 2.5,
     "def": 0.4,
     "net": 2.9,
     "rest_days": 1,
     "b2b": false
    },
    "model": {
-    "home_pts": 108.7,
-    "away_pts": 120.3,
+    "home_pts": 109.0,
+    "away_pts": 120.5,
     "margin": -11.5,
-    "total": 229.0,
+    "total": 229.5,
     "margin_raw": -11.5,
-    "total_raw": 228.9,
+    "total_raw": 229.1,
     "home_win_prob": 0.213,
     "home_line": 11.5,
     "base_margin": -10.0,
-    "base_total": 229.4,
+    "base_total": 229.6,
     "injury_home": 1.91,
     "injury_away": 0.4,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": -9.07,
-     "home_court": 1.44,
-     "rest": -2.38,
+     "strength": -9.04,
+     "home_court": 1.38,
+     "rest": -2.36,
      "injuries": -1.51,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": 1.13,
-     "defense": 4.32,
-     "home_court": 1.44,
-     "rest": 0.07,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": 1.04,
+     "defense": 4.26,
+     "home_court": 1.38,
+     "rest": -0.07,
      "injuries": -0.46,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Lakers rate +2.9 per game vs Pelicans -6.1, so LAL is 9.0 pts better on a neutral floor. Home court adds 1.4 for NO. NO on a back-to-back: rest is worth 2.4 to LAL. Injuries: NO without Williamson (out), Bey (day-to-day), Porter (day-to-day), 1 more; LAL without Kessler (day-to-day) - net effect 1.5 pts to LAL. Expected result: LAL by 11.5, which makes a 79% win chance. Sportsbet gives LAL 83%.",
-    "line": "Model line LAL -11.5; Sportsbet LAL -11.5. The model expects Lakers to win by 0.0 more than Sportsbet's line, so its side is LAL -11.5 (it gives that 50% to cover). Small gap (0.0 pts), no mark: just a lean.",
-    "total": "Model 229.0 vs Sportsbet 225.5, so it leans Over by 3.5 pts (57% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses +1.1 (NO offense -1.4, LAL offense +2.6), defenses +4.3 (NO defense +4.7, LAL defense -0.4; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.5 = 229.0."
+    "winner": "Lakers rate +2.9 per game vs Pelicans -6.1, so LAL is 9.0 pts better on a neutral floor. Home court adds 1.4 for NO. NO on a back-to-back: rest is worth 2.4 to LAL. Injuries: NO without Williamson (out), Bey (day-to-day), Porter (day-to-day), 1 more; LAL without Kessler (day-to-day) - net effect 1.5 pts to LAL. Expected result: LAL by 11.5, which makes a 79% win chance. Sportsbet gives LAL 81%.",
+    "line": "Model line LAL -11.5; Sportsbet LAL -10.5. The model expects Lakers to win by 1.0 more than Sportsbet's line, so its side is LAL -10.5 (it gives that 53% to cover). Small gap (1.0 pts), no mark: just a lean.",
+    "total": "Model 229.5 vs Sportsbet 225.5, so it leans Over by 4.0 pts (58% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses +1.0 (NO offense -1.5, LAL offense +2.5), defenses +4.3 (NO defense +4.7, LAL defense -0.4; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.5, self-correction +0.3 = 229.5."
    },
    "market": {
     "source": "au",
@@ -2395,50 +867,50 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_away": 1.16,
-      "ml_home": 5.6,
-      "spread_away": -11.5,
-      "spread_away_price": 1.9,
-      "spread_home": 11.5,
-      "spread_home_price": 1.9,
+      "updated": "2026-12-31T22:26:08Z",
+      "ml_away": 1.19,
+      "ml_home": 5.0,
+      "spread_away": -10.5,
+      "spread_away_price": 1.86,
+      "spread_home": 10.5,
+      "spread_home_price": 1.94,
       "total": 225.5,
-      "over_price": 1.93,
+      "over_price": 1.9,
       "under_total": 225.5,
-      "under_price": 1.87
+      "under_price": 1.9
      }
     ],
-    "spread_home": 11.5,
+    "spread_home": 10.5,
     "total": 225.5,
-    "ml_home_prob": 0.1716,
+    "ml_home_prob": 0.1922,
     "best": {
      "ml_home": {
-      "price": 5.6,
+      "price": 5.0,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.16,
+      "price": 1.19,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.9,
+      "price": 1.94,
       "book": "Sportsbet",
-      "point": 11.5
+      "point": 10.5
      },
      "spread_away": {
-      "price": 1.9,
+      "price": 1.86,
       "book": "Sportsbet",
-      "point": -11.5
+      "point": -10.5
      },
      "over": {
-      "price": 1.93,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 225.5
      },
      "under": {
-      "price": 1.87,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 225.5
      }
@@ -2448,10 +920,10 @@
     "spread": {
      "side": "LAL",
      "side_is_home": false,
-     "line": -11.5,
-     "edge_pts": 0.0,
-     "prob": 0.501,
-     "price": 1.9,
+     "line": -10.5,
+     "edge_pts": 1.0,
+     "prob": 0.529,
+     "price": 1.86,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -2459,9 +931,9 @@
     "total": {
      "side": "Over",
      "line": 225.5,
-     "edge_pts": 3.5,
-     "prob": 0.574,
-     "price": 1.93,
+     "edge_pts": 4.0,
+     "prob": 0.584,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -2470,11 +942,11 @@
      "side": "NO",
      "side_is_home": true,
      "prob": 0.213,
-     "market_prob": 0.172,
-     "edge": 0.041,
-     "price": 5.6,
+     "market_prob": 0.192,
+     "edge": 0.021,
+     "price": 5.0,
      "book": "Sportsbet",
-     "ev": 0.193,
+     "ev": 0.064,
      "pick": false,
      "strong": false
     }
@@ -2630,7 +1102,7 @@
      {
       "headline": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
       "description": "Businessmen Josh Kushner and Bob Iger have signed a definitive purchase agreement of the Lakers with outgoing owner Mark Walter, sources told ESPN.",
-      "published": "2026-12-31T19:09:45Z",
+      "published": "2026-12-31T20:50:58Z",
       "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
      },
      {
@@ -2678,8 +1150,8 @@
     "short": "Thunder",
     "color": "#007ac1",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-    "off": 1.5,
-    "def": 2.3,
+    "off": 1.4,
+    "def": 2.4,
     "net": 3.8,
     "rest_days": 1,
     "b2b": false
@@ -2691,51 +1163,51 @@
     "short": "Heat",
     "color": "#98002e",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-    "off": 3.3,
-    "def": -4.7,
+    "off": 3.2,
+    "def": -4.6,
     "net": -1.4,
     "rest_days": 1,
     "b2b": false
    },
    "model": {
-    "home_pts": 118.2,
-    "away_pts": 112.7,
+    "home_pts": 118.4,
+    "away_pts": 112.9,
     "margin": 5.5,
-    "total": 230.9,
+    "total": 231.4,
     "margin_raw": 5.5,
-    "total_raw": 230.8,
+    "total_raw": 231.0,
     "home_win_prob": 0.647,
     "home_line": -5.5,
     "base_margin": 6.6,
-    "base_total": 231.0,
+    "base_total": 231.2,
     "injury_home": 1.13,
     "injury_away": 0.01,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": 5.16,
-     "home_court": 1.44,
-     "rest": -0.0,
+     "strength": 5.21,
+     "home_court": 1.38,
+     "rest": 0.0,
      "injuries": -1.12,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": 4.81,
-     "defense": 2.35,
-     "home_court": 1.44,
-     "rest": 0.0,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": 4.64,
+     "defense": 2.25,
+     "home_court": 1.38,
+     "rest": -0.0,
      "injuries": -0.23,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Thunder rate +3.8 per game vs Heat -1.4, so OKC is 5.2 pts better on a neutral floor. Home court adds 1.4 for OKC. Injuries: OKC without Mitchell (out); MIA without Hardaway (day-to-day) - net effect 1.1 pts to MIA. Expected result: OKC by 5.5, which makes a 65% win chance. Sportsbet gives OKC 55%. The model rates OKC 10% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 1.76.",
+    "winner": "Thunder rate +3.8 per game vs Heat -1.4, so OKC is 5.2 pts better on a neutral floor. Home court adds 1.4 for OKC. Injuries: OKC without Mitchell (out); MIA without Hardaway (day-to-day) - net effect 1.1 pts to MIA. Expected result: OKC by 5.5, which makes a 65% win chance. Sportsbet gives OKC 55%. The model rates OKC 10% higher than Sportsbet does (\u2605 big gap), so its value side is OKC at 1.74.",
     "line": "Model line OKC -5.5; Sportsbet OKC -2.5. The model expects Thunder to win by 3.0 more than Sportsbet's line, so its side is OKC -2.5 (it gives that 58% to cover). Small gap (3.0 pts), no mark: just a lean.",
-    "total": "Model 230.9 vs Sportsbet 226.5, so it leans Over by 4.4 pts (59% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.6, offenses +4.8 (OKC offense +1.5, MIA offense +3.3), defenses +2.4 (OKC defense -2.3, MIA defense +4.7; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.2 = 230.9."
+    "total": "Model 231.4 vs Sportsbet 226.5, so it leans Over by 4.9 pts (60% by its numbers); \u2713 gap (at least 4 pts). How it got there: League-average game 224.8, offenses +4.6 (OKC offense +1.4, MIA offense +3.2), defenses +2.2 (OKC defense -2.4, MIA defense +4.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.2, self-correction +0.3 = 231.4."
    },
    "market": {
     "source": "au",
@@ -2743,13 +1215,13 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_away": 2.11,
-      "ml_home": 1.76,
+      "updated": "2026-12-31T22:26:08Z",
+      "ml_away": 2.14,
+      "ml_home": 1.74,
       "spread_away": 2.5,
-      "spread_away_price": 1.88,
+      "spread_away_price": 1.9,
       "spread_home": -2.5,
-      "spread_home_price": 1.92,
+      "spread_home_price": 1.9,
       "total": 226.5,
       "over_price": 1.95,
       "under_total": 226.5,
@@ -2758,25 +1230,25 @@
     ],
     "spread_home": -2.5,
     "total": 226.5,
-    "ml_home_prob": 0.5452,
+    "ml_home_prob": 0.5515,
     "best": {
      "ml_home": {
-      "price": 1.76,
+      "price": 1.74,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 2.11,
+      "price": 2.14,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
-      "price": 1.92,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": -2.5
      },
      "spread_away": {
-      "price": 1.88,
+      "price": 1.9,
       "book": "Sportsbet",
       "point": 2.5
      },
@@ -2798,8 +1270,8 @@
      "side_is_home": true,
      "line": -2.5,
      "edge_pts": 3.0,
-     "prob": 0.582,
-     "price": 1.92,
+     "prob": 0.581,
+     "price": 1.9,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -2807,8 +1279,8 @@
     "total": {
      "side": "Over",
      "line": 226.5,
-     "edge_pts": 4.4,
-     "prob": 0.593,
+     "edge_pts": 4.9,
+     "prob": 0.602,
      "price": 1.95,
      "book": "Sportsbet",
      "pick": true,
@@ -2818,11 +1290,11 @@
      "side": "OKC",
      "side_is_home": true,
      "prob": 0.647,
-     "market_prob": 0.545,
-     "edge": 0.102,
-     "price": 1.76,
+     "market_prob": 0.551,
+     "edge": 0.096,
+     "price": 1.74,
      "book": "Sportsbet",
-     "ev": 0.139,
+     "ev": 0.126,
      "pick": true,
      "strong": true
     }
@@ -3026,8 +1498,8 @@
     "short": "Suns",
     "color": "#29127a",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-    "off": -1.0,
-    "def": -0.6,
+    "off": -1.1,
+    "def": -0.5,
     "net": -1.6,
     "rest_days": 0,
     "b2b": true
@@ -3039,51 +1511,51 @@
     "short": "Knicks",
     "color": "#1d428a",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-    "off": -3.1,
-    "def": 5.2,
+    "off": -3.2,
+    "def": 5.3,
     "net": 2.1,
     "rest_days": 0,
     "b2b": true
    },
    "model": {
-    "home_pts": 105.7,
-    "away_pts": 109.3,
-    "margin": -3.6,
-    "total": 215.1,
-    "margin_raw": -3.6,
-    "total_raw": 214.9,
-    "home_win_prob": 0.402,
-    "home_line": 3.6,
+    "home_pts": 106.4,
+    "away_pts": 108.6,
+    "margin": -2.2,
+    "total": 215.0,
+    "margin_raw": -2.2,
+    "total_raw": 214.7,
+    "home_win_prob": 0.439,
+    "home_line": 2.2,
     "base_margin": -2.3,
     "base_total": 215.2,
     "injury_home": 1.3,
-    "injury_away": 0.0,
+    "injury_away": 1.43,
     "hca": 1.4
    },
    "comps": {
     "margin": {
      "strength": -3.72,
-     "home_court": 1.44,
-     "rest": -0.0,
-     "injuries": -1.3,
+     "home_court": 1.38,
+     "rest": 0.0,
+     "injuries": 0.13,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -4.13,
-     "defense": -4.64,
-     "home_court": 1.44,
-     "rest": 0.13,
-     "injuries": -0.26,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": -4.26,
+     "defense": -4.76,
+     "home_court": 1.38,
+     "rest": -0.13,
+     "injuries": -0.55,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Knicks rate +2.1 per game vs Suns -1.6, so NY is 3.7 pts better on a neutral floor. Home court adds 1.4 for PHX. Injuries: PHX without Brooks (out) - net effect 1.3 pts to NY. Expected result: NY by 3.6, which makes a 60% win chance. Sportsbet gives NY 56%.",
-    "line": "Model line NY -3.6; Sportsbet NY -2.5. The model expects Knicks to win by 1.1 more than Sportsbet's line, so its side is NY -2.5 (it gives that 53% to cover). Small gap (1.1 pts), no mark: just a lean.",
-    "total": "Model 215.1 vs Sportsbet 214.5, so it leans Over by 0.6 pts (51% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.6, offenses -4.1 (PHX offense -1.0, NY offense -3.1), defenses -4.6 (PHX defense +0.6, NY defense -5.2; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.6, injuries -0.3 = 215.1."
+    "winner": "Knicks rate +2.1 per game vs Suns -1.6, so NY is 3.7 pts better on a neutral floor. Home court adds 1.4 for PHX. Injuries: PHX without Brooks (out); NY without Anunoby (out), Brunson (day-to-day), Shamet (out) - they roughly cancel out. Expected result: NY by 2.2, which makes a 56% win chance. Sportsbet gives NY 46%. The model rates NY 10% higher than Sportsbet does (\u2605 big gap), so its value side is NY at 2.09.",
+    "line": "Model line NY -2.2; Sportsbet PHX -1.5. The model has Suns losing, 3.7 pts away from Sportsbet's line, so its side is NY +1.5 (it gives that 60% to cover). \u2713 gap (at least 3 pts).",
+    "total": "Model 215.0 vs Sportsbet 212.5, so it leans Over by 2.5 pts (55% by its numbers); small gap, no mark: just a lean. How it got there: League-average game 224.8, offenses -4.3 (PHX offense -1.1, NY offense -3.2), defenses -4.8 (PHX defense +0.5, NY defense -5.3; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.2, injuries -0.6, self-correction +0.3 = 215.0."
    },
    "market": {
     "source": "au",
@@ -3091,52 +1563,52 @@
      {
       "key": "sportsbet",
       "title": "Sportsbet",
-      "updated": "2026-12-31T19:31:45Z",
-      "ml_away": 1.73,
-      "ml_home": 2.16,
-      "spread_away": -2.5,
+      "updated": "2026-12-31T22:26:08Z",
+      "ml_away": 2.09,
+      "ml_home": 1.78,
+      "spread_away": 1.5,
       "spread_away_price": 1.9,
-      "spread_home": 2.5,
+      "spread_home": -1.5,
       "spread_home_price": 1.9,
-      "total": 214.5,
-      "over_price": 1.95,
-      "under_total": 214.5,
+      "total": 212.5,
+      "over_price": 1.94,
+      "under_total": 212.5,
       "under_price": 1.86
      }
     ],
-    "spread_home": 2.5,
-    "total": 214.5,
-    "ml_home_prob": 0.4447,
+    "spread_home": -1.5,
+    "total": 212.5,
+    "ml_home_prob": 0.5401,
     "best": {
      "ml_home": {
-      "price": 2.16,
+      "price": 1.78,
       "book": "Sportsbet",
       "point": null
      },
      "ml_away": {
-      "price": 1.73,
+      "price": 2.09,
       "book": "Sportsbet",
       "point": null
      },
      "spread_home": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": 2.5
+      "point": -1.5
      },
      "spread_away": {
       "price": 1.9,
       "book": "Sportsbet",
-      "point": -2.5
+      "point": 1.5
      },
      "over": {
-      "price": 1.95,
+      "price": 1.94,
       "book": "Sportsbet",
-      "point": 214.5
+      "point": 212.5
      },
      "under": {
       "price": 1.86,
       "book": "Sportsbet",
-      "point": 214.5
+      "point": 212.5
      }
     }
    },
@@ -3144,20 +1616,20 @@
     "spread": {
      "side": "NY",
      "side_is_home": false,
-     "line": -2.5,
-     "edge_pts": 1.1,
-     "prob": 0.53,
+     "line": 1.5,
+     "edge_pts": 3.7,
+     "prob": 0.601,
      "price": 1.9,
      "book": "Sportsbet",
-     "pick": false,
+     "pick": true,
      "strong": false
     },
     "total": {
      "side": "Over",
-     "line": 214.5,
-     "edge_pts": 0.6,
-     "prob": 0.512,
-     "price": 1.95,
+     "line": 212.5,
+     "edge_pts": 2.5,
+     "prob": 0.553,
+     "price": 1.94,
      "book": "Sportsbet",
      "pick": false,
      "strong": false
@@ -3165,14 +1637,14 @@
     "ml": {
      "side": "NY",
      "side_is_home": false,
-     "prob": 0.598,
-     "market_prob": 0.555,
-     "edge": 0.042,
-     "price": 1.73,
+     "prob": 0.561,
+     "market_prob": 0.46,
+     "edge": 0.101,
+     "price": 2.09,
      "book": "Sportsbet",
-     "ev": 0.034,
-     "pick": false,
-     "strong": false
+     "ev": 0.172,
+     "pick": true,
+     "strong": true
     }
    },
    "injuries": {
@@ -3231,6 +1703,57 @@
     ],
     "away": [
      {
+      "athlete_id": 3934672,
+      "name": "Jalen Brunson",
+      "pos": "G",
+      "status": "Day-To-Day",
+      "short": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+      "long": "Brunson is dealing with a cervical compression in the right side of his neck, leaving his status for Thursday's road tilt in Phoenix up in the air. If he's unable to suit up, Jose Alvarado and Tyler Kolek would step in to handle playmaking duties for the Knicks.",
+      "date": "2026-12-31T20:04Z",
+      "return_date": "2026-12-31",
+      "prob_out": 0.35,
+      "value": 1.63,
+      "impact": 0.57,
+      "rotation": true,
+      "recent_share": 0.9,
+      "mpg": 37.0,
+      "gs36": 16.0
+     },
+     {
+      "athlete_id": 3934719,
+      "name": "OG Anunoby",
+      "pos": "F",
+      "status": "Out",
+      "short": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+      "long": "It's a new injury for Anunoby, who's sitting out for the first time since Dec. 10 in Charlotte. It could be a maintenance-related absence on the second night of a back-to-back set, so Jose Alvarado could be in line for an expanded role for the Knicks on Thursday.",
+      "date": "2026-12-31T20:04Z",
+      "return_date": "2027-01-02",
+      "prob_out": 1.0,
+      "value": 0.67,
+      "impact": 0.67,
+      "rotation": true,
+      "recent_share": 0.9,
+      "mpg": 33.5,
+      "gs36": 12.7
+     },
+     {
+      "athlete_id": 3914044,
+      "name": "Landry Shamet",
+      "pos": "G",
+      "status": "Out",
+      "short": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+      "long": "Shamet will miss the second leg of this back-to-back set, and his next opportunity to play will come Saturday at Denver. With OG Anunoby (toe), Miles McBride (groin), Mohamed Diawara (calf) and Shamet all sidelined, there will be more minutes available for guys like Pacome Dadiet, Jordan Clarkson and Tyler Kolek.",
+      "date": "2026-12-31T20:07Z",
+      "return_date": "2027-01-02",
+      "prob_out": 1.0,
+      "value": 0.19,
+      "impact": 0.19,
+      "rotation": true,
+      "recent_share": 0.6,
+      "mpg": 28.5,
+      "gs36": 10.9
+     },
+     {
       "athlete_id": 4431823,
       "name": "Miles McBride",
       "pos": "G",
@@ -3286,6 +1809,12 @@
    "news": {
     "home": [
      {
+      "headline": "Sixers' Tyrese Maxey defends response to Devin Booker foul",
+      "description": "Sixers guard Tyrese Maxey took to social media to defend himself after receiving criticism for a lack of response to Devin Booker's flagrant foul on VJ Edgecombe.",
+      "published": "2026-12-31T21:14:43Z",
+      "url": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul"
+     },
+     {
       "headline": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
       "description": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
       "published": "2026-12-31T08:16:43Z",
@@ -3314,12 +1843,6 @@
       "description": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
       "published": "2026-12-30T19:10:28Z",
       "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-     },
-     {
-      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "description": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "published": "2026-12-30T13:19:30Z",
-      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
      }
     ],
     "away": [
@@ -3374,8 +1897,8 @@
     "short": "Wizards",
     "color": "#e31837",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-    "off": -1.7,
-    "def": -3.5,
+    "off": -1.8,
+    "def": -3.4,
     "net": -5.2,
     "rest_days": 1,
     "b2b": false
@@ -3388,50 +1911,50 @@
     "color": "#000000",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
     "off": 1.7,
-    "def": 6.3,
-    "net": 8.0,
+    "def": 6.6,
+    "net": 8.3,
     "rest_days": 0,
     "b2b": true
    },
    "model": {
-    "home_pts": 105.3,
-    "away_pts": 115.7,
-    "margin": -10.4,
-    "total": 221.0,
-    "margin_raw": -10.4,
-    "total_raw": 220.9,
-    "home_win_prob": 0.236,
-    "home_line": 10.4,
-    "base_margin": -9.4,
+    "home_pts": 105.0,
+    "away_pts": 116.1,
+    "margin": -11.1,
+    "total": 221.2,
+    "margin_raw": -11.1,
+    "total_raw": 220.8,
+    "home_win_prob": 0.222,
+    "home_line": 11.1,
+    "base_margin": -9.9,
     "base_total": 221.1,
-    "injury_home": 0.96,
+    "injury_home": 1.23,
     "injury_away": 0.0,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": -13.26,
-     "home_court": 1.44,
-     "rest": 2.38,
-     "injuries": -0.96,
+     "strength": -13.59,
+     "home_court": 1.38,
+     "rest": 2.36,
+     "injuries": -1.23,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -0.04,
-     "defense": -2.81,
-     "home_court": 1.44,
-     "rest": 0.07,
-     "injuries": -0.19,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": -0.06,
+     "defense": -3.16,
+     "home_court": 1.38,
+     "rest": -0.07,
+     "injuries": -0.25,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Spurs rate +8.0 per game vs Wizards -5.2, so SA is 13.2 pts better on a neutral floor. Home court adds 1.4 for WSH. SA on a back-to-back: rest is worth 2.4 to WSH. Injuries: WSH without George (out), Riley (day-to-day) - net effect 1.0 pts to SA. Expected result: SA by 10.4, which makes a 76% win chance.",
-    "line": "Model line SA -10.4. The market has not posted a line yet.",
-    "total": "Model total 221.0. The market has not posted a total yet. League-average game 224.6, offenses 0.0 (WSH offense -1.7, SA offense +1.7), defenses -2.8 (WSH defense +3.5, SA defense -6.3; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.2 = 221.0."
+    "winner": "Spurs rate +8.3 per game vs Wizards -5.2, so SA is 13.5 pts better on a neutral floor. Home court adds 1.4 for WSH. SA on a back-to-back: rest is worth 2.4 to WSH. Injuries: WSH without George (out), Sarr (day-to-day), Riley (day-to-day) - net effect 1.2 pts to SA. Expected result: SA by 11.1, which makes a 78% win chance.",
+    "line": "Model line SA -11.1. The market has not posted a line yet.",
+    "total": "Model total 221.2. The market has not posted a total yet. League-average game 224.8, offenses -0.1 (WSH offense -1.8, SA offense +1.7), defenses -3.2 (WSH defense +3.4, SA defense -6.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.3 = 221.2."
    },
    "market": null,
    "edges": {},
@@ -3442,10 +1965,10 @@
       "name": "Kyshawn George",
       "pos": "F",
       "status": "Out",
-      "short": "George (groin) has been ruled out for Wednesday's game against Toronto.",
-      "long": "George's injury is now being classified as a right groin strain rather than soreness. With Will Riley (migraine) also sidelined, Bilal Coulibaly and Khris Middleton should see expanded roles. George's next opportunity to return comes Friday against Brooklyn.",
-      "date": "2026-12-30T17:50Z",
-      "return_date": "2027-01-01",
+      "short": "George (right groin strain) is out for Friday's game against the Spurs.",
+      "long": "Although George is in line for more involvement in the aftermath of Tuesday's Anthony Davis trade, he's facing a fourth consecutive absence Friday. The likes of Bilal Coulibaly, Tre Johnson and Bub Carrington should continue to see significant minutes for the Wizards.",
+      "date": "2026-12-31T21:49Z",
+      "return_date": "2027-01-03",
       "prob_out": 1.0,
       "value": 0.87,
       "impact": 0.87,
@@ -3455,13 +1978,30 @@
       "gs36": 13.5
      },
      {
+      "athlete_id": 5160992,
+      "name": "Alex Sarr",
+      "pos": "C",
+      "status": "Day-To-Day",
+      "short": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
+      "long": "Sarr is battling a sprained right thumb, leaving his status for Friday's home tilt versus San Antonio in jeopardy. He's only missed one game in 2026-27, and if he's unable to play, Sarr's next chance to suit up will come Sunday against the Clippers.",
+      "date": "2026-12-31T21:52Z",
+      "return_date": "2027-01-01",
+      "prob_out": 0.35,
+      "value": 0.79,
+      "impact": 0.27,
+      "rotation": true,
+      "recent_share": 1.0,
+      "mpg": 28.4,
+      "gs36": 13.8
+     },
+     {
       "athlete_id": 5144126,
       "name": "Will Riley",
       "pos": "G",
       "status": "Day-To-Day",
-      "short": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
-      "long": "Riley exited Sunday's loss to Cleveland with a migraine and will now miss Wednesday's contest. The Wizards will be shorthanded after trading away Anthony Davis, potentially opening up additional opportunities for guys like Bilal Coulibaly, Bub Carrington and Khris Middleton. Riley's next chance to play will come Friday against the Spurs.",
-      "date": "2026-12-31T04:01Z",
+      "short": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
+      "long": "Riley missed Wednesday's loss to the Raptors due to a migraine, an issue that's still lingering for the 2025 first-round pick. He's now in danger of missing consecutive games, and if he's ultimately ruled out, Riley's next chance to play will come against the Clippers on Sunday.",
+      "date": "2026-12-31T21:55Z",
       "return_date": "2027-01-01",
       "prob_out": 0.35,
       "value": 0.25,
@@ -3686,6 +2226,18 @@
     ],
     "away": [
      {
+      "headline": "Victor Wembanyama scores 31 as Spurs beat Hornets 115-93 for 7th straight win",
+      "description": "\u2014 Victor Wembanyama had 31 points, 13 rebounds and four blocks, Stephon Castle added 28 points and tied a career high with 14 assists, and the San Antonio Spurs beat the Charlotte Hornets 115-93 on Thursday for their seventh straight win.",
+      "published": "2026-12-31T21:06:32Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401910226"
+     },
+     {
+      "headline": "Spurs defeat the Hornets on the road",
+      "description": "Spurs defeat the Hornets on the road",
+      "published": "2026-12-31T20:53:06Z",
+      "url": "https://www.espn.com/video/clip/_/id/50931864/spurs-defeat-hornets-road"
+     },
+     {
       "headline": "Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
       "description": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
       "published": "2026-12-30T21:42:35Z",
@@ -3708,18 +2260,6 @@
       "description": "San Antonio Spurs (29-6, first in the Western Conference) vs. Charlotte Hornets (14-18, 10th in the Eastern Conference)",
       "published": "2026-12-30T07:04:37Z",
       "url": "http://www.espn.com/nba/preview?gameId=401910226"
-     },
-     {
-      "headline": "Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104",
-      "description": "\u2014 Victor Wembanyama had 25 points, nine rebounds and seven blocks on Tuesday night as the San Antonio Spurs built a big first-half lead and coasted to their sixth straight victory with a 123-104 win over the Memphis Grizzlies.",
-      "published": "2026-12-30T03:42:41Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910215"
-     },
-     {
-      "headline": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-      "description": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-      "published": "2026-12-30T04:10:18Z",
-      "url": "https://www.espn.com/video/clip/_/id/50916417/game-highlights"
      }
     ]
    }
@@ -3749,51 +2289,51 @@
     "short": "Magic",
     "color": "#0150b5",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-    "off": -3.4,
+    "off": -2.7,
     "def": 3.6,
-    "net": 0.2,
+    "net": 0.9,
     "rest_days": 0,
     "b2b": true
    },
    "model": {
-    "home_pts": 109.6,
-    "away_pts": 102.5,
-    "margin": 7.2,
-    "total": 212.1,
-    "margin_raw": 7.2,
-    "total_raw": 212.0,
-    "home_win_prob": 0.689,
-    "home_line": -7.2,
-    "base_margin": 7.4,
-    "base_total": 212.2,
+    "home_pts": 109.8,
+    "away_pts": 103.4,
+    "margin": 6.4,
+    "total": 213.2,
+    "margin_raw": 6.4,
+    "total_raw": 212.9,
+    "home_win_prob": 0.67,
+    "home_line": -6.4,
+    "base_margin": 6.6,
+    "base_total": 213.0,
     "injury_home": 0.56,
     "injury_away": 0.3,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": 3.59,
-     "home_court": 1.44,
-     "rest": 2.38,
+     "strength": 2.88,
+     "home_court": 1.38,
+     "rest": 2.36,
      "injuries": -0.26,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -3.91,
-     "defense": -7.84,
-     "home_court": 1.44,
-     "rest": 0.07,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": -3.27,
+     "defense": -7.98,
+     "home_court": 1.38,
+     "rest": -0.07,
      "injuries": -0.17,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Pistons rate +3.8 per game vs Magic +0.2, so DET is 3.6 pts better on a neutral floor. Home court adds 1.4 for DET. ORL on a back-to-back: rest is worth 2.4 to DET. Injuries: DET without Collins (out); ORL without Bitadze (out) - they roughly cancel out. Expected result: DET by 7.2, which makes a 69% win chance.",
-    "line": "Model line DET -7.2. The market has not posted a line yet.",
-    "total": "Model total 212.1. The market has not posted a total yet. League-average game 224.6, offenses -3.9 (DET offense -0.5, ORL offense -3.4), defenses -7.8 (DET defense -4.3, ORL defense -3.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.2 = 212.1."
+    "winner": "Pistons rate +3.8 per game vs Magic +0.9, so DET is 2.9 pts better on a neutral floor. Home court adds 1.4 for DET. ORL on a back-to-back: rest is worth 2.4 to DET. Injuries: DET without Collins (out); ORL without Bitadze (out) - they roughly cancel out. Expected result: DET by 6.4, which makes a 67% win chance.",
+    "line": "Model line DET -6.4. The market has not posted a line yet.",
+    "total": "Model total 213.2. The market has not posted a total yet. League-average game 224.8, offenses -3.3 (DET offense -0.5, ORL offense -2.7), defenses -8.0 (DET defense -4.3, ORL defense -3.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.2, self-correction +0.3 = 213.2."
    },
    "market": null,
    "edges": {},
@@ -3882,7 +2422,7 @@
       "value": 0.3,
       "impact": 0.3,
       "rotation": true,
-      "recent_share": 0.5,
+      "recent_share": 0.4,
       "mpg": 24.1,
       "gs36": 11.7
      },
@@ -4077,51 +2617,51 @@
     "short": "Clippers",
     "color": "#12173f",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-    "off": -3.1,
-    "def": -2.5,
-    "net": -5.6,
+    "off": -2.8,
+    "def": -3.0,
+    "net": -5.8,
     "rest_days": 0,
     "b2b": true
    },
    "model": {
-    "home_pts": 113.9,
-    "away_pts": 105.9,
-    "margin": 7.9,
-    "total": 219.8,
-    "margin_raw": 7.9,
-    "total_raw": 219.7,
-    "home_win_prob": 0.708,
-    "home_line": -7.9,
-    "base_margin": 10.2,
-    "base_total": 220.8,
-    "injury_home": 4.01,
-    "injury_away": 1.74,
+    "home_pts": 113.8,
+    "away_pts": 107.3,
+    "margin": 6.5,
+    "total": 221.1,
+    "margin_raw": 6.5,
+    "total_raw": 220.8,
+    "home_win_prob": 0.674,
+    "home_line": -6.5,
+    "base_margin": 10.4,
+    "base_total": 221.8,
+    "injury_home": 4.43,
+    "injury_away": 0.59,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": 6.39,
-     "home_court": 1.44,
-     "rest": 2.38,
-     "injuries": -2.27,
+     "strength": 6.62,
+     "home_court": 1.38,
+     "rest": 2.36,
+     "injuries": -3.83,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -3.95,
-     "defense": 0.87,
-     "home_court": 1.44,
-     "rest": 0.07,
-     "injuries": -1.15,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": -3.72,
+     "defense": 1.25,
+     "home_court": 1.38,
+     "rest": -0.07,
+     "injuries": -1.0,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Raptors rate +0.8 per game vs Clippers -5.6, so TOR is 6.4 pts better on a neutral floor. Home court adds 1.4 for TOR. LAC on a back-to-back: rest is worth 2.4 to TOR. Injuries: TOR without Barnes (out), Quickley (day-to-day); LAC without Garland (out), Miller (out) - net effect 2.3 pts to LAC. Expected result: TOR by 7.9, which makes a 71% win chance.",
-    "line": "Model line TOR -7.9. The market has not posted a line yet.",
-    "total": "Model total 219.8. The market has not posted a total yet. League-average game 224.6, offenses -4.0 (TOR offense -0.9, LAC offense -3.1), defenses +0.9 (TOR defense -1.7, LAC defense +2.5; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -1.1 = 219.8."
+    "winner": "Raptors rate +0.8 per game vs Clippers -5.8, so TOR is 6.6 pts better on a neutral floor. Home court adds 1.4 for TOR. LAC on a back-to-back: rest is worth 2.4 to TOR. Injuries: TOR without Barnes (out), Quickley (day-to-day), Poeltl (day-to-day); LAC without Miller (out) - net effect 3.8 pts to LAC. Expected result: TOR by 6.5, which makes a 67% win chance.",
+    "line": "Model line TOR -6.5. The market has not posted a line yet.",
+    "total": "Model total 221.1. The market has not posted a total yet. League-average game 224.8, offenses -3.7 (TOR offense -0.9, LAC offense -2.8), defenses +1.2 (TOR defense -1.7, LAC defense +3.0; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -1.0, self-correction +0.3 = 221.1."
    },
    "market": null,
    "edges": {},
@@ -4162,6 +2702,23 @@
       "gs36": 17.5
      },
      {
+      "athlete_id": 3134908,
+      "name": "Jakob Poeltl",
+      "pos": "C",
+      "status": "Day-To-Day",
+      "short": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
+      "long": "Poeltl is dealing with a right rib contusion and could miss his fourth game dating back to Dec. 20. If the big man is unable to suit up Friday, Collin Murray-Boyles, Jamison Battle and Nate Bittle would be candidates for increased playing time.",
+      "date": "2026-12-31T21:19Z",
+      "return_date": "2027-01-01",
+      "prob_out": 0.35,
+      "value": 1.18,
+      "impact": 0.41,
+      "rotation": true,
+      "recent_share": 0.7,
+      "mpg": 27.1,
+      "gs36": 16.0
+     },
+     {
       "athlete_id": 4431684,
       "name": "Trayce Jackson-Davis",
       "pos": "F",
@@ -4198,23 +2755,6 @@
     ],
     "away": [
      {
-      "athlete_id": 4396907,
-      "name": "Darius Garland",
-      "pos": "G",
-      "status": "Out",
-      "short": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
-      "long": "Garland is in danger of missing his fourth consecutive game Thursday. Keaton Wagler, who has been starting in Garland's place, is also questionable with left shoulder soreness, so if both of these guys are out, Jalen Pickett could move into the first unit.",
-      "date": "2026-12-30T22:07Z",
-      "return_date": "2026-12-31",
-      "prob_out": 1.0,
-      "value": 1.15,
-      "impact": 1.15,
-      "rotation": true,
-      "recent_share": 0.6,
-      "mpg": 28.6,
-      "gs36": 15.5
-     },
-     {
       "athlete_id": 5075626,
       "name": "Baba Miller",
       "pos": "F",
@@ -4227,7 +2767,7 @@
       "value": 0.59,
       "impact": 0.59,
       "rotation": true,
-      "recent_share": 0.8,
+      "recent_share": 0.7,
       "mpg": 18.3,
       "gs36": 14.4
      },
@@ -4359,8 +2899,8 @@
     "color": "#00471b",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
     "off": -2.7,
-    "def": -5.5,
-    "net": -8.1,
+    "def": -5.6,
+    "net": -8.3,
     "rest_days": 0,
     "b2b": true
    },
@@ -4371,51 +2911,51 @@
     "short": "76ers",
     "color": "#1d428a",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-    "off": 0.2,
+    "off": 0.1,
     "def": 0.2,
     "net": 0.4,
     "rest_days": 1,
     "b2b": false
    },
    "model": {
-    "home_pts": 108.6,
-    "away_pts": 117.6,
-    "margin": -9.0,
-    "total": 226.2,
-    "margin_raw": -9.0,
-    "total_raw": 226.1,
-    "home_win_prob": 0.268,
-    "home_line": 9.0,
-    "base_margin": -9.5,
-    "base_total": 226.7,
+    "home_pts": 108.8,
+    "away_pts": 118.0,
+    "margin": -9.1,
+    "total": 226.8,
+    "margin_raw": -9.1,
+    "total_raw": 226.5,
+    "home_win_prob": 0.264,
+    "home_line": 9.1,
+    "base_margin": -9.6,
+    "base_total": 227.1,
     "injury_home": 1.31,
     "injury_away": 1.8,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": -8.51,
-     "home_court": 1.44,
-     "rest": -2.38,
+     "strength": -8.62,
+     "home_court": 1.38,
+     "rest": -2.36,
      "injuries": 0.48,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": -2.49,
-     "defense": 5.3,
-     "home_court": 1.44,
-     "rest": 0.07,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": -2.55,
+     "defense": 5.36,
+     "home_court": 1.38,
+     "rest": -0.07,
      "injuries": -0.62,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "76ers rate +0.4 per game vs Bucks -8.1, so PHI is 8.5 pts better on a neutral floor. Home court adds 1.4 for MIL. MIL on a back-to-back: rest is worth 2.4 to PHI. Injuries: MIL without Rollins (out), Kuzma (out); PHI without James (day-to-day), Embiid (day-to-day), Edgecombe (day-to-day) - they roughly cancel out. Expected result: PHI by 9.0, which makes a 73% win chance.",
-    "line": "Model line PHI -9.0. The market has not posted a line yet.",
-    "total": "Model total 226.2. The market has not posted a total yet. League-average game 224.6, offenses -2.5 (MIL offense -2.7, PHI offense +0.2), defenses +5.3 (MIL defense +5.5, PHI defense -0.2; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.5, injuries -0.6 = 226.2."
+    "winner": "76ers rate +0.4 per game vs Bucks -8.3, so PHI is 8.7 pts better on a neutral floor. Home court adds 1.4 for MIL. MIL on a back-to-back: rest is worth 2.4 to PHI. Injuries: MIL without Rollins (out), Kuzma (out); PHI without James (day-to-day), Embiid (day-to-day), Edgecombe (day-to-day) - they roughly cancel out. Expected result: PHI by 9.1, which makes a 74% win chance.",
+    "line": "Model line PHI -9.1. The market has not posted a line yet.",
+    "total": "Model total 226.8. The market has not posted a total yet. League-average game 224.8, offenses -2.5 (MIL offense -2.7, PHI offense +0.1), defenses +5.4 (MIL defense +5.6, PHI defense -0.2; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.3, injuries -0.6, self-correction +0.3 = 226.8."
    },
    "market": null,
    "edges": {},
@@ -4434,7 +2974,7 @@
       "value": 0.79,
       "impact": 0.79,
       "rotation": true,
-      "recent_share": 0.9,
+      "recent_share": 0.8,
       "mpg": 28.5,
       "gs36": 13.8
      },
@@ -4451,7 +2991,7 @@
       "value": 0.52,
       "impact": 0.52,
       "rotation": true,
-      "recent_share": 0.4,
+      "recent_share": 0.3,
       "mpg": 27.9,
       "gs36": 12.6
      },
@@ -4602,6 +3142,12 @@
     ],
     "away": [
      {
+      "headline": "Sixers' Tyrese Maxey defends response to Devin Booker foul",
+      "description": "Sixers guard Tyrese Maxey took to social media to defend himself after receiving criticism for a lack of response to Devin Booker's flagrant foul on VJ Edgecombe.",
+      "published": "2026-12-31T21:14:43Z",
+      "url": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul"
+     },
+     {
       "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
       "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
       "published": "2026-12-31T14:14:25Z",
@@ -4630,12 +3176,6 @@
       "description": "Philadelphia 76ers vs. Phoenix Suns: Game Highlights",
       "published": "2026-12-31T04:57:36Z",
       "url": "https://www.espn.com/video/clip/_/id/50927055/game-highlights"
-     },
-     {
-      "headline": "Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
-      "description": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
-      "published": "2026-12-30T21:42:35Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
      }
     ]
    }
@@ -4652,8 +3192,8 @@
     "short": "Rockets",
     "color": "#ce0e2d",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-    "off": 2.6,
-    "def": 2.4,
+    "off": 2.5,
+    "def": 2.5,
     "net": 5.0,
     "rest_days": 1,
     "b2b": false
@@ -4666,50 +3206,50 @@
     "color": "#0064b1",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
     "off": 1.6,
-    "def": 0.3,
+    "def": 0.4,
     "net": 1.9,
     "rest_days": 2,
     "b2b": false
    },
    "model": {
-    "home_pts": 115.9,
-    "away_pts": 108.7,
-    "margin": 7.2,
-    "total": 224.5,
-    "margin_raw": 7.2,
-    "total_raw": 224.4,
-    "home_win_prob": 0.69,
-    "home_line": -7.2,
-    "base_margin": 4.6,
-    "base_total": 225.4,
+    "home_pts": 116.1,
+    "away_pts": 109.0,
+    "margin": 7.1,
+    "total": 225.1,
+    "margin_raw": 7.1,
+    "total_raw": 224.7,
+    "home_win_prob": 0.687,
+    "home_line": -7.1,
+    "base_margin": 4.4,
+    "base_total": 225.7,
     "injury_home": 1.06,
     "injury_away": 3.7,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": 3.11,
-     "home_court": 1.44,
-     "rest": 0.01,
+     "strength": 3.07,
+     "home_court": 1.38,
+     "rest": -0.02,
      "injuries": 2.63,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": 4.24,
-     "defense": -2.72,
-     "home_court": 1.44,
-     "rest": 0.0,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": 4.13,
+     "defense": -2.81,
+     "home_court": 1.38,
+     "rest": -0.0,
      "injuries": -0.95,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Rockets rate +5.0 per game vs Mavericks +1.9, so HOU is 3.1 pts better on a neutral floor. Home court adds 1.4 for HOU. Injuries: HOU without Durant (day-to-day), Eason (day-to-day), VanVleet (day-to-day); DAL without Flagg (day-to-day), Irving (out), Washington (out) - net effect 2.6 pts to HOU. Expected result: HOU by 7.2, which makes a 69% win chance.",
-    "line": "Model line HOU -7.2. The market has not posted a line yet.",
-    "total": "Model total 224.5. The market has not posted a total yet. League-average game 224.6, offenses +4.2 (HOU offense +2.6, DAL offense +1.6), defenses -2.7 (HOU defense -2.4, DAL defense -0.3; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.9 = 224.5."
+    "winner": "Rockets rate +5.0 per game vs Mavericks +1.9, so HOU is 3.1 pts better on a neutral floor. Home court adds 1.4 for HOU. Injuries: HOU without Durant (day-to-day), Eason (day-to-day), VanVleet (day-to-day); DAL without Flagg (day-to-day), Irving (out), Washington (out) - net effect 2.6 pts to HOU. Expected result: HOU by 7.1, which makes a 69% win chance.",
+    "line": "Model line HOU -7.1. The market has not posted a line yet.",
+    "total": "Model total 225.1. The market has not posted a total yet. League-average game 224.8, offenses +4.1 (HOU offense +2.5, DAL offense +1.6), defenses -2.8 (HOU defense -2.5, DAL defense -0.4; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.9, self-correction +0.3 = 225.1."
    },
    "market": null,
    "edges": {},
@@ -4844,7 +3384,7 @@
       "short": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
       "long": "Lively was inactive for all of 2026 following surgery on his right foot in December of 2025, and he could finally bounce back after progressing in the final stages of his recovery. His participation in the G League squad's practice is a positive sign as he builds competitive shape. Even so, Lively's return to action might be gradual following such a long absence, so he'll try to make an all-around impact off the bench if he plays in upcoming games.",
       "date": "2026-12-31T15:43Z",
-      "return_date": "2027-01-01",
+      "return_date": "2027-01-02",
       "prob_out": 1.0,
       "value": 0.0,
       "impact": 0.0,
@@ -4980,8 +3520,8 @@
     "short": "Jazz",
     "color": "#4e008e",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-    "off": 1.3,
-    "def": -4.4,
+    "off": 1.2,
+    "def": -4.3,
     "net": -3.1,
     "rest_days": 1,
     "b2b": false
@@ -4993,51 +3533,51 @@
     "short": "Celtics",
     "color": "#008348",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-    "off": 1.4,
+    "off": 1.3,
     "def": 7.6,
-    "net": 8.9,
+    "net": 9.0,
     "rest_days": 1,
     "b2b": false
    },
    "model": {
-    "home_pts": 105.4,
-    "away_pts": 117.7,
-    "margin": -12.3,
-    "total": 223.1,
-    "margin_raw": -12.3,
-    "total_raw": 222.9,
-    "home_win_prob": 0.198,
-    "home_line": 12.3,
-    "base_margin": -10.6,
-    "base_total": 223.3,
+    "home_pts": 105.6,
+    "away_pts": 118.0,
+    "margin": -12.4,
+    "total": 223.6,
+    "margin_raw": -12.4,
+    "total_raw": 223.3,
+    "home_win_prob": 0.196,
+    "home_line": 12.4,
+    "base_margin": -10.7,
+    "base_total": 223.6,
     "injury_home": 1.71,
     "injury_away": 0.0,
     "hca": 1.4
    },
    "comps": {
     "margin": {
-     "strength": -12.04,
-     "home_court": 1.44,
-     "rest": -0.0,
+     "strength": -12.07,
+     "home_court": 1.38,
+     "rest": 0.0,
      "injuries": -1.71,
      "self_correction": 0.0
     },
     "total": {
-     "league": 224.59,
-     "trend": -2.17,
-     "offense": 2.62,
-     "defense": -3.18,
-     "home_court": 1.44,
-     "rest": 0.0,
+     "league": 224.81,
+     "trend": -1.82,
+     "offense": 2.55,
+     "defense": -3.29,
+     "home_court": 1.38,
+     "rest": -0.0,
      "injuries": -0.34,
      "playoff": 0.0,
-     "self_correction": 0.11
+     "self_correction": 0.33
     }
    },
    "why": {
-    "winner": "Celtics rate +8.9 per game vs Jazz -3.1, so BOS is 12.0 pts better on a neutral floor. Home court adds 1.4 for UTAH. Injuries: UTAH without Nurkic (out), Peterson (out), Hayes (day-to-day) - net effect 1.7 pts to BOS. Expected result: BOS by 12.3, which makes a 80% win chance.",
-    "line": "Model line BOS -12.3. The market has not posted a line yet.",
-    "total": "Model total 223.1. The market has not posted a total yet. League-average game 224.6, offenses +2.6 (UTAH offense +1.3, BOS offense +1.4), defenses -3.2 (UTAH defense +4.4, BOS defense -7.6; a good defense lowers the total), recent league scoring trend -2.2, home/rest +1.4, injuries -0.3 = 223.1."
+    "winner": "Celtics rate +9.0 per game vs Jazz -3.1, so BOS is 12.1 pts better on a neutral floor. Home court adds 1.4 for UTAH. Injuries: UTAH without Nurkic (out), Peterson (out), Hayes (day-to-day) - net effect 1.7 pts to BOS. Expected result: BOS by 12.4, which makes a 80% win chance.",
+    "line": "Model line BOS -12.4. The market has not posted a line yet.",
+    "total": "Model total 223.6. The market has not posted a total yet. League-average game 224.8, offenses +2.5 (UTAH offense +1.2, BOS offense +1.3), defenses -3.3 (UTAH defense +4.3, BOS defense -7.6; a good defense lowers the total), recent league scoring trend -1.8, home/rest +1.4, injuries -0.3, self-correction +0.3 = 223.6."
    },
    "market": null,
    "edges": {},
