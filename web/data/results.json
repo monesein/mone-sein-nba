@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T23:58:40.567235+00:00",
+  "generated_at": "2027-01-01T13:46:41.191217+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "128",
-   "used": "372",
-   "fetched_at": "2026-12-31T23:58:40.929737+00:00"
+   "remaining": "497",
+   "used": "3",
+   "fetched_at": "2027-01-01T13:46:41.411424+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -33,7 +33,7 @@
    "ml": 0.08000000000000002
   },
   "fixed_effects": {
-   "mu": 111.5,
+   "mu": 111.6,
    "hca": 1.4,
    "b2b_off": -1.2,
    "b2b_def": 1.1,
@@ -43,45 +43,45 @@
   }
  },
  "live": {
-  "games": 191,
+  "games": 195,
   "winner": {
-   "correct": 124,
-   "games": 191
+   "correct": 127,
+   "games": 195
   },
   "margin_mae": 11.25,
-  "market_margin_mae": 11.07,
-  "total_mae": 14.0,
-  "market_total_mae": 13.54,
+  "market_margin_mae": 11.08,
+  "total_mae": 13.85,
+  "market_total_mae": 13.38,
   "sections": {
    "all": {
     "spread": {
-     "bets": 191,
-     "wins": 94,
-     "losses": 97,
+     "bets": 195,
+     "wins": 96,
+     "losses": 99,
      "pushes": 0,
-     "profit": -13.09,
-     "win_pct": 0.4921,
-     "roi": -0.0685
+     "profit": -13.24,
+     "win_pct": 0.4923,
+     "roi": -0.0679
     },
     "total": {
-     "bets": 191,
-     "wins": 96,
-     "losses": 95,
+     "bets": 195,
+     "wins": 98,
+     "losses": 97,
      "pushes": 0,
-     "profit": -8.02,
+     "profit": -8.26,
      "win_pct": 0.5026,
-     "roi": -0.042
+     "roi": -0.0424
     }
    },
    "check": {
     "ml": {
-     "bets": 45,
+     "bets": 46,
      "wins": 18,
-     "losses": 27,
+     "losses": 28,
      "pushes": 0,
-     "profit": -10.16,
-     "win_pct": 0.4,
-     "roi": -0.2258
+     "profit": -11.16,
+     "win_pct": 0.3913,
+     "roi": -0.2426
     },
     "spread": {
      "bets": 44,
@@ -93,24 +93,24 @@
      "roi": -0.0541
     },
     "total": {
-     "bets": 37,
+     "bets": 38,
      "wins": 17,
-     "losses": 20,
+     "losses": 21,
      "pushes": 0,
-     "profit": -4.46,
-     "win_pct": 0.4595,
-     "roi": -0.1205
+     "profit": -5.46,
+     "win_pct": 0.4474,
+     "roi": -0.1437
     }
    },
    "star": {
     "ml": {
-     "bets": 53,
-     "wins": 20,
+     "bets": 54,
+     "wins": 21,
      "losses": 33,
      "pushes": 0,
-     "profit": 4.4,
-     "win_pct": 0.3774,
-     "roi": 0.083
+     "profit": 5.15,
+     "win_pct": 0.3889,
+     "roi": 0.0954
     },
     "spread": {
      "bets": 15,
@@ -134,17 +134,157 @@
   }
  },
  "self_check": {
-  "n": 191,
-  "margin_bias": -0.4,
-  "total_bias": 0.55,
-  "margin_corr": -0.26,
-  "total_corr": 0.36,
+  "n": 195,
+  "margin_bias": -0.35,
+  "total_bias": 0.58,
+  "margin_corr": -0.23,
+  "total_corr": 0.39,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.36
+  "total_applied": 0.39
  },
  "games": [
+  {
+   "id": 401910234,
+   "date_utc": "2027-01-01T02:00Z",
+   "home": "PHX",
+   "away": "NY",
+   "home_score": 121.0,
+   "away_score": 102.0,
+   "pred_home": 106.2,
+   "pred_away": 109.0,
+   "winner": {
+    "pick": "NY",
+    "prob": 0.577,
+    "correct": false,
+    "text": "Picked NY (58%). PHX won by 19. Value side NY @ 1.85 (\u2713): lost.",
+    "value_bet": {
+     "side": "NY",
+     "price": 1.85,
+     "mark": "\u2713",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "NY",
+    "line": -1.5,
+    "mark": "",
+    "result": "loss",
+    "by": 20.5,
+    "text": "Side NY -1.5. PHX won by 19, so it missed by 20.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 213.5,
+    "mark": "",
+    "result": "win",
+    "by": 9.5,
+    "text": "Side Over 213.5. Final total 223, so it won by 9.5."
+   }
+  },
+  {
+   "id": 401910232,
+   "date_utc": "2027-01-01T01:00Z",
+   "home": "NO",
+   "away": "LAL",
+   "home_score": 111.0,
+   "away_score": 116.0,
+   "pred_home": 109.3,
+   "pred_away": 120.1,
+   "winner": {
+    "pick": "LAL",
+    "prob": 0.772,
+    "correct": true,
+    "text": "Picked LAL (77%). LAL won by 5."
+   },
+   "line": {
+    "side": "LAL",
+    "line": -9.5,
+    "mark": "",
+    "result": "loss",
+    "by": 4.5,
+    "text": "Side LAL -9.5. LAL won by 5, so it missed by 4.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 226.5,
+    "mark": "",
+    "result": "win",
+    "by": 0.5,
+    "text": "Side Over 226.5. Final total 227, so it won by 0.5."
+   }
+  },
+  {
+   "id": 401910233,
+   "date_utc": "2027-01-01T01:00Z",
+   "home": "OKC",
+   "away": "MIA",
+   "home_score": 114.0,
+   "away_score": 109.0,
+   "pred_home": 118.4,
+   "pred_away": 113.0,
+   "winner": {
+    "pick": "OKC",
+    "prob": 0.647,
+    "correct": true,
+    "text": "Picked OKC (65%). OKC won by 5. Value side OKC @ 1.75 (\u2605): won.",
+    "value_bet": {
+     "side": "OKC",
+     "price": 1.75,
+     "mark": "\u2605",
+     "result": "win"
+    }
+   },
+   "line": {
+    "side": "OKC",
+    "line": -2.5,
+    "mark": "",
+    "result": "win",
+    "by": 2.5,
+    "text": "Side OKC -2.5. OKC won by 5, so it covered by 2.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 226.5,
+    "mark": "\u2713",
+    "result": "loss",
+    "by": 3.5,
+    "text": "Side Over 226.5 (\u2713). Final total 223, so it lost by 3.5."
+   }
+  },
+  {
+   "id": 401910231,
+   "date_utc": "2026-12-31T23:00Z",
+   "home": "SAC",
+   "away": "BKN",
+   "home_score": 105.0,
+   "away_score": 129.0,
+   "pred_home": 109.4,
+   "pred_away": 115.0,
+   "winner": {
+    "pick": "BKN",
+    "prob": 0.65,
+    "correct": true,
+    "text": "Picked BKN (65%). BKN won by 24."
+   },
+   "line": {
+    "side": "BKN",
+    "line": -5.5,
+    "mark": "",
+    "result": "win",
+    "by": 18.5,
+    "text": "Side BKN -5.5. BKN won by 24, so it covered by 18.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 224.5,
+    "mark": "",
+    "result": "loss",
+    "by": 9.5,
+    "text": "Side Under 224.5. Final total 234, so it lost by 9.5."
+   }
+  },
   {
    "id": 401910230,
    "date_utc": "2026-12-31T21:00Z",
