@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T23:58:55.189438+00:00",
+  "generated_at": "2027-01-02T18:48:08.729891+00:00",
   "season": "2026-27",
   "odds_source": "au",
   "odds_book": "Sportsbet",
   "odds_meta": {
    "status": "ok",
-   "remaining": "488",
-   "used": "12",
-   "fetched_at": "2027-01-01T23:58:55.480693+00:00"
+   "remaining": "485",
+   "used": "15",
+   "fetched_at": "2027-01-02T18:48:08.902068+00:00"
   },
   "params": {
    "half_life_days": 90,
@@ -35,53 +35,53 @@
   "fixed_effects": {
    "mu": 111.6,
    "hca": 1.4,
-   "b2b_off": -1.2,
-   "b2b_def": 1.1,
-   "rest_adv": 0.0,
+   "b2b_off": -1.3,
+   "b2b_def": 1.2,
+   "rest_adv": 0.1,
    "playoff": -3.1,
-   "drift": -0.9
+   "drift": -0.8
   }
  },
  "live": {
-  "games": 195,
+  "games": 201,
   "winner": {
-   "correct": 127,
-   "games": 195
+   "correct": 132,
+   "games": 201
   },
-  "margin_mae": 11.25,
-  "market_margin_mae": 11.08,
-  "total_mae": 13.85,
-  "market_total_mae": 13.38,
+  "margin_mae": 11.26,
+  "market_margin_mae": 11.1,
+  "total_mae": 13.64,
+  "market_total_mae": 13.19,
   "sections": {
    "all": {
     "spread": {
-     "bets": 195,
-     "wins": 96,
-     "losses": 99,
+     "bets": 201,
+     "wins": 98,
+     "losses": 103,
      "pushes": 0,
-     "profit": -13.24,
-     "win_pct": 0.4923,
-     "roi": -0.0679
+     "profit": -15.41,
+     "win_pct": 0.4876,
+     "roi": -0.0767
     },
     "total": {
-     "bets": 195,
-     "wins": 98,
-     "losses": 97,
+     "bets": 201,
+     "wins": 101,
+     "losses": 100,
      "pushes": 0,
-     "profit": -8.26,
-     "win_pct": 0.5026,
-     "roi": -0.0424
+     "profit": -8.51,
+     "win_pct": 0.5025,
+     "roi": -0.0423
     }
    },
    "check": {
     "ml": {
-     "bets": 46,
+     "bets": 48,
      "wins": 18,
-     "losses": 28,
+     "losses": 30,
      "pushes": 0,
-     "profit": -11.16,
-     "win_pct": 0.3913,
-     "roi": -0.2426
+     "profit": -13.16,
+     "win_pct": 0.375,
+     "roi": -0.2742
     },
     "spread": {
      "bets": 44,
@@ -93,33 +93,33 @@
      "roi": -0.0541
     },
     "total": {
-     "bets": 38,
+     "bets": 39,
      "wins": 17,
-     "losses": 21,
+     "losses": 22,
      "pushes": 0,
-     "profit": -5.46,
-     "win_pct": 0.4474,
-     "roi": -0.1437
+     "profit": -6.46,
+     "win_pct": 0.4359,
+     "roi": -0.1656
     }
    },
    "star": {
     "ml": {
-     "bets": 54,
-     "wins": 21,
-     "losses": 33,
+     "bets": 56,
+     "wins": 22,
+     "losses": 34,
      "pushes": 0,
-     "profit": 5.15,
-     "win_pct": 0.3889,
-     "roi": 0.0954
+     "profit": 9.3,
+     "win_pct": 0.3929,
+     "roi": 0.1661
     },
     "spread": {
-     "bets": 15,
-     "wins": 5,
+     "bets": 16,
+     "wins": 6,
      "losses": 10,
      "pushes": 0,
-     "profit": -5.52,
-     "win_pct": 0.3333,
-     "roi": -0.368
+     "profit": -4.64,
+     "win_pct": 0.375,
+     "roi": -0.29
     },
     "total": {
      "bets": 20,
@@ -134,17 +134,233 @@
   }
  },
  "self_check": {
-  "n": 195,
+  "n": 200,
   "margin_bias": -0.35,
-  "total_bias": 0.58,
+  "total_bias": 0.74,
   "margin_corr": -0.23,
-  "total_corr": 0.39,
+  "total_corr": 0.49,
   "margin_on": false,
   "total_on": true,
   "margin_applied": 0.0,
-  "total_applied": 0.39
+  "total_applied": 0.49
  },
  "games": [
+  {
+   "id": 401910240,
+   "date_utc": "2027-01-02T02:30Z",
+   "home": "UTAH",
+   "away": "BOS",
+   "home_score": 107.0,
+   "away_score": 121.0,
+   "pred_home": 105.9,
+   "pred_away": 116.8,
+   "winner": {
+    "pick": "BOS",
+    "prob": 0.773,
+    "correct": true,
+    "text": "Picked BOS (77%). BOS won by 14."
+   },
+   "line": {
+    "side": "BOS",
+    "line": -8.5,
+    "mark": "",
+    "result": "win",
+    "by": 5.5,
+    "text": "Side BOS -8.5. BOS won by 14, so it covered by 5.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 223.5,
+    "mark": "",
+    "result": "loss",
+    "by": 4.5,
+    "text": "Side Under 223.5. Final total 228, so it lost by 4.5."
+   }
+  },
+  {
+   "id": 401910239,
+   "date_utc": "2027-01-02T01:30Z",
+   "home": "HOU",
+   "away": "DAL",
+   "home_score": 104.0,
+   "away_score": 114.0,
+   "pred_home": 116.7,
+   "pred_away": 108.6,
+   "winner": {
+    "pick": "HOU",
+    "prob": 0.712,
+    "correct": false,
+    "text": "Picked HOU (71%). DAL won by 10. Value side DAL @ 6.15 (\u2605): won.",
+    "value_bet": {
+     "side": "DAL",
+     "price": 6.15,
+     "mark": "\u2605",
+     "result": "win"
+    }
+   },
+   "line": {
+    "side": "DAL",
+    "line": 13.5,
+    "mark": "\u2605",
+    "result": "win",
+    "by": 23.5,
+    "text": "Side DAL +13.5 (\u2605). DAL won by 10, so it covered by 23.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 219.5,
+    "mark": "\u2713",
+    "result": "loss",
+    "by": 1.5,
+    "text": "Side Over 219.5 (\u2713). Final total 218, so it lost by 1.5."
+   }
+  },
+  {
+   "id": 401910238,
+   "date_utc": "2027-01-02T01:00Z",
+   "home": "MIL",
+   "away": "PHI",
+   "home_score": 101.0,
+   "away_score": 113.0,
+   "pred_home": 108.5,
+   "pred_away": 118.7,
+   "winner": {
+    "pick": "PHI",
+    "prob": 0.76,
+    "correct": true,
+    "text": "Picked PHI (76%). PHI won by 12. Value side MIL @ 5.25 (\u2713): lost.",
+    "value_bet": {
+     "side": "MIL",
+     "price": 5.25,
+     "mark": "\u2713",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "MIL",
+    "line": 11.5,
+    "mark": "",
+    "result": "loss",
+    "by": 0.5,
+    "text": "Side MIL +11.5. PHI won by 12, so it missed by 0.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 229.5,
+    "mark": "",
+    "result": "win",
+    "by": 15.5,
+    "text": "Side Under 229.5. Final total 214, so it won by 15.5."
+   }
+  },
+  {
+   "id": 401910236,
+   "date_utc": "2027-01-02T00:30Z",
+   "home": "DET",
+   "away": "ORL",
+   "home_score": 119.0,
+   "away_score": 104.0,
+   "pred_home": 109.9,
+   "pred_away": 103.5,
+   "winner": {
+    "pick": "DET",
+    "prob": 0.669,
+    "correct": true,
+    "text": "Picked DET (67%). DET won by 15."
+   },
+   "line": {
+    "side": "ORL",
+    "line": 6.5,
+    "mark": "",
+    "result": "loss",
+    "by": 8.5,
+    "text": "Side ORL +6.5. DET won by 15, so it missed by 8.5."
+   },
+   "total": {
+    "side": "Under",
+    "line": 213.5,
+    "mark": "",
+    "result": "loss",
+    "by": 9.5,
+    "text": "Side Under 213.5. Final total 223, so it lost by 9.5."
+   }
+  },
+  {
+   "id": 401910237,
+   "date_utc": "2027-01-02T00:30Z",
+   "home": "TOR",
+   "away": "LAC",
+   "home_score": 130.0,
+   "away_score": 95.0,
+   "pred_home": 114.3,
+   "pred_away": 106.7,
+   "winner": {
+    "pick": "TOR",
+    "prob": 0.701,
+    "correct": true,
+    "text": "Picked TOR (70%). TOR won by 35. Value side LAC @ 4.15 (\u2713): lost.",
+    "value_bet": {
+     "side": "LAC",
+     "price": 4.15,
+     "mark": "\u2713",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "LAC",
+    "line": 9.5,
+    "mark": "",
+    "result": "loss",
+    "by": 25.5,
+    "text": "Side LAC +9.5. TOR won by 35, so it missed by 25.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 218.5,
+    "mark": "",
+    "result": "win",
+    "by": 6.5,
+    "text": "Side Over 218.5. Final total 225, so it won by 6.5."
+   }
+  },
+  {
+   "id": 401910235,
+   "date_utc": "2027-01-01T22:00Z",
+   "home": "WSH",
+   "away": "SA",
+   "home_score": 101.0,
+   "away_score": 120.0,
+   "pred_home": 105.9,
+   "pred_away": 115.0,
+   "winner": {
+    "pick": "SA",
+    "prob": 0.734,
+    "correct": true,
+    "text": "Picked SA (73%). SA won by 19. Value side WSH @ 5.40 (\u2605): lost.",
+    "value_bet": {
+     "side": "WSH",
+     "price": 5.4,
+     "mark": "\u2605",
+     "result": "loss"
+    }
+   },
+   "line": {
+    "side": "WSH",
+    "line": 11.5,
+    "mark": "",
+    "result": "loss",
+    "by": 7.5,
+    "text": "Side WSH +11.5. SA won by 19, so it missed by 7.5."
+   },
+   "total": {
+    "side": "Over",
+    "line": 217.5,
+    "mark": "",
+    "result": "win",
+    "by": 3.5,
+    "text": "Side Over 217.5. Final total 221, so it won by 3.5."
+   }
+  },
   {
    "id": 401910234,
    "date_utc": "2027-01-01T02:00Z",
